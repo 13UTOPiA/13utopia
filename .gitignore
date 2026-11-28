@@ -95,3 +95,6 @@ public/wp-content/litespeed/
 
 # Migration / probe scripts (keep none in production repo)
 /scripts/
+
+.vercel
+.env*
