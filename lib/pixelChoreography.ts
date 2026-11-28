@@ -82,7 +82,9 @@ export function choreographPageEnter() {
     picks.push(el);
   });
 
-  // Prefer a mix: headings/images denser soul, then sections
+  // Prefer a mix: headings/images denser soul, then sections (cache tops — no N² layout thrash)
+  const tops = new Map<HTMLElement, number>();
+  picks.forEach((el) => tops.set(el, el.getBoundingClientRect().top));
   picks.sort((a, b) => {
     const score = (el: HTMLElement) => {
       const c = el.className;
@@ -93,10 +95,10 @@ export function choreographPageEnter() {
     };
     const d = score(a) - score(b);
     if (d !== 0) return d;
-    return a.getBoundingClientRect().top - b.getBoundingClientRect().top;
+    return (tops.get(a) || 0) - (tops.get(b) || 0);
   });
 
-  picks.slice(0, 16).forEach((el, i) => {
+  picks.slice(0, 12).forEach((el, i) => {
     el.classList.add('pixel-awaken');
     el.style.setProperty('--pixel-awaken-delay', `${30 + i * 55}ms`);
     window.setTimeout(() => {

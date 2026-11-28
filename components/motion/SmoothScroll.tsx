@@ -7,31 +7,66 @@ import 'lenis/dist/lenis.css';
 
 type Props = { children: ReactNode };
 
+const LENIS_OPTS = {
+  autoRaf: true,
+  lerp: 0.14,
+  duration: 0.85,
+  smoothWheel: true,
+  wheelMultiplier: 1.0,
+  touchMultiplier: 1.0,
+  syncTouch: false,
+  anchors: false,
+  autoResize: true,
+} as const;
+
 function LenisGuards() {
   const lenis = useLenis();
 
   useEffect(() => {
     if (!lenis) return;
 
+    // Soften Lenis on touch / reduced-motion without remounting the tree
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const narrow = window.matchMedia('(max-width: 1024px)');
+    const coarse = window.matchMedia('(pointer: coarse)');
+    const syncLite = () => {
+      const soft = reduce.matches || narrow.matches || coarse.matches;
+      document.documentElement.classList.toggle('has-lenis', !soft);
+      try {
+        if (soft) {
+          lenis.options.smoothWheel = false;
+          lenis.options.lerp = 1;
+          lenis.stop();
+        } else {
+          lenis.options.smoothWheel = true;
+          lenis.options.lerp = 0.14;
+          lenis.start();
+        }
+      } catch {
+        /* ignore */
+      }
+    };
+    syncLite();
+    reduce.addEventListener('change', syncLite);
+    narrow.addEventListener('change', syncLite);
+    coarse.addEventListener('change', syncLite);
+
     const clearScrollTraps = () => {
-      // Never permanently trap Lenis — that caused scroll lock/jitter on home + service heroes.
       document
         .querySelectorAll(
           '.swiper-cube, .advance_slider_wrapper, .swiper-poster, .arolax_testimonial_slider, .arolax__testimonial-4 .swiper'
         )
         .forEach((el) => el.removeAttribute('data-lenis-prevent'));
       try {
-        lenis.start();
+        if (document.documentElement.classList.contains('has-lenis')) lenis.start();
       } catch {
         /* ignore */
       }
     };
     clearScrollTraps();
-    const t1 = window.setTimeout(clearScrollTraps, 800);
-    const t2 = window.setTimeout(clearScrollTraps, 2500);
+    const t1 = window.setTimeout(clearScrollTraps, 900);
     window.addEventListener('pixel-live-js-ready', clearScrollTraps);
 
-    // Only trap Lenis while the user is dragging cube / testimonial cards
     let activeTrap: Element | null = null;
     const onPointerDown = (e: Event) => {
       const t = e.target as Element | null;
@@ -48,7 +83,7 @@ function LenisGuards() {
       activeTrap.removeAttribute('data-lenis-prevent');
       activeTrap = null;
       try {
-        lenis.start();
+        if (document.documentElement.classList.contains('has-lenis')) lenis.start();
       } catch {
         /* ignore */
       }
@@ -59,11 +94,14 @@ function LenisGuards() {
 
     return () => {
       window.clearTimeout(t1);
-      window.clearTimeout(t2);
       window.removeEventListener('pixel-live-js-ready', clearScrollTraps);
+      reduce.removeEventListener('change', syncLite);
+      narrow.removeEventListener('change', syncLite);
+      coarse.removeEventListener('change', syncLite);
       document.removeEventListener('pointerdown', onPointerDown, true);
       document.removeEventListener('pointerup', clearPointerPrevent, true);
       document.removeEventListener('pointercancel', clearPointerPrevent, true);
+      document.documentElement.classList.remove('has-lenis');
     };
   }, [lenis]);
 
@@ -71,32 +109,12 @@ function LenisGuards() {
 }
 
 /**
- * Lenis smooth scroll. Header stays in-tree (pixel-sticky-boot pins it);
- * page wrappers must not use transform so position:fixed still works.
+ * Stable Lenis tree (no conditional remounts → no hydration remount storms).
+ * Touch / reduced-motion softens via effect after mount.
  */
 export default function SmoothScroll({ children }: Props) {
-  useEffect(() => {
-    const mq = window.matchMedia('(prefers-reduced-motion: reduce)');
-    if (mq.matches) return;
-    document.documentElement.classList.add('has-lenis');
-    return () => document.documentElement.classList.remove('has-lenis');
-  }, []);
-
   return (
-    <ReactLenis
-      root
-      options={{
-        autoRaf: true,
-        lerp: 0.12,
-        duration: 0.95,
-        smoothWheel: true,
-        wheelMultiplier: 1.0,
-        touchMultiplier: 1.0,
-        syncTouch: false,
-        anchors: false,
-        autoResize: true,
-      }}
-    >
+    <ReactLenis root options={LENIS_OPTS}>
       <LenisGuards />
       <LenisExpose />
       {children}

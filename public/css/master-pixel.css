@@ -134,43 +134,97 @@ body.arolax-preloader-active {
   overflow: hidden !important;
   width: 100% !important;
 }
-.wcf--brand-slider-wrapper .swiper-wrapper {
-  animation: none !important;
-  gap: 0 !important;
-  /* Continuous logo reel (matches live WCF brand slider) */
-  transition-timing-function: linear !important;
+
+/* Seamless continuous loop — duplicated track, translate -50%, linear forever */
+@keyframes pixel-brand-marquee {
+  from { transform: translate3d(0, 0, 0); }
+  to { transform: translate3d(-50%, 0, 0); }
 }
-.wcf--brand-slider-wrapper .swiper-slide {
+.wcf--brand-slider-wrapper.pixel-brand-css,
+.wcf--brand-slider-wrapper.pixel-brand-css .swiper,
+.pixel-brand-css.swiper {
+  overflow: hidden !important;
+  width: 100% !important;
+}
+.wcf--brand-slider-wrapper.pixel-brand-css .swiper-wrapper,
+.pixel-brand-css .swiper-wrapper {
+  display: flex !important;
+  align-items: center !important;
+  width: max-content !important;
+  /* Even edge-to-edge gap between every logo */
+  gap: 64px !important;
+  /* Do NOT set transform:!important — that freezes the keyframe animation */
+  transition: none !important;
+  animation: pixel-brand-marquee 80s linear infinite !important;
+  will-change: transform;
   opacity: 1 !important;
   visibility: visible !important;
-  box-sizing: border-box !important;
 }
+.wcf--brand-slider-wrapper.pixel-brand-css .swiper-slide,
+.pixel-brand-css .swiper-slide,
+.pixel-brand-slide {
+  flex: 0 0 auto !important;
+  width: auto !important;
+  max-width: none !important;
+  height: 140px !important;
+  min-height: 140px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  box-sizing: border-box !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  background: transparent !important;
+}
+/* Uniform white mono logos — trimmed assets + fixed gap = even spacing */
 .wcf--brand-slider-wrapper .swiper-slide img,
 .elementor-widget-wcf--brand-slider img {
   display: block !important;
-  max-width: 100% !important;
-  width: 100% !important;
+  width: auto !important;
+  max-width: 168px !important;
   height: auto !important;
+  max-height: 104px !important;
   object-fit: contain !important;
-  opacity: 1 !important;
+  object-position: center !important;
+  opacity: 0.95 !important;
   visibility: visible !important;
+  mix-blend-mode: normal !important;
   filter: none !important;
+  image-rendering: -webkit-optimize-contrast !important;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
 }
-/* Client logos ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ live WP kept ~48px tall; slide width alone made them huge on phones */
-@media (max-width: 1024px) {
+.wcf--brand-slider-wrapper .swiper-slide:hover img,
+.elementor-widget-wcf--brand-slider .swiper-slide:hover img {
+  opacity: 1 !important;
+}
+@media (max-width: 767px) {
+  .wcf--brand-slider-wrapper.pixel-brand-css .swiper-wrapper,
+  .pixel-brand-css .swiper-wrapper {
+    gap: 44px !important;
+    animation-duration: 55s !important;
+  }
+  .wcf--brand-slider-wrapper.pixel-brand-css .swiper-slide,
+  .pixel-brand-css .swiper-slide,
+  .pixel-brand-slide {
+    width: auto !important;
+    max-width: none !important;
+    height: 110px !important;
+    min-height: 110px !important;
+    padding: 0 !important;
+  }
   .wcf--brand-slider-wrapper .swiper-slide img,
   .elementor-widget-wcf--brand-slider img {
-    max-height: 56px !important;
-    width: auto !important;
-    max-width: 140px !important;
-    margin-left: auto !important;
-    margin-right: auto !important;
-    filter: brightness(1.25) contrast(1.1) !important;
+    max-height: 72px !important;
+    max-width: 132px !important;
   }
-  .wcf--brand-slider-wrapper .swiper-slide {
-    display: flex !important;
-    align-items: center !important;
-    justify-content: center !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  .wcf--brand-slider-wrapper.pixel-brand-css .swiper-wrapper,
+  .pixel-brand-css .swiper-wrapper {
+    animation: none !important;
   }
 }
 
@@ -2173,30 +2227,50 @@ html.pixel-exact body {
   html.pixel-exact .wcf--brand-slider-wrapper .swiper {
     width: 100% !important;
     max-width: 100% !important;
-    min-height: 64px !important;
+    min-height: 0 !important;
     overflow: hidden !important;
+  }
+  /* Let tall logos (e.g. Mayur) dictate slide height like live WP */
+  html.pixel-exact .wcf--brand-slider-wrapper .swiper-wrapper {
+    align-items: center !important;
+    height: auto !important;
   }
   html.pixel-exact .wcf--brand-slider-wrapper .swiper-wrapper {
     align-items: center !important;
     transition-timing-function: linear !important;
   }
-  html.pixel-exact .wcf--brand-slider-wrapper .swiper-slide {
+  html.pixel-exact .wcf--brand-slider-wrapper.pixel-brand-css .swiper-wrapper,
+  html.pixel-exact .pixel-brand-css .swiper-wrapper {
     display: flex !important;
-    align-items: center !important;
-    justify-content: center !important;
-    height: 64px !important;
-    opacity: 1 !important;
-    visibility: visible !important;
+    width: max-content !important;
+    gap: 64px !important;
+    transition: none !important;
+    animation: pixel-brand-marquee 80s linear infinite !important;
+  }
+  html.pixel-exact .wcf--brand-slider-wrapper.pixel-brand-css .swiper-slide,
+  html.pixel-exact .pixel-brand-css .swiper-slide {
+    flex: 0 0 auto !important;
+    width: auto !important;
+    max-width: none !important;
+    height: 140px !important;
+    min-height: 140px !important;
+    padding: 0 !important;
+    background: transparent !important;
   }
   html.pixel-exact .wcf--brand-slider-wrapper .swiper-slide img,
   html.pixel-exact .elementor-widget-wcf--brand-slider img {
-    max-height: 44px !important;
     width: auto !important;
-    max-width: 120px !important;
+    max-width: 168px !important;
+    max-height: 104px !important;
+    height: auto !important;
     margin: 0 auto !important;
     object-fit: contain !important;
     filter: none !important;
-    opacity: 1 !important;
+    opacity: 0.95 !important;
+  }
+  html.pixel-exact .elementor-element-1415260 > .elementor-widget-container {
+    padding: 30px 0 !important;
+    margin: 0 !important;
   }
   html.pixel-exact .elementor-element-81f7890 .elementor-heading-title,
   html.pixel-exact .elementor-element-8b1fffb .elementor-heading-title,
@@ -2214,16 +2288,7 @@ html.pixel-exact body {
     line-height: 1.2 !important;
   }
 
-  /* Desktop “OUR CLIENTS” rail + brand-shape overlay — hide on phones */
-  html.pixel-exact .elementor-element-b913b7f,
-  html.pixel-exact .elementor-element-2171108 {
-    display: none !important;
-    width: 0 !important;
-    --width: 0% !important;
-    min-width: 0 !important;
-    overflow: hidden !important;
-    pointer-events: none !important;
-  }
+  /* Brand-shape overlay cleanup only — keep desktop OUR CLIENTS label visible */
   html.pixel-exact .elementor-element-b913b7f::before,
   html.pixel-exact .elementor-element-d8485bf {
     background-image: none !important;
@@ -2231,10 +2296,18 @@ html.pixel-exact body {
   html.pixel-exact .elementor-element-d8485bf {
     display: flex !important;
     --display: flex !important;
-    flex-direction: column !important;
-    --flex-direction: column !important;
+    flex-direction: row !important;
+    --flex-direction: row !important;
     width: 100% !important;
     --width: 100% !important;
+    align-items: center !important;
+  }
+  html.pixel-exact .elementor-element-b913b7f,
+  html.pixel-exact .elementor-element-2171108 {
+    display: flex !important;
+    --display: flex !important;
+    opacity: 1 !important;
+    visibility: visible !important;
   }
   html.pixel-exact .elementor-element-371f1f5,
   html.pixel-exact .elementor-element-99ab04e {
@@ -2643,6 +2716,16 @@ html.pixel-exact [class*='wcf-starter-animations-']:not(.wcf-played) {
   transform: none !important;
   animation: none !important;
 }
+/* Brand marquee must keep its continuous animation (above rule matches wcf-starter-animations-*) */
+html.pixel-exact .wcf--brand-slider-wrapper.pixel-brand-css .swiper-wrapper,
+html.pixel-exact .pixel-brand-css .swiper-wrapper {
+  animation: pixel-brand-marquee 80s linear infinite !important;
+  transition: none !important;
+}
+html.pixel-exact .wcf--brand-slider-wrapper .swiper-slide img,
+html.pixel-exact .elementor-widget-wcf--brand-slider img {
+  filter: none !important;
+}
 
 html.pixel-exact .elementor-element-a4cd6b5 p,
 html.pixel-exact .elementor-element-a4cd6b5 *,
@@ -2661,15 +2744,24 @@ html.pixel-exact .elementor-element-23b11d2 * {
     max-height: 48svh !important;
     height: min(44svh, 340px) !important;
   }
+  html.pixel-exact .wcf--brand-slider-wrapper.pixel-brand-css .swiper-wrapper,
+  html.pixel-exact .pixel-brand-css .swiper-wrapper {
+    gap: 44px !important;
+  }
+  html.pixel-exact .wcf--brand-slider-wrapper.pixel-brand-css .swiper-slide,
+  html.pixel-exact .pixel-brand-css .swiper-slide {
+    width: auto !important;
+    max-width: none !important;
+    height: 110px !important;
+    min-height: 110px !important;
+    padding: 0 !important;
+  }
   html.pixel-exact .wcf--brand-slider-wrapper .swiper-slide img,
   html.pixel-exact .elementor-widget-wcf--brand-slider img {
-    max-height: 40px !important;
-    max-width: 112px !important;
-  }
-  html.pixel-exact .elementor-element-8b1fffb .swiper-slide,
-  html.pixel-exact .elementor-element-8b1fffb .wcf--brand-slider-wrapper,
-  html.pixel-exact .wcf--brand-slider-wrapper .swiper-slide {
-    min-height: 56px !important;
+    max-height: 72px !important;
+    max-width: 132px !important;
+    width: auto !important;
+    filter: none !important;
   }
 }
 
@@ -2687,12 +2779,17 @@ html.pixel-exact ::-moz-selection {
 html.pixel-exact .elementor-element.elementor-element-8b1fffb > .elementor-motion-effects-container > .elementor-motion-effects-layer,
 html.pixel-exact .elementor-element.elementor-element-81f7890 > .elementor-motion-effects-container > .elementor-motion-effects-layer,
 html.pixel-exact .elementor-element.elementor-element-861127f > .elementor-motion-effects-container > .elementor-motion-effects-layer,
-html.pixel-exact .elementor-element.elementor-element-99ab04e,
-html.pixel-exact .elementor-element.elementor-element-371f1f5,
 html.pixel-exact .elementor-element.elementor-element-99ab04e > .elementor-motion-effects-container > .elementor-motion-effects-layer,
 html.pixel-exact .elementor-element.elementor-element-371f1f5 > .elementor-motion-effects-container > .elementor-motion-effects-layer {
   background: transparent !important;
   background-color: transparent !important;
+  background-image: none !important;
+}
+/* Keep the clients rail itself solid black (not transparent — that hid blended logos) */
+html.pixel-exact .elementor-element.elementor-element-99ab04e,
+html.pixel-exact .elementor-element.elementor-element-371f1f5 {
+  background: #000000 !important;
+  background-color: #000000 !important;
   background-image: none !important;
 }
 html.pixel-exact .hero-section .swiper-slide img,
@@ -2762,10 +2859,7 @@ html.pixel-exact .elementor-element-12416249 .swiper-slide img {
   html.pixel-exact .elementor-16636 .elementor-element-cd88ee6 .title {
     width: 100% !important;
   }
-  html.pixel-exact .elementor-16636 .elementor-element-b913b7f,
-  html.pixel-exact .elementor-16636 .elementor-element-2171108 {
-    display: none !important;
-  }
+  /* Mobile only: desktop side-label is Elementor-hidden; don't fight that here */
   html.pixel-exact .elementor-16636 .elementor-element-8b1fffb,
   html.pixel-exact .elementor-16636 .elementor-element-99ab04e,
   html.pixel-exact .elementor-16636 .elementor-element-371f1f5 {
@@ -2819,5 +2913,55 @@ html.pixel-exact .elementor-invisible {
   html.pixel-exact .elementor-element-49f74ea {
     display: none !important;
   }
+}
+
+/* Keep OUR CLIENTS visible — never opacity:0 the d8485bf wrapper */
+html.pixel-exact .elementor-element-d8485bf {
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+html.pixel-exact .elementor-element-99ab04e,
+html.pixel-exact .elementor-element-371f1f5,
+html.pixel-exact .elementor-widget-wcf--brand-slider,
+html.pixel-exact .wcf--brand-slider-wrapper,
+html.pixel-exact .wcf--brand-slider-wrapper .swiper,
+html.pixel-exact .wcf--brand-slider-wrapper .swiper-wrapper,
+html.pixel-exact .wcf--brand-slider-wrapper .swiper-slide,
+html.pixel-exact .wcf--brand-slider-wrapper .swiper-slide img {
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+/* Final brand pass — mono logos + seamless marquee wins */
+html.pixel-exact .wcf--brand-slider-wrapper.pixel-brand-css .swiper-wrapper,
+html.pixel-exact .pixel-brand-css .swiper-wrapper {
+  animation: pixel-brand-marquee 80s linear infinite !important;
+  transition: none !important;
+}
+html.pixel-exact .wcf--brand-slider-wrapper.pixel-brand-css .swiper-wrapper,
+html.pixel-exact .pixel-brand-css .swiper-wrapper {
+  gap: 64px !important;
+}
+html.pixel-exact .wcf--brand-slider-wrapper.pixel-brand-css .swiper-slide,
+html.pixel-exact .pixel-brand-css .swiper-slide {
+  width: auto !important;
+  max-width: none !important;
+  padding: 0 !important;
+}
+html.pixel-exact .wcf--brand-slider-wrapper .swiper-slide img,
+html.pixel-exact .elementor-widget-wcf--brand-slider img {
+  max-height: 104px !important;
+  max-width: 168px !important;
+  width: auto !important;
+  height: auto !important;
+  filter: none !important;
+  opacity: 0.95 !important;
+}
+html.pixel-exact .elementor-element-1415260 > .elementor-widget-container {
+  padding: 30px 0 !important;
+}
+html.pixel-exact .wcf--brand-slider-wrapper,
+html.pixel-exact .wcf--brand-slider-wrapper .swiper {
+  min-height: 0 !important;
+  overflow: hidden !important;
 }
 

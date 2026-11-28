@@ -94,13 +94,13 @@ function stampDesktopNav() {
   });
 }
 
-/** Polished curtain timings (post-logo / no-neon — the approved sequence). */
-const EXIT_MS = 680;
-const ENTER_HOLD_MS = 420;
-const ENTER_CLEANUP_MS = 1650;
+/** Polished curtain timings — tightened to cut soft-nav lag without flashing content. */
+const EXIT_MS = 520;
+const ENTER_HOLD_MS = 280;
+const ENTER_CLEANUP_MS = 1100;
 /** First visit: hold briefly for initial layout; cleanup after hero intro can start. */
-const FIRST_HOLD_MS = 450;
-const FIRST_CLEANUP_MS = 1400;
+const FIRST_HOLD_MS = 360;
+const FIRST_CLEANUP_MS = 1100;
 
 /**
  * Soft client-side nav — cinematic black veil + centered logo + staggered content awaken.
@@ -195,7 +195,7 @@ export default function TransitionProvider({ children }: { children: ReactNode }
       __lenis?: { start: () => void; scrollTo: (v: number, o?: object) => void };
     };
 
-    const rerun = () => {
+    const rerun = (heavy = false) => {
       stampDesktopNav();
       try {
         w.__lenis?.start();
@@ -209,25 +209,18 @@ export default function TransitionProvider({ children }: { children: ReactNode }
         });
       w.__PIXEL_LENIS_UNLOCK?.();
       w.__PIXEL_STICKY_RUN?.();
-      w.__PIXEL_COUNTER_RUN?.();
-      w.__PIXEL_PROGRESS_RUN?.();
-      w.__PIXEL_ADVANCE_RUN?.();
       w.__PIXEL_LAZY_RUN?.();
-      w.__PIXEL_ELEMENTOR_RERUN?.();
       w.__PIXEL_SWIPER_RUN?.();
-      window.setTimeout(() => {
-        try {
-          w.__lenis?.start();
-        } catch {
-          /* ignore */
-        }
-        w.__PIXEL_STICKY_RUN?.();
+      if (heavy) {
+        w.__PIXEL_COUNTER_RUN?.();
+        w.__PIXEL_PROGRESS_RUN?.();
         w.__PIXEL_ADVANCE_RUN?.();
-        w.__PIXEL_LENIS_UNLOCK?.();
-      }, 200);
+        w.__PIXEL_ELEMENTOR_RERUN?.();
+      }
     };
 
-    rerun();
+    // Light pass immediately; one heavy pass after paint settles (was 4× full storms)
+    rerun(false);
 
     const softFirst = firstPaint.current;
     firstPaint.current = false;
@@ -266,11 +259,9 @@ export default function TransitionProvider({ children }: { children: ReactNode }
     let unbindScroll = () => {};
     const tScroll = window.setTimeout(() => {
       if (pixel) unbindScroll = bindScrollAwaken();
-    }, holdMs + 200);
+    }, holdMs + 180);
 
-    const t1 = window.setTimeout(rerun, 120);
-    const t2 = window.setTimeout(rerun, 500);
-    const t3 = window.setTimeout(rerun, 1400);
+    const tHeavy = window.setTimeout(() => rerun(true), 450);
     const tIdle = window.setTimeout(() => {
       setVeil('idle');
       document.documentElement.classList.remove('pixel-route-enter');
@@ -281,9 +272,7 @@ export default function TransitionProvider({ children }: { children: ReactNode }
       window.clearTimeout(tAwaken);
       window.clearTimeout(tHero);
       window.clearTimeout(tScroll);
-      window.clearTimeout(t1);
-      window.clearTimeout(t2);
-      window.clearTimeout(t3);
+      window.clearTimeout(tHeavy);
       window.clearTimeout(tIdle);
       unbindScroll();
     };

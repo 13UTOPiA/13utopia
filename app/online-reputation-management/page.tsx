@@ -29,8 +29,9 @@ export default function Page() {
     document.body.style.overflowY = 'auto';
     document.documentElement.style.overflowY = 'auto';
 
-    // Runtime safety: hydrate any leftover lazy images + localize airlift paths
-    document.querySelectorAll<HTMLImageElement>('img').forEach((img) => {
+    // Light fallback — pixel-lazy-boot owns full hydration; only fix unmarked airlift paths
+    const imgRoot = document.querySelector('.pixel-main') || document;
+    imgRoot.querySelectorAll<HTMLImageElement>('img:not([data-pixel-localized="1"])').forEach((img) => {
       const real =
         img.getAttribute('bv-data-large-src') ||
         img.getAttribute('bv-data-src') ||
@@ -47,11 +48,15 @@ export default function Page() {
         img.removeAttribute('bv-data-large-src');
         img.removeAttribute('data-src');
         img.removeAttribute('data-lazy-src');
+        img.dataset.pixelLocalized = '1';
       } else if (cur.startsWith('data:') || !cur) {
         // leave alone
       } else if (cur.includes('al_opt_content')) {
         const al = cur.match(/\/wp-content\/uploads\/al_opt_content\/IMAGE\/[^/]+\/wp-content\/uploads\/(.+?)(?:\?.*)?$/i);
-        if (al) img.src = '/wp-content/uploads/' + al[1].split('?')[0];
+        if (al) {
+          img.src = '/wp-content/uploads/' + al[1].split('?')[0];
+          img.dataset.pixelLocalized = '1';
+        }
       }
     });
 
@@ -217,80 +222,31 @@ export default function Page() {
       if (overlay) overlay.addEventListener('click', () => nav.classList.remove('wcf-nav-is-toggled'));
     });
 
-    // Load live Elementor / WCF / Swiper stack for 1:1 interactions
+    // Boots are owned by SiteShell. Fallback only if shell missed them.
+    const ensureBoot = (src: string, dataAttr: string) => {
+      const file = src.split('?')[0];
+      if (document.querySelector(`script[${dataAttr}]`) || document.querySelector(`script[src*="${file}"]`)) return;
+      const s = document.createElement('script');
+      s.src = src;
+      s.async = true;
+      s.setAttribute(dataAttr, '1');
+      document.head.appendChild(s);
+    };
     const loadLiveJs = () => {
-      if (!document.querySelector('script[data-pixel-live-loader]')) {
-        const s = document.createElement('script');
-        s.src = '/js/live-js-loader.js?v=live-js-10';
-        s.async = true;
-        s.dataset.pixelLiveLoader = '1';
-        document.head.appendChild(s);
-      }
+      ensureBoot('/js/live-js-loader.js?v=live-js-11', 'data-pixel-live-loader');
     };
     if (typeof requestIdleCallback === 'function') {
-      requestIdleCallback(loadLiveJs, { timeout: 2000 });
+      requestIdleCallback(loadLiveJs, { timeout: 2500 });
     } else {
-      window.setTimeout(loadLiveJs, 1200);
+      window.setTimeout(loadLiveJs, 1600);
     }
-    if (!document.querySelector('script[data-pixel-swiper-boot]')) {
-      const s2 = document.createElement('script');
-      s2.src = '/js/pixel-swiper-boot.js?v=swiper-4';
-      s2.async = false;
-      s2.dataset.pixelSwiperBoot = '1';
-      document.head.appendChild(s2);
-    }
-    if (!document.querySelector('script[src*="pixel-counter-boot"]')) {
-      const s3 = document.createElement('script');
-      s3.src = '/js/pixel-counter-boot.js?v=counter-4';
-      s3.async = false;
-      s3.dataset.pixelCounterBoot = '1';
-      document.head.appendChild(s3);
-    }
-    if (!document.querySelector('script[data-pixel-ctc-boot]')) {
-      const s4 = document.createElement('script');
-      s4.src = '/js/pixel-ctc-boot.js?v=ctc-2';
-      s4.async = false;
-      s4.dataset.pixelCtcBoot = '1';
-      document.head.appendChild(s4);
-    }
-    if (!document.querySelector('script[data-pixel-lazy-boot]')) {
-      const s5 = document.createElement('script');
-      s5.src = '/js/pixel-lazy-boot.js?v=lazy-4';
-      s5.async = false;
-      s5.dataset.pixelLazyBoot = '1';
-      document.head.appendChild(s5);
-    }
-    if (!document.querySelector('script[data-pixel-hcaptcha-boot]')) {
-      const s6 = document.createElement('script');
-      s6.src = '/js/pixel-hcaptcha-boot.js';
-      s6.async = false;
-      s6.dataset.pixelHcaptchaBoot = '1';
-      document.head.appendChild(s6);
-    }
-    if (!document.querySelector('script[data-pixel-sticky-boot]')) {
-      const s7 = document.createElement('script');
-      s7.src = '/js/pixel-sticky-boot.js?v=sticky-pin-7';
-      s7.async = false;
-      s7.dataset.pixelStickyBoot = '1';
-      document.head.appendChild(s7);
-    }
-    if (!document.querySelector('script[data-pixel-progress-boot]')) {
-      const s8 = document.createElement('script');
-      s8.src = '/js/pixel-progress-boot.js';
-      s8.async = false;
-      s8.dataset.pixelProgressBoot = '1';
-      document.head.appendChild(s8);
-    }
-    if (!document.querySelector('script[src*="pixel-advance-slider-boot"]')) {
-      const sAdv = document.createElement('script');
-      sAdv.src = '/js/pixel-advance-slider-boot.js?v=poster-orch-25';
-      sAdv.async = false;
-      sAdv.dataset.pixelAdvanceSliderBoot = '1';
-      document.head.appendChild(sAdv);
-    }
+    ensureBoot('/js/pixel-swiper-boot.js?v=swiper-7', 'data-pixel-swiper-boot');
+
 // After live JS: disable CSS marquee if Swiper initialized; keep brand logos visible
     const afterLive = () => {
       document.querySelectorAll<HTMLElement>('.wcf--brand-slider-wrapper .swiper-initialized .swiper-wrapper, .swiper.swiper-initialized .swiper-wrapper').forEach((el) => {
+        // Keep CSS marquee on brand logos (pixel-brand-css); only clear leftover Swiper wrappers
+        if (el.closest('.pixel-brand-css') || el.classList.contains('pixel-brand-css')) return;
         el.style.animation = 'none';
       });
       document.querySelectorAll<HTMLElement>('.wcf--brand-slider-wrapper .swiper-slide').forEach((el) => {
@@ -2140,7 +2096,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 				<!-- Additional required wrapper -->
 				<div class="swiper-wrapper">
 					<!-- Slides -->
-					<div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Mayur Dairy Logo" src="/wp-content/uploads/2026/05/Mayur-Dairy-Logo.png"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="chintamani post (17)" src="/wp-content/uploads/2026/05/chintamani-post-17.png"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="OOKO LOGO" src="/wp-content/uploads/2024/09/7.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Fujitec Expresss Logo" src="/wp-content/uploads/2026/05/Fujitec-Expresss-Logo-1.png"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="BAS Logp" src="/wp-content/uploads/2026/05/BAS-Logp-1.png"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="left-logo" src="/wp-content/uploads/2026/05/left-logo.png"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Tanya&apos;s Dental House LOGO" src="/wp-content/uploads/2024/09/1.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Odhani Concept LOGO" src="/wp-content/uploads/2024/09/2.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="ZuuZuu (2)" src="/wp-content/uploads/2026/05/ZuuZuu-2.png"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="VHNM LOGO" src="/wp-content/uploads/2024/09/4.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Navkar Tubes & Tools Logo" src="/wp-content/uploads/2024/09/6.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Pehnaava" src="/wp-content/uploads/2024/09/5-1.png"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Rayon Lab Tech LOGO" src="/wp-content/uploads/2025/01/Untitled-design-30-2.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Kripal Homes LOGO" src="/wp-content/uploads/2025/01/Untitled-design-30-3.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Gajjar LOGO" src="/wp-content/uploads/2025/01/Untitled-design-30-4.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="ZFL LOGO" src="/wp-content/uploads/2025/02/ZFL.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Shivangi Pancholi Logo" src="/wp-content/uploads/2025/02/Shivangi-.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Arteve" src="/wp-content/uploads/2025/02/Arteve.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Diet Diary LOGO" src="/wp-content/uploads/2025/02/Diet-Diary.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Zaab LOGO" src="/wp-content/uploads/2025/02/Zaab.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="SFW THE GYM" src="/wp-content/uploads/2025/09/2-3.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="RAJBHOG LOGO" src="/wp-content/uploads/2025/09/1-2.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="AXION LOGO" src="/wp-content/uploads/2025/09/4-1.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="TAKSONZ LOGO" src="/wp-content/uploads/2025/09/3-2.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="ZENITHIVE LOGO" src="/wp-content/uploads/2025/09/5-1.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="6 (1)" src="/wp-content/uploads/2025/09/6-1-e1756722299614.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="swaadus" src="/wp-content/uploads/2025/11/swaadus.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="zaign" src="/wp-content/uploads/2025/11/zaign.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Untitled design (51)" src="/wp-content/uploads/2025/11/Untitled-design-51.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Untitled design (52)" src="/wp-content/uploads/2025/11/Untitled-design-52.webp"></div>				</div>
+					<div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Mayur Dairy Logo" src="/img/logos/mayur-dairy.png"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="chintamani post (17)" src="/wp-content/uploads/2026/05/chintamani-post-17.png"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="OOKO LOGO" src="/wp-content/uploads/2024/09/7.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Fujitec Expresss Logo" src="/wp-content/uploads/2026/05/Fujitec-Expresss-Logo-1.png"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="BAS Logp" src="/wp-content/uploads/2026/05/BAS-Logp-1.png"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="left-logo" src="/wp-content/uploads/2026/05/left-logo.png"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Tanya&apos;s Dental House LOGO" src="/wp-content/uploads/2024/09/1.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Odhani Concept LOGO" src="/wp-content/uploads/2024/09/2.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="ZuuZuu (2)" src="/wp-content/uploads/2026/05/ZuuZuu-2.png"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="VHNM LOGO" src="/wp-content/uploads/2024/09/4.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Navkar Tubes & Tools Logo" src="/wp-content/uploads/2024/09/6.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Pehnaava" src="/wp-content/uploads/2024/09/5-1.png"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Rayon Lab Tech LOGO" src="/wp-content/uploads/2025/01/Untitled-design-30-2.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Kripal Homes LOGO" src="/wp-content/uploads/2025/01/Untitled-design-30-3.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Gajjar LOGO" src="/wp-content/uploads/2025/01/Untitled-design-30-4.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="ZFL LOGO" src="/wp-content/uploads/2025/02/ZFL.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Shivangi Pancholi Logo" src="/wp-content/uploads/2025/02/Shivangi-.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Arteve" src="/wp-content/uploads/2025/02/Arteve.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Diet Diary LOGO" src="/wp-content/uploads/2025/02/Diet-Diary.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Zaab LOGO" src="/wp-content/uploads/2025/02/Zaab.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="SFW THE GYM" src="/wp-content/uploads/2025/09/2-3.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="RAJBHOG LOGO" src="/wp-content/uploads/2025/09/1-2.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="AXION LOGO" src="/wp-content/uploads/2025/09/4-1.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="TAKSONZ LOGO" src="/wp-content/uploads/2025/09/3-2.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="ZENITHIVE LOGO" src="/wp-content/uploads/2025/09/5-1.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="6 (1)" src="/wp-content/uploads/2025/09/6-1-e1756722299614.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="swaadus" src="/wp-content/uploads/2025/11/swaadus.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="zaign" src="/wp-content/uploads/2025/11/zaign.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Untitled design (51)" src="/wp-content/uploads/2025/11/Untitled-design-51.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Untitled design (52)" src="/wp-content/uploads/2025/11/Untitled-design-52.webp"></div>				</div>
 				<!-- navigation and pagination -->
 									
 									

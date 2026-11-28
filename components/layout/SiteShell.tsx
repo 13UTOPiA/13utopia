@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect } from 'react';
+import { useEffect, useLayoutEffect } from 'react';
 import { usePathname } from 'next/navigation';
 import Navbar from '@/components/layout/Navbar';
 import Footer from '@/components/layout/Footer';
@@ -19,42 +19,37 @@ const SERVICE_SLIDER_ROUTES = new Set([
   '/online-reputation-management',
 ]);
 
+/** Load once — never remove/re-exec an already-present script (stops SPA thrash). */
 function loadScriptOnce(
   src: string,
   datasetKey: string,
   legacyAttrs: string[] = [],
-  opts: { async?: boolean } = {}
+  opts: { async?: boolean; forceSrc?: boolean } = {}
 ) {
   if (typeof document === 'undefined') return;
   const attr = `data-${datasetKey}`;
   if (document.querySelector(`script[${attr}]`)) return;
   const file = src.split('?')[0];
-  if (document.querySelector(`script[src*="${file}"]`)) return;
-  const s = document.createElement('script');
-  s.src = src;
-  s.async = opts.async ?? false;
-  s.setAttribute(attr, '1');
-  legacyAttrs.forEach((a) => s.setAttribute(a, '1'));
-  document.head.appendChild(s);
-}
-
-function loadScriptVersioned(
-  src: string,
-  datasetKey: string,
-  legacyAttrs: string[] = [],
-  opts: { async?: boolean } = {}
-) {
-  if (typeof document === 'undefined') return;
-  const attr = `data-${datasetKey}`;
-  if (document.querySelector(`script[${attr}]`)) return;
-  const file = src.split('?')[0];
-  document.querySelectorAll(`script[src*="${file}"]`).forEach((el) => el.remove());
-  legacyAttrs.forEach((a) => {
-    document.querySelectorAll(`script[${a}]`).forEach((el) => {
-      const s = el.getAttribute('src') || '';
-      if (s.includes(file)) el.remove();
-    });
-  });
+  const existingByFile = document.querySelector(
+    `script[src*="${file}"]`
+  ) as HTMLScriptElement | null;
+  if (existingByFile) {
+    // Same file, different ?v= — swap so boot updates without full SPA remount
+    if (opts.forceSrc && existingByFile.getAttribute('src') !== src) {
+      existingByFile.remove();
+    } else {
+      return;
+    }
+  }
+  for (const a of legacyAttrs) {
+    const legacy = document.querySelector(`script[${a}]`) as HTMLScriptElement | null;
+    if (!legacy) continue;
+    if (opts.forceSrc && legacy.getAttribute('src') !== src) {
+      legacy.remove();
+    } else {
+      return;
+    }
+  }
   const s = document.createElement('script');
   s.src = src;
   s.async = opts.async ?? false;
@@ -75,19 +70,35 @@ export default function SiteShell({ children }: { children: React.ReactNode }) {
   const pathname = usePathname() || '/';
   const usePixelChrome = isPixelRoute(pathname);
 
-  useEffect(() => {
+  // Run before child page useEffects so boots aren't double-injected/re-executed
+  useLayoutEffect(() => {
     if (!usePixelChrome) return;
     ensurePixelSheets();
 
-    loadScriptVersioned('/js/pixel-lazy-boot.js?v=lazy-4', 'pixel-lazy-boot-v4', [
+    loadScriptOnce('/js/pixel-lazy-boot.js?v=lazy-5', 'pixel-lazy-boot-v5', [
       'data-pixel-lazy-boot',
     ]);
-    loadScriptVersioned('/js/pixel-sticky-boot.js?v=sticky-pin-16', 'pixel-sticky-boot-v16', [
+    loadScriptOnce('/js/pixel-sticky-boot.js?v=sticky-pin-16', 'pixel-sticky-boot-v16', [
       'data-pixel-sticky-boot',
     ]);
-    loadScriptVersioned('/js/pixel-menu-boot.js?v=menu-5', 'pixel-menu-boot-v5', [
+    loadScriptOnce('/js/pixel-menu-boot.js?v=menu-5', 'pixel-menu-boot-v5', [
       'data-pixel-menu-boot',
     ]);
+    // Swiper first so brand boot can init the original Elementor reel
+    loadScriptOnce('/js/live-cascade/016-swiper.min.js', 'pixel-swiper-lib', [], {
+      async: false,
+    });
+    loadScriptOnce(
+      '/js/pixel-swiper-boot.js?v=swiper-16',
+      'pixel-swiper-boot-v16',
+      ['data-pixel-swiper-boot'],
+      { forceSrc: true }
+    );
+  }, [usePixelChrome]);
+
+  useEffect(() => {
+    if (!usePixelChrome) return;
+
     const rebindAll = () => {
       const w = window as Window & {
         __PIXEL_MENU_REBIND?: () => void;
@@ -99,9 +110,9 @@ export default function SiteShell({ children }: { children: React.ReactNode }) {
       w.__PIXEL_LAZY_RUN?.();
     };
 
-    // Rebind immediately upon DOM mount
     requestAnimationFrame(rebindAll);
-    const rebindTimer = window.setTimeout(rebindAll, 250);
+    const rebindTimer = window.setTimeout(rebindAll, 280);
+    const brandTimers = [600, 1200, 2400].map((ms) => window.setTimeout(rebindAll, ms));
 
     if (SERVICE_SLIDER_ROUTES.has(pathname)) {
       loadScriptOnce('/js/pixel-advance-slider-boot.js?v=poster-orch-25', 'pixel-advance-slider-boot-v25', [
@@ -111,7 +122,10 @@ export default function SiteShell({ children }: { children: React.ReactNode }) {
 
     const idleId = whenIdle(() => {
       rebindAll();
-      loadScriptVersioned('/js/pixel-ctc-boot.js?v=ctc-pin-7', 'pixel-ctc-boot-v7', ['data-pixel-ctc-boot'], {
+      loadScriptOnce('/js/live-js-loader.js?v=live-js-12', 'pixel-live-loader-v12', [
+        'data-pixel-live-loader',
+      ], { async: true });
+      loadScriptOnce('/js/pixel-ctc-boot.js?v=ctc-pin-7', 'pixel-ctc-boot-v7', ['data-pixel-ctc-boot'], {
         async: true,
       });
       loadScriptOnce('/js/pixel-counter-boot.js?v=counter-4', 'pixel-counter-boot-v4', [
@@ -126,10 +140,11 @@ export default function SiteShell({ children }: { children: React.ReactNode }) {
       if (pathname === '/contact-us') {
         loadScriptOnce('/js/pixel-hcaptcha-boot.js', 'pixel-hcaptcha-boot', [], { async: true });
       }
-    }, 1200);
+    }, 1400);
 
     return () => {
       window.clearTimeout(rebindTimer);
+      brandTimers.forEach((id) => window.clearTimeout(id));
       const cancel = (window as Window & { cancelIdleCallback?: (id: number) => void })
         .cancelIdleCallback;
       if (cancel) cancel(idleId as number);
@@ -144,7 +159,8 @@ export default function SiteShell({ children }: { children: React.ReactNode }) {
     if (nav.connection?.saveData) return;
     if (nav.connection?.effectiveType && /2g/.test(nav.connection.effectiveType)) return;
 
-    const routes = ['/', '/digital-marketing', '/contact-us', '/about-us'];
+    // Prefetch only the next most likely route — heavy pixel shells thrash on multi-prefetch
+    const routes = ['/contact-us', '/digital-marketing'];
     let cancelled = false;
     const run = () => {
       if (cancelled) return;
@@ -162,7 +178,7 @@ export default function SiteShell({ children }: { children: React.ReactNode }) {
         }
       });
     };
-    const id = whenIdle(run, 2500);
+    const id = whenIdle(run, 4000);
     return () => {
       cancelled = true;
       const cancel = (window as Window & { cancelIdleCallback?: (id: number) => void })

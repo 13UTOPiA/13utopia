@@ -2,11 +2,18 @@
 
 import Image from 'next/image';
 
+/** Keep in sync with CANONICAL_BRAND_LOGOS in public/js/pixel-swiper-boot.js */
 const clientLogos = [
-  { src: '/wp-content/uploads/2026/05/Mayur-Dairy-Logo-240x300.png', alt: 'Mayur Dairy' },
-  { src: '/wp-content/uploads/2026/05/Fujitec-Expresss-Logo-1-1024x677.png', alt: 'Fujitec Express' },
-  { src: '/wp-content/uploads/2026/05/ZuuZuu-2-300x188.png', alt: 'ZuuZuu' },
-  { src: '/wp-content/uploads/2026/05/chintamani-post-17-1080x780.png', alt: 'Chintamani' },
+  { src: '/img/logos/mayur-dairy.png', alt: 'Mayur Dairy' },
+  { src: '/img/logos/snops.png', alt: 'Snops' },
+  { src: '/img/logos/sarathi.png', alt: 'Sarathi Physiotherapy' },
+  { src: '/img/logos/karyaup.png', alt: 'Karyaup' },
+  { src: '/img/logos/indai.png', alt: 'Indai Labtech' },
+  { src: '/img/logos/sunshine.png', alt: 'Sunshine' },
+  { src: '/img/logos/sse.png', alt: 'SSE' },
+  { src: '/img/logos/mitra.png', alt: 'Mitra' },
+  { src: '/img/logos/jainstar.png', alt: 'Jainstar' },
+  { src: '/img/logos/merasa.png', alt: 'Merasa' },
 ];
 
 export default function BrandMarquee() {

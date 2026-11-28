@@ -9,7 +9,7 @@ export const CRITICAL_PIXEL_SHEETS = [
   '/css/master-pixel.css',
 ] as const;
 
-/** Widget/page CSS. */
+/** Widget CSS — non-blocking after first paint. */
 export const DEFERRED_PIXEL_SHEETS = [
   '/css/live-timeline.min.css',
   '/css/live-widget-posts.min.css',
@@ -20,13 +20,13 @@ export const DEFERRED_PIXEL_SHEETS = [
 
 export const PIXEL_SHEETS = [...CRITICAL_PIXEL_SHEETS, ...DEFERRED_PIXEL_SHEETS] as const;
 
-export const SHEET_VERSION = 'pixel-cube-74';
+export const SHEET_VERSION = 'pixel-cube-93';
 
 function sheetUrl(href: string) {
   return `${href}${href.includes('?') ? '&' : '?'}v=${SHEET_VERSION}`;
 }
 
-function injectSheet(href: string) {
+function injectSheet(href: string, deferred = false) {
   const want = sheetUrl(href);
   const matches = Array.from(
     document.querySelectorAll(
@@ -35,7 +35,8 @@ function injectSheet(href: string) {
   ) as HTMLLinkElement[];
 
   // Keep one stylesheet tag; drop duplicates (SSR + client inject race).
-  const existing = matches.find((l) => l.getAttribute('data-pixel-href') === href) || matches[0] || null;
+  const existing =
+    matches.find((l) => l.getAttribute('data-pixel-href') === href) || matches[0] || null;
   for (const l of matches) {
     if (existing && l !== existing) l.remove();
   }
@@ -43,8 +44,12 @@ function injectSheet(href: string) {
   if (existing) {
     if (!existing.href.includes(`v=${SHEET_VERSION}`)) existing.href = want;
     existing.setAttribute('data-pixel-href', href);
-    existing.media = 'all';
-    existing.removeAttribute('data-pixel-defer');
+    if (deferred && existing.media === 'print' && !existing.dataset.pixelLoaded) {
+      // still waiting for onload — leave alone
+    } else {
+      existing.media = 'all';
+      existing.removeAttribute('data-pixel-defer');
+    }
     return;
   }
 
@@ -52,12 +57,44 @@ function injectSheet(href: string) {
   link.rel = 'stylesheet';
   link.href = want;
   link.setAttribute('data-pixel-href', href);
-  link.media = 'all';
+  if (deferred) {
+    link.media = 'print';
+    link.setAttribute('data-pixel-defer', '1');
+    link.onload = () => {
+      link.media = 'all';
+      link.dataset.pixelLoaded = '1';
+      link.onload = null;
+    };
+  } else {
+    link.media = 'all';
+  }
   document.head.appendChild(link);
 }
 
-export function ensurePixelSheets() {
+function promoteDeferredLinks() {
+  document.querySelectorAll<HTMLLinkElement>('link[data-pixel-defer="1"]').forEach((link) => {
+    if (link.dataset.pixelLoaded === '1' && link.media === 'all') return;
+    const promote = () => {
+      link.media = 'all';
+      link.dataset.pixelLoaded = '1';
+    };
+    link.addEventListener('load', promote, { once: true });
+    // SSR / cached: load may have already fired
+    window.setTimeout(promote, 50);
+  });
+}
+
+/** Critical sheets only — call on every pixel route for FOUC safety. */
+export function ensureCriticalPixelSheets() {
   if (typeof document === 'undefined') return;
   document.documentElement.classList.add('pixel-exact');
-  for (const href of PIXEL_SHEETS) injectSheet(href);
+  for (const href of CRITICAL_PIXEL_SHEETS) injectSheet(href, false);
+}
+
+/** Critical + deferred (deferred non-blocking). */
+export function ensurePixelSheets() {
+  if (typeof document === 'undefined') return;
+  ensureCriticalPixelSheets();
+  for (const href of DEFERRED_PIXEL_SHEETS) injectSheet(href, true);
+  promoteDeferredLinks();
 }
