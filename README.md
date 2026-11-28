@@ -1,7 +1,3 @@
-<p align="center">
-  <img src=".github/create-build-grow.png" alt="13 UTOPiA — CREATE · BUILD · GROW" width="920" />
-</p>
-
 <h1 align="center">13 UTOPiA</h1>
 
 <p align="center"><strong>BE UNREAL&nbsp;&nbsp;·&nbsp;&nbsp;BE UNREASONABLE</strong></p>
@@ -22,43 +18,52 @@
 
 ## CREATE
 
-**WILD CARD** · Make your brand the one they remember.
+`WILD CARD`
 
-| | |
-|--|--|
-| Brand Strategy & Positioning | Visual Identity Systems |
-| UI / UX Product Design | Creative Direction |
-| 3D Visuals & CGI | Kinetic Motion & Interaction |
+**Make your brand the one they remember.**
 
-→ [CGI Videos](https://13utopia.com/cgi-videos) · [Portfolio](https://13utopia.com/portfolio)
+- Brand Strategy & Positioning
+- Visual Identity Systems
+- UI / UX Product Design
+- Creative Direction
+- 3D Visuals & CGI
+- Kinetic Motion & Interaction
+
+[CGI Videos](https://13utopia.com/cgi-videos) · [Portfolio](https://13utopia.com/portfolio)
 
 ---
 
 ## BUILD
 
-**WILD CARD** · Turn your “what if” into “it works.”
+`WILD CARD`
 
-| | |
-|--|--|
-| Custom Web Applications | SaaS & Cloud Platforms |
-| AI & Workflow Automation | API & System Integrations |
-| Performance & SEO Optimization | Cloud Infrastructure & DevOps |
+**Turn your “what if” into “it works.”**
 
-→ [Web Development](https://13utopia.com/web-development)
+- Custom Web Applications
+- SaaS & Cloud Platforms
+- AI & Workflow Automation
+- API & System Integrations
+- Performance & SEO Optimization
+- Cloud Infrastructure & DevOps
+
+[Web Development](https://13utopia.com/web-development)
 
 ---
 
 ## GROW
 
-**WILD CARD** · Get found. Get chosen. Keep them coming back.
+`WILD CARD`
 
-| | |
-|--|--|
-| Search Engine Optimization (SEO) | Paid Search & Social (PPC) |
-| Online Brand & Reputation Management | Email & Customer Lifecycle Marketing |
-| Conversion Rate Optimization (CRO) | Analytics & Attribution Dashboards |
+**Get found. Get chosen. Keep them coming back.**
 
-→ [SEO](https://13utopia.com/search-engine-optimization) · [Digital Marketing](https://13utopia.com/digital-marketing) · [ORM](https://13utopia.com/online-reputation-management) · [Email](https://13utopia.com/email-marketing)
+- Search Engine Optimization (SEO)
+- Paid Search & Social (PPC)
+- Online Brand & Reputation Management
+- Email & Customer Lifecycle Marketing
+- Conversion Rate Optimization (CRO)
+- Analytics & Attribution Dashboards
+
+[SEO](https://13utopia.com/search-engine-optimization) · [Digital Marketing](https://13utopia.com/digital-marketing) · [ORM](https://13utopia.com/online-reputation-management) · [Email](https://13utopia.com/email-marketing)
 
 ---
 
