@@ -1,15 +1,13 @@
-# Local-only / migration debris — never upload to Vercel builds
+.git
+.kilo
+.freebuff
+.next
+node_modules
 .planning
-13utopiaaaaaaaa
 docs/pixel-diff
 docs/scrapes-full
 docs/design-refs
 docs/live-snapshots
-scripts
-src
-dist
-*.pre-live.bak
-*.react.bak
-tsconfig.tsbuildinfo
-index.html
-style.css
+agent-transcripts
+*.log
+.tsbuildinfo
