@@ -96,5 +96,10 @@ public/wp-content/litespeed/
 # Migration / probe scripts (keep none in production repo)
 /scripts/
 
+# Oversized camera source dumps — use compressed web .mp4 only
+public/videos/AIA.mov
+public/videos/AIA-1.mov
+public/videos/**/*.tmp.mp4
+
 .vercel
 .env*

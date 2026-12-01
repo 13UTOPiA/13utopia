@@ -18,7 +18,18 @@ export const DEFERRED_PIXEL_SHEETS = [
   '/css/live-widget-advance-slider.css',
 ] as const;
 
-export const PIXEL_SHEETS = [...CRITICAL_PIXEL_SHEETS, ...DEFERRED_PIXEL_SHEETS] as const;
+/** Home layout CSS — must live in <head> SSR, not as client JSX <link>s. */
+export const HOME_PIXEL_SHEETS = [
+  '/css/page-home-inline.css',
+  '/css/elementor-post-6033.css',
+  '/css/elementor-post-1386.css',
+] as const;
+
+export const PIXEL_SHEETS = [
+  ...CRITICAL_PIXEL_SHEETS,
+  ...DEFERRED_PIXEL_SHEETS,
+  ...HOME_PIXEL_SHEETS,
+] as const;
 
 export const SHEET_VERSION = 'pixel-cube-93';
 
@@ -34,21 +45,22 @@ function injectSheet(href: string, deferred = false) {
     )
   ) as HTMLLinkElement[];
 
-  // Keep one stylesheet tag; drop duplicates (SSR + client inject race).
+  // Prefer SSR / React-owned tag. Never remove() head links during hydration.
   const existing =
     matches.find((l) => l.getAttribute('data-pixel-href') === href) || matches[0] || null;
-  for (const l of matches) {
-    if (existing && l !== existing) l.remove();
-  }
 
   if (existing) {
-    if (!existing.href.includes(`v=${SHEET_VERSION}`)) existing.href = want;
-    existing.setAttribute('data-pixel-href', href);
-    if (deferred && existing.media === 'print' && !existing.dataset.pixelLoaded) {
-      // still waiting for onload — leave alone
-    } else {
+    if (!existing.getAttribute('data-pixel-href')) {
+      existing.setAttribute('data-pixel-href', href);
+    }
+    // Promote deferred print→all only; do not rewrite href on React-owned tags.
+    if (deferred) {
+      if (!(existing.media === 'print' && !existing.dataset.pixelLoaded)) {
+        existing.media = 'all';
+        existing.removeAttribute('data-pixel-defer');
+      }
+    } else if (existing.media === 'print') {
       existing.media = 'all';
-      existing.removeAttribute('data-pixel-defer');
     }
     return;
   }
@@ -95,6 +107,7 @@ export function ensureCriticalPixelSheets() {
 export function ensurePixelSheets() {
   if (typeof document === 'undefined') return;
   ensureCriticalPixelSheets();
+  for (const href of HOME_PIXEL_SHEETS) injectSheet(href, false);
   for (const href of DEFERRED_PIXEL_SHEETS) injectSheet(href, true);
   promoteDeferredLinks();
 }

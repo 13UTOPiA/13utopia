@@ -56,6 +56,16 @@ export default function MobileMenu({ isOpen, onClose, services }: MobileMenuProp
             About Us
           </Link>
 
+          <Link
+            href="/work"
+            onClick={onClose}
+            className={`font-teko text-4xl uppercase tracking-wider transition-colors ${
+              pathname === '/work' ? 'text-[#C8F31D]' : 'text-white hover:text-[#C8F31D]'
+            }`}
+          >
+            Work
+          </Link>
+
           {/* Accordion Services Dropdown */}
           <div className="border-y border-white/10 py-3">
             <button

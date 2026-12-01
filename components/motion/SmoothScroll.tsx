@@ -3,6 +3,8 @@
 import { ReactLenis, useLenis } from 'lenis/react';
 import type { ReactNode } from 'react';
 import { useEffect } from 'react';
+import { usePathname } from 'next/navigation';
+import { isNativeRoute } from '@/lib/routeMode';
 import 'lenis/dist/lenis.css';
 
 type Props = { children: ReactNode };
@@ -21,6 +23,7 @@ const LENIS_OPTS = {
 
 function LenisGuards() {
   const lenis = useLenis();
+  const pathname = usePathname();
 
   useEffect(() => {
     if (!lenis) return;
@@ -30,7 +33,9 @@ function LenisGuards() {
     const narrow = window.matchMedia('(max-width: 1024px)');
     const coarse = window.matchMedia('(pointer: coarse)');
     const syncLite = () => {
-      const soft = reduce.matches || narrow.matches || coarse.matches;
+      // /work owns its own wheel/scroll for the WebGL carousel
+      const nativeFullscreen = isNativeRoute(pathname);
+      const soft = nativeFullscreen || reduce.matches || narrow.matches || coarse.matches;
       document.documentElement.classList.toggle('has-lenis', !soft);
       try {
         if (soft) {
@@ -103,7 +108,7 @@ function LenisGuards() {
       document.removeEventListener('pointercancel', clearPointerPrevent, true);
       document.documentElement.classList.remove('has-lenis');
     };
-  }, [lenis]);
+  }, [lenis, pathname]);
 
   return null;
 }

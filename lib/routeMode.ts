@@ -1,16 +1,18 @@
-/** Live site route mode — all marketing paths use Elementor pixel scrapes. */
+/** Live site route mode — marketing paths use Elementor pixel scrapes; a few are native React. */
 
 export function normalizePathname(pathname: string | null | undefined) {
   if (!pathname) return '/';
   return pathname.replace(/\/+$/, '') || '/';
 }
 
-/** Live has no native React routes; always use pixel chrome + sheets. */
-export function isNativeRoute(_pathname?: string | null) {
-  return false;
+const NATIVE_ROUTES = new Set(['/work']);
+
+/** True for React-owned routes (no Elementor pixel chrome). */
+export function isNativeRoute(pathname?: string | null) {
+  return NATIVE_ROUTES.has(normalizePathname(pathname));
 }
 
 /** True when this path should use Elementor scrape chrome + CSS/JS boots. */
-export function isPixelRoute(_pathname?: string | null) {
-  return true;
+export function isPixelRoute(pathname?: string | null) {
+  return !isNativeRoute(pathname);
 }

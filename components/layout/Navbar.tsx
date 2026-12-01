@@ -74,6 +74,15 @@ export default function Navbar() {
               About Us
             </Link>
 
+            <Link
+              href="/work"
+              className={`text-sm uppercase font-medium tracking-wider transition-colors ${
+                pathname === '/work' ? 'text-[#C8F31D] font-semibold' : 'text-white/70 hover:text-[#C8F31D]'
+              }`}
+            >
+              Work
+            </Link>
+
             {/* Services Mega Dropdown */}
             <div
               className="relative group"

@@ -1,0 +1,68 @@
+.wrap {
+  display: inline-flex;
+  line-height: 0;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  padding: 0;
+}
+
+.image {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  display: block;
+}
+
+/* Locked live PNG — white plate; screen blend drops the black field */
+.official {
+  display: inline-flex;
+  align-items: center;
+  background: transparent;
+}
+
+.officialImg {
+  display: block;
+  height: 2.1rem;
+  width: auto;
+  mix-blend-mode: screen;
+}
+
+.mark .image {
+  height: 3rem;
+  width: auto;
+  object-fit: contain;
+}
+
+.hero3d {
+  display: block;
+  width: 100%;
+}
+
+.hero3d .image {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+@media (min-width: 1024px) {
+  .officialImg {
+    height: 2.55rem;
+  }
+}
+
+/* Mobile chrome — keep desktop sizes above unchanged */
+@media (max-width: 768px) {
+  .officialImg {
+    height: 1.65rem;
+    max-width: min(42vw, 160px);
+    object-fit: contain;
+  }
+}
+
+@media (max-width: 400px) {
+  .officialImg {
+    height: 1.45rem;
+    max-width: min(48vw, 140px);
+  }
+}

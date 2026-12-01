@@ -8,7 +8,7 @@ import WhatsAppButton from '@/components/layout/WhatsAppButton';
 import SmoothScroll from '@/components/motion/SmoothScroll';
 import TransitionProvider from '@/components/motion/TransitionProvider';
 import { ensurePixelSheets } from '@/lib/ensurePixelSheets';
-import { isPixelRoute } from '@/lib/routeMode';
+import { isNativeRoute, isPixelRoute } from '@/lib/routeMode';
 
 const SERVICE_SLIDER_ROUTES = new Set([
   '/digital-marketing',
@@ -69,6 +69,7 @@ function whenIdle(run: () => void, timeoutMs = 1800) {
 export default function SiteShell({ children }: { children: React.ReactNode }) {
   const pathname = usePathname() || '/';
   const usePixelChrome = isPixelRoute(pathname);
+  const useFullscreenNative = isNativeRoute(pathname);
 
   // Run before child page useEffects so boots aren't double-injected/re-executed
   useLayoutEffect(() => {
@@ -122,7 +123,7 @@ export default function SiteShell({ children }: { children: React.ReactNode }) {
 
     const idleId = whenIdle(() => {
       rebindAll();
-      loadScriptOnce('/js/live-js-loader.js?v=live-js-12', 'pixel-live-loader-v12', [
+      loadScriptOnce('/js/live-js-loader.js?v=live-js-13', 'pixel-live-loader-v13', [
         'data-pixel-live-loader',
       ], { async: true });
       loadScriptOnce('/js/pixel-ctc-boot.js?v=ctc-pin-7', 'pixel-ctc-boot-v7', ['data-pixel-ctc-boot'], {
@@ -188,7 +189,10 @@ export default function SiteShell({ children }: { children: React.ReactNode }) {
     };
   }, [pathname]);
 
-  const shell = usePixelChrome ? (
+  // /work owns its own fullscreen chrome (BrandLogo + WebGL) — no site header/footer
+  const shell = useFullscreenNative ? (
+    <main className="flex-grow">{children}</main>
+  ) : usePixelChrome ? (
     <main className="flex-grow pixel-main">{children}</main>
   ) : (
     <>
