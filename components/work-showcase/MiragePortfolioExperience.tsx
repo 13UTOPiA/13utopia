@@ -370,6 +370,9 @@ const WORK_SNAP_LERP = 0.16;
 const WORK_ROT_LERP_FREE = 0.18;
 const WORK_ROT_LERP_SEEK = 0.26;
 const WORK_VEL_EPSILON = 0.00006;
+/** Camera dive/surface progress ease — lower = smoother swoop */
+const WORK_PROGRESS_LERP = 0.09;
+const WORK_PROGRESS_LERP_NEAR = 0.055;
 
 function clamp01(t: number): number {
   return Math.max(0, Math.min(1, t));
@@ -737,14 +740,13 @@ export const MiragePortfolioExperience = forwardRef<
     }
     const s = stateRef.current;
     const i = wrapIndex(s.activeSlideIndex);
-    // Keep the overview ring angle; only dive the camera into eye-level
+    // Keep the overview ring angle; ease camera into eye-level
     const keepAngle = s.targetRotationY;
     s.ringNavLock = true;
     s.diveHandoffDone = true;
     s.seekLocked = true;
     s.scrollVelocity = 0;
     s.targetPageProgress = workProgressForCard(i);
-    s.pageProgress += (s.targetPageProgress - s.pageProgress) * 0.42;
     s.targetRotationY = keepAngle;
     s.workTitleLock = 1;
     s.isHomeMode = false;
@@ -759,8 +761,16 @@ export const MiragePortfolioExperience = forwardRef<
       setIsHomeMode(true);
       return;
     }
-    seekWorkProgress(0);
-  }, [seekWorkProgress]);
+    const s = stateRef.current;
+    // Ease back to UTOPIANVERSE overview (same path as reverse scroll)
+    s.seekLocked = true;
+    s.ringNavLock = true;
+    s.diveHandoffDone = true;
+    s.scrollVelocity = 0;
+    s.targetPageProgress = 0;
+    s.workTitleLock = 0;
+    wakeLoopRef.current?.();
+  }, []);
 
   const requestCardStep = useCallback((index: number) => {
     const i = wrapIndex(index);
@@ -1298,7 +1308,7 @@ export const MiragePortfolioExperience = forwardRef<
      */
     const loadLogoTexture = (
       src: string,
-      onReady: (tex: THREE.CanvasTexture) => void
+      onReady: (tex: THREE.Texture) => void
     ) => {
       const img = new Image();
       img.crossOrigin = "anonymous";
@@ -1340,7 +1350,7 @@ export const MiragePortfolioExperience = forwardRef<
         // Fallback: plain load (may crop) so the board isn't blank
         textureLoader.load(src, (tex) => {
           tex.colorSpace = THREE.SRGBColorSpace;
-          onReady(tex as THREE.CanvasTexture);
+          onReady(tex);
         });
       };
       img.src = src;
@@ -1947,10 +1957,6 @@ export const MiragePortfolioExperience = forwardRef<
         const inCards = st.workHeroBlend < 0.08;
         const inHero = st.workHeroBlend > 0.55;
         const midDive = !inCards && !inHero;
-        const surfacing =
-          st.seekLocked && st.targetPageProgress < st.pageProgress - 0.01;
-        const diving =
-          st.seekLocked && st.targetPageProgress > st.pageProgress + 0.01;
         const scrubSpan = WORK_CARD_END - WORK_CARD_START;
         const anglePerProgress =
           ((NUM_SCREENS - 1) * RING_TURN) / Math.max(1e-6, scrubSpan);
@@ -1959,24 +1965,33 @@ export const MiragePortfolioExperience = forwardRef<
           if (Math.abs(st.scrollVelocity) > WORK_VEL_EPSILON) {
             const scrollingDown = st.scrollVelocity > 0;
             const scrollingUp = st.scrollVelocity < 0;
+            // Re-evaluate after any prior seek so reverse-scroll isn't ignored mid-swoop
+            const surfacingNow =
+              st.seekLocked && st.targetPageProgress < st.pageProgress - 0.01;
+            const divingNow =
+              st.seekLocked && st.targetPageProgress > st.pageProgress + 0.01;
 
-            if (inHero && !diving) {
-              if (scrollingDown) {
-                // Overview → eye-level carousel (second view)
+            if ((inHero && !divingNow) || (surfacingNow && scrollingUp)) {
+              if (scrollingDown && !surfacingNow) {
+                // Overview → eye-level carousel
                 st.seekLocked = true;
                 st.ringNavLock = true;
                 st.diveHandoffDone = true;
                 const focus = wrapIndex(st.activeSlideIndex);
-                // Commit dive quickly so one deliberate scroll enters eye-level
                 st.targetPageProgress = workProgressForCard(focus);
+              } else if (scrollingUp) {
+                // Keep / finish returning to UTOPIANVERSE
+                st.seekLocked = true;
+                st.ringNavLock = true;
+                st.targetPageProgress = 0;
+                st.workTitleLock = 0;
               } else {
-                // Stay overhead; ignore upward scroll in overview
                 st.targetPageProgress = 0;
                 st.pageProgress = 0;
               }
-            } else if (inCards && !surfacing) {
+            } else if (inCards && !surfacingNow) {
               if (scrollingUp) {
-                // Eye-level → UTOPIANVERSE overview (first view)
+                // Eye-level → UTOPIANVERSE — lock target; ease does the swoop
                 st.seekLocked = true;
                 st.ringNavLock = true;
                 st.diveHandoffDone = true;
@@ -2000,15 +2015,18 @@ export const MiragePortfolioExperience = forwardRef<
             } else {
               // Mid camera swoop — scroll steers toward overview or cards
               st.seekLocked = true;
-              st.targetPageProgress = clamp01(
-                st.targetPageProgress + st.scrollVelocity * 1.1
-              );
-              if (st.targetPageProgress <= 0.04) {
+              if (scrollingUp) {
                 st.targetPageProgress = 0;
-              } else if (st.targetPageProgress >= WORK_CARD_START) {
-                st.targetPageProgress = workProgressForCard(
-                  wrapIndex(st.activeSlideIndex)
+                st.workTitleLock = 0;
+              } else {
+                st.targetPageProgress = clamp01(
+                  st.targetPageProgress + st.scrollVelocity * 0.85
                 );
+                if (st.targetPageProgress >= WORK_CARD_START) {
+                  st.targetPageProgress = workProgressForCard(
+                    wrapIndex(st.activeSlideIndex)
+                  );
+                }
               }
             }
 
@@ -2066,14 +2084,23 @@ export const MiragePortfolioExperience = forwardRef<
           }
         }
 
-        if (diving || surfacing || midDive || st.seekLocked) {
-          // Ease camera between overview ↔ eye-level
-          if (!inCards || surfacing || diving) {
-            st.pageProgress += (st.targetPageProgress - st.pageProgress) * 0.16;
-            if (Math.abs(st.targetPageProgress - st.pageProgress) < 0.00035) {
-              st.pageProgress = st.targetPageProgress;
-              st.seekLocked = false;
-            }
+        // After scroll handling — returning home if target is below current progress
+        const surfacing =
+          st.seekLocked && st.targetPageProgress < st.pageProgress - 0.01;
+        const diving =
+          st.seekLocked && st.targetPageProgress > st.pageProgress + 0.01;
+        const progressGap = Math.abs(st.targetPageProgress - st.pageProgress);
+
+        if (diving || surfacing || midDive || (st.seekLocked && progressGap > 0.00035)) {
+          // Smooth camera swoop: ease more while far, settle gently near the end
+          const lerp =
+            progressGap > 0.18
+              ? WORK_PROGRESS_LERP
+              : WORK_PROGRESS_LERP_NEAR;
+          st.pageProgress += (st.targetPageProgress - st.pageProgress) * lerp;
+          if (Math.abs(st.targetPageProgress - st.pageProgress) < 0.00025) {
+            st.pageProgress = st.targetPageProgress;
+            st.seekLocked = false;
           }
         } else if (
           Math.abs(st.targetRotationY - st.currentRotationY) < 0.0015
@@ -2100,7 +2127,10 @@ export const MiragePortfolioExperience = forwardRef<
             st.activeSlideIndex = ni;
             setActiveSlideIndex(ni);
           }
-          if (!surfacing) {
+          // Never pin progress to a card while returning to UTOPIANVERSE
+          const returningHome =
+            st.seekLocked && st.targetPageProgress < WORK_CARD_START;
+          if (!returningHome) {
             st.targetPageProgress = workProgressForCard(ni);
             st.pageProgress = st.targetPageProgress;
           }
@@ -2110,6 +2140,7 @@ export const MiragePortfolioExperience = forwardRef<
           st.workTitleLock = 0;
           st.ringNavLock = true;
           st.isHomeMode = true;
+          st.targetPageProgress = 0;
           const ni = indexFromRingAngle(
             st.seekLocked ? st.targetRotationY : st.currentRotationY
           );
@@ -2309,7 +2340,11 @@ export const MiragePortfolioExperience = forwardRef<
         camBlendPos.z
       );
 
-      const camLerp = river ? 0.26 : 0.12;
+      const camLerp = river
+        ? 0.26
+        : st.seekLocked
+          ? 0.085
+          : 0.11;
       currentCamPos.lerp(parallaxTarget, camLerp);
       currentLookAt.lerp(camBlendLook, camLerp);
 

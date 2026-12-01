@@ -103,3 +103,7 @@ public/videos/**/*.tmp.mp4
 
 .vercel
 .env*
+
+# Hostinger upload artifacts
+13utopia-hostinger-deploy.zip
+*.hostinger-deploy.zip
