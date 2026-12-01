@@ -151,8 +151,8 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
   {
     id: "karyaup",
     title: "KaryaUp",
-    video: portfolioVideo("KU.mp4"),
-    videoFormat: "reel",
+    video: portfolioVideo("Karyaup1.mp4"),
+    videoFormat: "wide",
     image: "/img/logos/karyaup.png",
     year: "2026",
     client: "KaryaUp",
@@ -163,8 +163,8 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
       "Founded in Ahmedabad in 2026, KaryaUp was built by Yash Gandhi and his team for agencies, startups and growing businesses. The AI-powered platform brings lead management, projects, team communication and workflow automation into one workspace.",
     media: [
       wide("Karyaup.mp4"),
-      wide("Karyaup1.mp4"),
       wide("Karyaup2.mp4"),
+      reel("KU.mp4"),
       logoMark("/img/logos/karyaup.png"),
     ],
   },
@@ -273,7 +273,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     title: "Rashmi Buildcon",
     video: "/wp-content/uploads/2024/09/building1.webp",
     videoFormat: "wide",
-    image: "/wp-content/uploads/2024/09/building1.webp",
+    image: "/img/logos/rashmi-buildcon.png",
     year: "2010",
     client: "Rashmi Buildcon",
     role: "Performance marketing / Lead generation",
@@ -287,6 +287,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
         type: "image",
         format: "wide",
       },
+      logoMark("/img/logos/rashmi-buildcon.png"),
     ],
   },
   {
@@ -294,7 +295,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     title: "HN Safal",
     video: "/wp-content/uploads/2024/09/building1.webp",
     videoFormat: "wide",
-    image: "/wp-content/uploads/2024/09/building1.webp",
+    image: "/img/logos/hn-safal.png",
     year: "2010",
     client: "HN Safal",
     role: "Website development",
@@ -308,6 +309,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
         type: "image",
         format: "wide",
       },
+      logoMark("/img/logos/hn-safal.png"),
     ],
   },
   {
@@ -862,6 +864,8 @@ export const MiragePortfolioExperience = forwardRef<
   const closeProjectDetail = useCallback(() => {
     detailOpenRef.current = false;
     setDetailIndex(null);
+    // Resume WebGL after detail closes
+    wakeLoopRef.current?.();
   }, []);
 
   // Detail modal: hide custom cursor so system pointer + CSS hover work cleanly
@@ -887,6 +891,7 @@ export const MiragePortfolioExperience = forwardRef<
     } else {
       detailOpenRef.current = false;
       if (rootRef.current) rootRef.current.style.cursor = "none";
+      wakeLoopRef.current?.();
     }
   }, [detailIndex, embedded]);
 
@@ -992,14 +997,22 @@ export const MiragePortfolioExperience = forwardRef<
     renderer.toneMapping = THREE.ACESFilmicToneMapping;
     renderer.toneMappingExposure = 1.05;
     const coarsePointer = window.matchMedia("(hover: none) and (pointer: coarse)").matches;
+    const narrowViewport =
+      Math.min(window.innerWidth, window.innerHeight) <= 900 ||
+      window.innerWidth / Math.max(window.innerHeight, 1) < 0.85;
+    const mobilePerf = coarsePointer || narrowViewport;
+    // Phones: lower DPR + no antialias thrash — desktop unchanged
     renderer.setPixelRatio(
-      Math.min(window.devicePixelRatio || 1, isEmbedded || coarsePointer ? 1 : 1.25)
+      Math.min(
+        window.devicePixelRatio || 1,
+        isEmbedded ? 1 : mobilePerf ? 0.85 : 1.25
+      )
     );
 
-    // Bloom/composer clears opaque black and kills the starfield — /work only
+    // Bloom is expensive — desktop /work only; skip on phones
     let composer: EffectComposer | null = null;
     let bloomPass: UnrealBloomPass | null = null;
-    if (!isEmbedded) {
+    if (!isEmbedded && !mobilePerf) {
       composer = new EffectComposer(renderer);
       composer.addPass(new RenderPass(scene, camera));
       bloomPass = new UnrealBloomPass(
@@ -1036,12 +1049,13 @@ export const MiragePortfolioExperience = forwardRef<
         // Phones / narrow portrait only — leave desktop framing untouched
         const isMobileView = w <= 900 || aspect < 0.85;
         if (isMobileView) {
+          // Portrait: pull back + taller FOV so the active board reads vertically
           const narrow = Math.min(1, w / 430);
-          hero.y = 17.8 + (1 - narrow) * 1.4;
-          hero.z = 27.5 + (1 - narrow) * 3.2;
-          carousel.y = 0.58;
-          carousel.z = 9.6 + (1 - narrow) * 1.8;
-          camera.fov = aspect < 0.65 ? 20 : 17.5;
+          hero.y = 19.2 + (1 - narrow) * 1.8;
+          hero.z = 30.5 + (1 - narrow) * 3.5;
+          carousel.y = 0.72;
+          carousel.z = 11.2 + (1 - narrow) * 2.2;
+          camera.fov = aspect < 0.65 ? 24 : 20;
         } else {
           hero.y = desk.heroY;
           hero.z = desk.heroZ;
@@ -1402,7 +1416,10 @@ export const MiragePortfolioExperience = forwardRef<
         video.setAttribute("playsinline", "");
         video.setAttribute("webkit-playsinline", "");
         // Preload every clip on /work so ring frames aren't empty
-        video.preload = isEmbedded ? "metadata" : "auto";
+        video.preload =
+          isEmbedded || mobilePerf
+            ? "metadata"
+            : "auto";
         videoElements.push(video);
 
         videoTex = new THREE.VideoTexture(video);
@@ -1434,8 +1451,8 @@ export const MiragePortfolioExperience = forwardRef<
           },
           { once: true }
         );
-        // Kick decode so every board gets a frame ASAP
-        if (!isEmbedded) {
+        // Desktop: kick all boards. Mobile: only active neighbors (via syncVideos)
+        if (!isEmbedded && !mobilePerf) {
           video.play().catch(() => {});
         }
       } else {
@@ -1495,6 +1512,7 @@ export const MiragePortfolioExperience = forwardRef<
     const wheelCenterNdc = new THREE.Vector3();
 
     // 7. Interactive Physics & Wheel / Drag Navigation
+    let lastMobileWheelAt = 0;
     const handleWheel = (e: WheelEvent) => {
       const st = stateRef.current;
       const delta =
@@ -1509,6 +1527,23 @@ export const MiragePortfolioExperience = forwardRef<
 
       e.preventDefault();
       st.lastWheelAt = performance.now();
+
+      // Phones (incl. trackpad-like events): discrete dive/surface — avoids endless scroll fight
+      if (mobilePerf) {
+        const now = performance.now();
+        if (now - lastMobileWheelAt < 420) return;
+        lastMobileWheelAt = now;
+        if (delta > 0 && st.workHeroBlend > 0.45) {
+          handlersRef.current.enterCarousel();
+        } else if (delta < 0 && st.workHeroBlend < 0.55) {
+          handlersRef.current.enterHero();
+        } else if (st.workHeroBlend < 0.08) {
+          // In eye-level, vertical wheel steps projects
+          handlersRef.current[delta > 0 ? "next" : "prev"]();
+        }
+        wakeLoopRef.current?.();
+        return;
+      }
 
       // Pixel / line / page delta normalization → continuous progress velocity
       let dy = delta;
@@ -1763,11 +1798,14 @@ export const MiragePortfolioExperience = forwardRef<
     let touchStartY = 0;
     let touchLastX = 0;
     let touchLastY = 0;
+    let touchMoved = false;
 
     const handleTouchStart = (e: TouchEvent) => {
       if (embeddedRef.current) return;
+      if (detailOpenRef.current) return;
       if (!e.touches[0]) return;
       stateRef.current.isDragging = true;
+      touchMoved = false;
       touchStartX = e.touches[0].clientX;
       touchStartY = e.touches[0].clientY;
       touchLastX = e.touches[0].clientX;
@@ -1778,23 +1816,51 @@ export const MiragePortfolioExperience = forwardRef<
 
     const handleTouchMove = (e: TouchEvent) => {
       if (embeddedRef.current) return;
+      if (detailOpenRef.current) return;
       if (!e.touches[0] || !stateRef.current.isDragging) return;
       const curX = e.touches[0].clientX;
       const curY = e.touches[0].clientY;
       const dx = curX - touchLastX;
       const dy = curY - touchLastY;
-      const totalDy = curY - touchStartY;
       touchLastX = curX;
       touchLastY = curY;
       stateRef.current.dragDeltaX += dx;
-
-      const st = stateRef.current;
-      const inHero = st.workHeroBlend > 0.55;
       if (Math.abs(dx) > 2 || Math.abs(dy) > 2) {
+        touchMoved = true;
         e.preventDefault();
       }
 
-      // Vertical swipe → dive / overview / ring; horizontal → ring turn
+      const st = stateRef.current;
+      const inHero = st.workHeroBlend > 0.55;
+
+      // Phones: vertical swipe is discrete (dive/surface on release) — no continuous scroll fight
+      if (mobilePerf) {
+        if (Math.abs(dx) >= Math.abs(dy) && !inHero) {
+          // Horizontal drag turns the ring in eye-level only
+          const angleDelta =
+            (-dx / Math.max(window.innerWidth, 1)) *
+            (NUM_SCREENS - 1) *
+            RING_TURN *
+            WORK_DRAG_GAIN *
+            1.15;
+          st.ringNavLock = true;
+          st.seekLocked = true;
+          st.diveHandoffDone = true;
+          st.targetRotationY += angleDelta;
+          st.currentRotationY = st.targetRotationY;
+          const ni = indexFromRingAngle(st.targetRotationY);
+          st.targetPageProgress = workProgressForCard(ni);
+          st.pageProgress = st.targetPageProgress;
+          st.workTitleLock = 1;
+          if (ni !== st.activeSlideIndex) {
+            st.activeSlideIndex = ni;
+            setActiveSlideIndex(ni);
+          }
+        }
+        return;
+      }
+
+      // Desktop / trackpad-style touch: vertical feeds scroll velocity
       if (Math.abs(dy) > Math.abs(dx)) {
         const impulse = Math.max(-55, Math.min(55, dy));
         st.scrollVelocity += impulse / WORK_TOUCH_DIVISOR;
@@ -1832,9 +1898,26 @@ export const MiragePortfolioExperience = forwardRef<
 
     const handleTouchEnd = () => {
       if (embeddedRef.current) return;
+      if (detailOpenRef.current) return;
       if (!stateRef.current.isDragging) return;
       stateRef.current.isDragging = false;
       const st = stateRef.current;
+      const totalDx = touchLastX - touchStartX;
+      const totalDy = touchLastY - touchStartY;
+
+      if (mobilePerf && touchMoved) {
+        // Discrete gestures: swipe up = dive, swipe down = overview, side = snap ring
+        if (Math.abs(totalDy) > Math.abs(totalDx) && Math.abs(totalDy) > 56) {
+          if (totalDy < 0 && st.workHeroBlend > 0.45) {
+            handlersRef.current.enterCarousel();
+          } else if (totalDy > 0 && st.workHeroBlend < 0.55) {
+            handlersRef.current.enterHero();
+          }
+          wakeLoopRef.current?.();
+          return;
+        }
+      }
+
       const nearest = Math.round(st.targetRotationY / RING_TURN);
       st.targetRotationY = nearest * RING_TURN;
       const ni = wrapIndex(nearest);
@@ -1896,8 +1979,38 @@ export const MiragePortfolioExperience = forwardRef<
       const canPlay = (v: HTMLVideoElement) =>
         Boolean(v.src) && /\.(mp4|webm|mov|m4v)(\?|$)/i.test(v.src);
 
+      // Detail modal / out of view — pause everything (big mobile win)
+      if (detailOpenRef.current || (!isEmbedded && !inCarousel && mobilePerf)) {
+        if (lastActiveVideoIdx !== -2) {
+          for (let i = 0; i < videoElements.length; i++) {
+            if (!videoElements[i].paused) videoElements[i].pause();
+          }
+          lastActiveVideoIdx = -2;
+        }
+        return;
+      }
+
       if (!isEmbedded) {
-        // Keep every board filled — play all muted clips on /work
+        // Desktop: play all muted boards. Mobile: only active ±1 (decode budget)
+        if (mobilePerf) {
+          if (lastActiveVideoIdx === activeIdx) return;
+          lastActiveVideoIdx = activeIdx;
+          for (let i = 0; i < videoElements.length; i++) {
+            const v = videoElements[i];
+            if (!canPlay(v)) continue;
+            const dist = Math.min(
+              Math.abs(i - activeIdx),
+              NUM_SCREENS - Math.abs(i - activeIdx)
+            );
+            if (dist <= 1) {
+              if (v.preload !== "auto") v.preload = "auto";
+              if (v.paused) v.play().catch(() => {});
+            } else if (!v.paused) {
+              v.pause();
+            }
+          }
+          return;
+        }
         for (let i = 0; i < videoElements.length; i++) {
           const v = videoElements[i];
           if (!canPlay(v)) continue;
@@ -1950,6 +2063,14 @@ export const MiragePortfolioExperience = forwardRef<
         syncVideos(st.activeSlideIndex, false);
         return;
       }
+
+      // Freeze WebGL while project detail is open — stops mobile lag/jank
+      if (!river && detailOpenRef.current) {
+        loopRunning = false;
+        syncVideos(st.activeSlideIndex, false);
+        return;
+      }
+
       animId = requestAnimationFrame(animate);
 
       // /work: scroll down = eye-level carousel; scroll up = UTOPIANVERSE overview
@@ -2533,11 +2654,12 @@ export const MiragePortfolioExperience = forwardRef<
             type="button"
             onClick={handleEnterCarousel}
             className={styles.scrollCta}
-            aria-label="Scroll down to explore"
+            aria-label="Swipe up or tap to explore"
             tabIndex={isHomeMode ? 0 : -1}
             data-cursor="hover"
           >
-            <span>Scroll down to explore</span>
+            <span className={styles.scrollCtaDesktop}>Scroll down to explore</span>
+            <span className={styles.scrollCtaMobile}>Swipe up to explore</span>
             <svg
               className={styles.scrollArrow}
               viewBox="0 0 24 24"

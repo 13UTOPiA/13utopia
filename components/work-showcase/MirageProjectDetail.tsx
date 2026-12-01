@@ -158,10 +158,16 @@ export function MirageProjectDetail({
   }, [muted]);
 
   useEffect(() => {
+    // Don't autoplay every gallery clip — only show metadata frames (mobile lag fix)
     galleryVideoRefs.current.forEach((gv) => {
       if (!gv) return;
       gv.muted = true;
-      gv.play().catch(() => {});
+      gv.pause();
+      try {
+        gv.currentTime = 0.1;
+      } catch {
+        /* ignore seek before metadata */
+      }
     });
   }, [project.id, mediaItems]);
 
@@ -410,9 +416,7 @@ export function MirageProjectDetail({
                             className={styles.galleryVideo}
                             src={item.src}
                             playsInline
-                            loop
                             muted
-                            autoPlay
                             preload="metadata"
                             aria-hidden
                           />
