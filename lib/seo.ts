@@ -30,7 +30,7 @@ export const SOCIAL = {
   facebook: 'https://www.facebook.com/13UTOPIA/',
   instagram: 'https://www.instagram.com/13_utopia/',
   linkedin: 'https://www.linkedin.com/company/13utopia/',
-  behance: 'https://www.behance.net/',
+  behance: 'https://www.behance.net/13utopia',
 } as const;
 
 export const OG_IMAGE = '/wp-content/uploads/2025/09/13-UTOPIA.webp';
@@ -118,6 +118,12 @@ export const PAGE_SEO: Record<string, PageSeo> = {
       'Explore selected SEO, marketing, web, and CGI projects delivered by 13 UTOPiA for brands that needed growth and standout creative.',
     answer:
       'The 13 UTOPiA portfolio showcases digital marketing, SEO, website, and CGI projects produced for clients seeking stronger online performance and brand presence.',
+  },
+  '/work': {
+    path: '/work',
+    title: 'Work — UTOPIANVERSE Project Showcase',
+    description:
+      'Explore the UTOPIANVERSE, an interactive 3D showcase of branding, video, CGI and web projects created by 13 UTOPiA for its clients.',
   },
   '/blog': {
     path: '/blog',

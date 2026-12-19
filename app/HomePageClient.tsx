@@ -271,7 +271,7 @@ export default function Page() {
 
 	<div class="cssload-inner cssload-two"></div>
 	<div class="cssload-inner cssload-three"></div>
-</div></div><!-- Google Tag Manager (noscript) -->
+<!-- Google Tag Manager (noscript) -->
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PV7NKT5X"
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
@@ -290,46 +290,46 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 				<div class="elementor-widget-container">
 								<nav aria-label="Menu" class="elementor-nav-menu--main elementor-nav-menu__container elementor-nav-menu--layout-horizontal e--pointer-underline e--animation-fade">
 				<ul id="menu-1-481a75a" class="elementor-nav-menu"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home current-menu-item page_item page-item-16636 current_page_item menu-item-16842"><a href="/" aria-current="page" class="elementor-item elementor-item-active">Home</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13381"><a href="/about-us/" class="elementor-item">About Us</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13381"><a href="/about-us" class="elementor-item">About Us</a></li>
 <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-work"><a href="/work" class="elementor-item">Work</a></li>
 <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-8644"><a href="#" class="elementor-item elementor-item-anchor">Services</a>
 <ul class="sub-menu elementor-nav-menu--dropdown">
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13382"><a href="/search-engine-optimization/" class="elementor-sub-item">Search Engine Optimization</a></li>
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13763"><a href="/digital-marketing/" class="elementor-sub-item">Digital Marketing</a></li>
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13770"><a href="/web-development/" class="elementor-sub-item">Web Development</a></li>
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13762"><a href="/cgi-videos/" class="elementor-sub-item">CGI Videos</a></li>
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13765"><a href="/online-reputation-management/" class="elementor-sub-item">Online Reputation Management</a></li>
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13764"><a href="/email-marketing/" class="elementor-sub-item">Email Marketing</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13382"><a href="/search-engine-optimization" class="elementor-sub-item">Search Engine Optimization</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13763"><a href="/digital-marketing" class="elementor-sub-item">Digital Marketing</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13770"><a href="/web-development" class="elementor-sub-item">Web Development</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13762"><a href="/cgi-videos" class="elementor-sub-item">CGI Videos</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13765"><a href="/online-reputation-management" class="elementor-sub-item">Online Reputation Management</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13764"><a href="/email-marketing" class="elementor-sub-item">Email Marketing</a></li>
 </ul>
 </li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-19924"><a href="/blog/" class="elementor-item">Blog</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13383"><a href="/contact-us/" class="elementor-item">Contact Us</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-19924"><a href="/blog" class="elementor-item">Blog</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13383"><a href="/contact-us" class="elementor-item">Contact Us</a></li>
 </ul>			</nav>
 					<div class="elementor-menu-toggle" role="button" tabindex="0" aria-label="Menu Toggle" aria-expanded="false">
 			<svg aria-hidden="true" role="presentation" class="elementor-menu-toggle__icon--open e-font-icon-svg e-eicon-menu-bar" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M104 333H896C929 333 958 304 958 271S929 208 896 208H104C71 208 42 237 42 271S71 333 104 333ZM104 583H896C929 583 958 554 958 521S929 458 896 458H104C71 458 42 487 42 521S71 583 104 583ZM104 833H896C929 833 958 804 958 771S929 708 896 708H104C71 708 42 737 42 771S71 833 104 833Z"></path></svg><svg aria-hidden="true" role="presentation" class="elementor-menu-toggle__icon--close e-font-icon-svg e-eicon-close" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M742 167L500 408 258 167C246 154 233 150 217 150 196 150 179 158 167 167 154 179 150 196 150 212 150 229 154 242 171 254L408 500 167 742C138 771 138 800 167 829 196 858 225 858 254 829L496 587 738 829C750 842 767 846 783 846 800 846 817 842 829 829 842 817 846 804 846 783 846 767 842 750 829 737L588 500 833 258C863 229 863 200 833 171 804 137 775 137 742 167Z"></path></svg>		</div>
 					<nav class="elementor-nav-menu--dropdown elementor-nav-menu__container" aria-hidden="true">
 				<ul id="menu-2-481a75a" class="elementor-nav-menu"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home current-menu-item page_item page-item-16636 current_page_item menu-item-16842"><a href="/" aria-current="page" class="elementor-item elementor-item-active" tabindex="-1">Home</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13381"><a href="/about-us/" class="elementor-item" tabindex="-1">About Us</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13381"><a href="/about-us" class="elementor-item" tabindex="-1">About Us</a></li>
 <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-work"><a href="/work" class="elementor-item" tabindex="-1">Work</a></li>
 <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-8644"><a href="#" class="elementor-item elementor-item-anchor" tabindex="-1">Services</a>
 <ul class="sub-menu elementor-nav-menu--dropdown">
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13382"><a href="/search-engine-optimization/" class="elementor-sub-item" tabindex="-1">Search Engine Optimization</a></li>
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13763"><a href="/digital-marketing/" class="elementor-sub-item" tabindex="-1">Digital Marketing</a></li>
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13770"><a href="/web-development/" class="elementor-sub-item" tabindex="-1">Web Development</a></li>
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13762"><a href="/cgi-videos/" class="elementor-sub-item" tabindex="-1">CGI Videos</a></li>
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13765"><a href="/online-reputation-management/" class="elementor-sub-item" tabindex="-1">Online Reputation Management</a></li>
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13764"><a href="/email-marketing/" class="elementor-sub-item" tabindex="-1">Email Marketing</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13382"><a href="/search-engine-optimization" class="elementor-sub-item" tabindex="-1">Search Engine Optimization</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13763"><a href="/digital-marketing" class="elementor-sub-item" tabindex="-1">Digital Marketing</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13770"><a href="/web-development" class="elementor-sub-item" tabindex="-1">Web Development</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13762"><a href="/cgi-videos" class="elementor-sub-item" tabindex="-1">CGI Videos</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13765"><a href="/online-reputation-management" class="elementor-sub-item" tabindex="-1">Online Reputation Management</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13764"><a href="/email-marketing" class="elementor-sub-item" tabindex="-1">Email Marketing</a></li>
 </ul>
 </li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-19924"><a href="/blog/" class="elementor-item" tabindex="-1">Blog</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13383"><a href="/contact-us/" class="elementor-item" tabindex="-1">Contact Us</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-19924"><a href="/blog" class="elementor-item" tabindex="-1">Blog</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13383"><a href="/contact-us" class="elementor-item" tabindex="-1">Contact Us</a></li>
 </ul>			</nav>
 						</div>
 				</div>
 				<div class="elementor-element elementor-element-c0803bd elementor-widget-mobile__width-initial elementor-hidden-mobile_extra wcf-starter-animations-none elementor-widget elementor-widget-image" data-id="c0803bd" data-element_type="widget" data-e-type="widget" data-settings="{&quot;wcf_starter_animations&quot;:&quot;none&quot;,&quot;wcf_anim_duration&quot;:1000,&quot;wcf_anim_delay&quot;:0,&quot;wcf_anim_ease&quot;:&quot;ease&quot;}" data-widget_type="image.default">
 				<div class="elementor-widget-container">
 																<a href="/">
-							<img width="768" height="305" class="attachment-large size-large wp-image-8655" alt="" srcset="/wp-content/uploads/2024/06/13-utopia-logo-012.png 1691w, /wp-content/uploads/2024/06/13-utopia-logo-012-350x139.png 350w, /wp-content/uploads/2024/06/13-utopia-logo-012-300x119.png 300w, /wp-content/uploads/2024/06/13-utopia-logo-012-768x305.png 768w, /wp-content/uploads/2024/06/13-utopia-logo-012-1024x406.png 1024w, /wp-content/uploads/2024/06/13-utopia-logo-012-1536x609.png 1536w" sizes="(max-width: 768px) 48vw, 220px" src="/wp-content/uploads/2024/06/13-utopia-logo-012-768x305.png">								</a>
+							<img width="768" height="305" class="attachment-large size-large wp-image-8655" alt="13 UTOPiA" srcset="/wp-content/uploads/2024/06/13-utopia-logo-012.png 1691w, /wp-content/uploads/2024/06/13-utopia-logo-012-350x139.png 350w, /wp-content/uploads/2024/06/13-utopia-logo-012-300x119.png 300w, /wp-content/uploads/2024/06/13-utopia-logo-012-768x305.png 768w, /wp-content/uploads/2024/06/13-utopia-logo-012-1024x406.png 1024w, /wp-content/uploads/2024/06/13-utopia-logo-012-1536x609.png 1536w" sizes="(max-width: 768px) 48vw, 220px" src="/wp-content/uploads/2024/06/13-utopia-logo-012-768x305.png">								</a>
 															</div>
 				</div>
 				</div>
@@ -342,39 +342,39 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 				<div class="elementor-widget-container">
 								<nav aria-label="Menu" class="elementor-nav-menu--main elementor-nav-menu__container elementor-nav-menu--layout-horizontal e--pointer-underline e--animation-fade">
 				<ul id="menu-1-a587e79" class="elementor-nav-menu"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home current-menu-item page_item page-item-16636 current_page_item menu-item-16842"><a href="/" aria-current="page" class="elementor-item elementor-item-active">Home</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13381"><a href="/about-us/" class="elementor-item">About Us</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13381"><a href="/about-us" class="elementor-item">About Us</a></li>
 <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-work"><a href="/work" class="elementor-item">Work</a></li>
 <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-8644"><a href="#" class="elementor-item elementor-item-anchor">Services</a>
 <ul class="sub-menu elementor-nav-menu--dropdown">
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13382"><a href="/search-engine-optimization/" class="elementor-sub-item">Search Engine Optimization</a></li>
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13763"><a href="/digital-marketing/" class="elementor-sub-item">Digital Marketing</a></li>
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13770"><a href="/web-development/" class="elementor-sub-item">Web Development</a></li>
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13762"><a href="/cgi-videos/" class="elementor-sub-item">CGI Videos</a></li>
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13765"><a href="/online-reputation-management/" class="elementor-sub-item">Online Reputation Management</a></li>
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13764"><a href="/email-marketing/" class="elementor-sub-item">Email Marketing</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13382"><a href="/search-engine-optimization" class="elementor-sub-item">Search Engine Optimization</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13763"><a href="/digital-marketing" class="elementor-sub-item">Digital Marketing</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13770"><a href="/web-development" class="elementor-sub-item">Web Development</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13762"><a href="/cgi-videos" class="elementor-sub-item">CGI Videos</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13765"><a href="/online-reputation-management" class="elementor-sub-item">Online Reputation Management</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13764"><a href="/email-marketing" class="elementor-sub-item">Email Marketing</a></li>
 </ul>
 </li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-19924"><a href="/blog/" class="elementor-item">Blog</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13383"><a href="/contact-us/" class="elementor-item">Contact Us</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-19924"><a href="/blog" class="elementor-item">Blog</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13383"><a href="/contact-us" class="elementor-item">Contact Us</a></li>
 </ul>			</nav>
 					<div class="elementor-menu-toggle" role="button" tabindex="0" aria-label="Menu Toggle" aria-expanded="false">
 			<svg aria-hidden="true" role="presentation" class="elementor-menu-toggle__icon--open e-font-icon-svg e-eicon-menu-bar" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M104 333H896C929 333 958 304 958 271S929 208 896 208H104C71 208 42 237 42 271S71 333 104 333ZM104 583H896C929 583 958 554 958 521S929 458 896 458H104C71 458 42 487 42 521S71 583 104 583ZM104 833H896C929 833 958 804 958 771S929 708 896 708H104C71 708 42 737 42 771S71 833 104 833Z"></path></svg><svg aria-hidden="true" role="presentation" class="elementor-menu-toggle__icon--close e-font-icon-svg e-eicon-close" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg"><path d="M742 167L500 408 258 167C246 154 233 150 217 150 196 150 179 158 167 167 154 179 150 196 150 212 150 229 154 242 171 254L408 500 167 742C138 771 138 800 167 829 196 858 225 858 254 829L496 587 738 829C750 842 767 846 783 846 800 846 817 842 829 829 842 817 846 804 846 783 846 767 842 750 829 737L588 500 833 258C863 229 863 200 833 171 804 137 775 137 742 167Z"></path></svg>		</div>
 					<nav class="elementor-nav-menu--dropdown elementor-nav-menu__container" aria-hidden="true">
 				<ul id="menu-2-a587e79" class="elementor-nav-menu"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home current-menu-item page_item page-item-16636 current_page_item menu-item-16842"><a href="/" aria-current="page" class="elementor-item elementor-item-active" tabindex="-1">Home</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13381"><a href="/about-us/" class="elementor-item" tabindex="-1">About Us</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13381"><a href="/about-us" class="elementor-item" tabindex="-1">About Us</a></li>
 <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-work"><a href="/work" class="elementor-item" tabindex="-1">Work</a></li>
 <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-8644"><a href="#" class="elementor-item elementor-item-anchor" tabindex="-1">Services</a>
 <ul class="sub-menu elementor-nav-menu--dropdown">
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13382"><a href="/search-engine-optimization/" class="elementor-sub-item" tabindex="-1">Search Engine Optimization</a></li>
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13763"><a href="/digital-marketing/" class="elementor-sub-item" tabindex="-1">Digital Marketing</a></li>
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13770"><a href="/web-development/" class="elementor-sub-item" tabindex="-1">Web Development</a></li>
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13762"><a href="/cgi-videos/" class="elementor-sub-item" tabindex="-1">CGI Videos</a></li>
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13765"><a href="/online-reputation-management/" class="elementor-sub-item" tabindex="-1">Online Reputation Management</a></li>
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13764"><a href="/email-marketing/" class="elementor-sub-item" tabindex="-1">Email Marketing</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13382"><a href="/search-engine-optimization" class="elementor-sub-item" tabindex="-1">Search Engine Optimization</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13763"><a href="/digital-marketing" class="elementor-sub-item" tabindex="-1">Digital Marketing</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13770"><a href="/web-development" class="elementor-sub-item" tabindex="-1">Web Development</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13762"><a href="/cgi-videos" class="elementor-sub-item" tabindex="-1">CGI Videos</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13765"><a href="/online-reputation-management" class="elementor-sub-item" tabindex="-1">Online Reputation Management</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13764"><a href="/email-marketing" class="elementor-sub-item" tabindex="-1">Email Marketing</a></li>
 </ul>
 </li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-19924"><a href="/blog/" class="elementor-item" tabindex="-1">Blog</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13383"><a href="/contact-us/" class="elementor-item" tabindex="-1">Contact Us</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-19924"><a href="/blog" class="elementor-item" tabindex="-1">Blog</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13383"><a href="/contact-us" class="elementor-item" tabindex="-1">Contact Us</a></li>
 </ul>			</nav>
 						</div>
 				</div>
@@ -382,25 +382,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 		<div class="elementor-element elementor-element-003b0ba e-con-full e-flex wcf-starter-animations-none e-con e-child" data-id="003b0ba" data-element_type="container" data-e-type="container" data-settings="{&quot;wcf_enable_cursor_hover_effect_text&quot;:&quot;View&quot;}">
 				<div class="elementor-element elementor-element-4428926 elementor-widget-mobile__width-initial elementor-hidden-widescreen elementor-hidden-desktop elementor-hidden-laptop elementor-hidden-tablet_extra elementor-hidden-tablet elementor-hidden-mobile wcf-starter-animations-none elementor-widget elementor-widget-image" data-id="4428926" data-element_type="widget" data-e-type="widget" data-settings="{&quot;wcf_starter_animations&quot;:&quot;none&quot;,&quot;wcf_anim_duration&quot;:1000,&quot;wcf_anim_delay&quot;:0,&quot;wcf_anim_ease&quot;:&quot;ease&quot;}" data-widget_type="image.default">
 				<div class="elementor-widget-container">
-															<img width="768" height="305" class="attachment-large size-large wp-image-8655" alt="" srcset="/wp-content/uploads/2024/06/13-utopia-logo-012.png 1691w, /wp-content/uploads/2024/06/13-utopia-logo-012-350x139.png 350w, /wp-content/uploads/2024/06/13-utopia-logo-012-300x119.png 300w, /wp-content/uploads/2024/06/13-utopia-logo-012-768x305.png 768w, /wp-content/uploads/2024/06/13-utopia-logo-012-1024x406.png 1024w, /wp-content/uploads/2024/06/13-utopia-logo-012-1536x609.png 1536w" sizes="(max-width: 768px) 48vw, 220px" src="/wp-content/uploads/2024/06/13-utopia-logo-012-768x305.png">															</div>
+															<img width="768" height="305" class="attachment-large size-large wp-image-8655" alt="13 UTOPiA" srcset="/wp-content/uploads/2024/06/13-utopia-logo-012.png 1691w, /wp-content/uploads/2024/06/13-utopia-logo-012-350x139.png 350w, /wp-content/uploads/2024/06/13-utopia-logo-012-300x119.png 300w, /wp-content/uploads/2024/06/13-utopia-logo-012-768x305.png 768w, /wp-content/uploads/2024/06/13-utopia-logo-012-1024x406.png 1024w, /wp-content/uploads/2024/06/13-utopia-logo-012-1536x609.png 1536w" sizes="(max-width: 768px) 48vw, 220px" src="/wp-content/uploads/2024/06/13-utopia-logo-012-768x305.png">															</div>
 				</div>
 				</div>
 				</div>
 				</div>
-			<!DOCTYPE html>
-<html lang="en-US" prefix="og: https://ogp.me/ns#">
-<head>
-	<meta charset="UTF-8" />
-	<meta name="viewport" content="width=device-width, initial-scale=1" />
-	<link rel="profile" href="http://gmpg.org/xfn/11" />
-	<link rel="pingback" href="/xmlrpc.php" />
-	</head>
-
-<body class="home wp-singular page-template page-template-elementor_header_footer page page-id-16636 wp-theme-arolax wp-child-theme-arolax-child theme-arolax woocommerce-no-js ehf-header ehf-template-arolax ehf-stylesheet-arolax-child wcf-preloader-active joya-gl-blog arolax-base elementor-default elementor-template-full-width elementor-kit-3 elementor-page elementor-page-16636">
+			
 
 	<div class="cssload-inner cssload-two"></div>
 	<div class="cssload-inner cssload-three"></div>
-</div></div><!-- Google Tag Manager (noscript) -->
+</div><!-- Google Tag Manager (noscript) -->
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PV7NKT5X"
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
@@ -417,7 +408,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 		<header id="masthead" itemscope="itemscope" itemtype="https://schema.org/WPHeader">
 			<p class="main-title bhf-hidden" itemprop="headline"><a href="/" title="13 UTOPIA" rel="home">13 UTOPIA</a></p>
-			<style>.elementor-17959 .elementor-element.elementor-element-01ec82b{--display:flex;--flex-direction:row;--container-widget-width:initial;--container-widget-height:100%;--container-widget-flex-grow:1;--container-widget-align-self:stretch;--flex-wrap-mobile:wrap;--gap:0px 0px;--row-gap:0px;--column-gap:0px;--margin-top:0px;--margin-bottom:0px;--margin-left:0px;--margin-right:0px;--padding-top:1.5vw;--padding-bottom:1.5vw;--padding-left:0vw;--padding-right:0vw;--z-index:10000;}.elementor-17959 .elementor-element.elementor-element-01ec82b:not(.elementor-motion-effects-element-type-background), .elementor-17959 .elementor-element.elementor-element-01ec82b > .elementor-motion-effects-container > .elementor-motion-effects-layer{background-color:transparent;background-image:linear-gradient(180deg, #00000099 48%, #00000000 100%);}.elementor-17959 .elementor-element.elementor-element-01ec82b .wcf-image-hover{background-image:url( /wp-content/plugins/elementor/assets/images/placeholder.png );}.elementor-17959 .elementor-element.elementor-element-11563fa{--display:flex;--flex-direction:column;--container-widget-width:calc( ( 1 - var( --container-widget-flex-grow ) ) * 100% );--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;--justify-content:center;--align-items:flex-end;--margin-top:0px;--margin-bottom:0px;--margin-left:0px;--margin-right:0px;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px;}.elementor-17959 .elementor-element.elementor-element-11563fa .wcf-image-hover{background-image:url( /wp-content/plugins/elementor/assets/images/placeholder.png );}.elementor-widget-wcf--site-logo .widget-image-caption{color:var( --e-global-color-text );font-family:var( --e-global-typography-text-font-family ), Sans-serif;font-weight:var( --e-global-typography-text-font-weight );}.elementor-17959 .elementor-element.elementor-element-6b5a46f > .elementor-widget-container{margin:0vw -3vw 0vw 4vw;padding:0vw 0vw 0vw 0vw;}.elementor-17959 .elementor-element.elementor-element-6b5a46f{text-align:right;}.elementor-17959 .elementor-element.elementor-element-6b5a46f img{width:73%;}.elementor-17959 .elementor-element.elementor-element-143806d{--display:flex;--flex-direction:column;--container-widget-width:calc( ( 1 - var( --container-widget-flex-grow ) ) * 100% );--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;--justify-content:center;--align-items:center;}.elementor-17959 .elementor-element.elementor-element-143806d.e-con{--flex-grow:0;--flex-shrink:0;}.elementor-17959 .elementor-element.elementor-element-143806d .wcf-image-hover{background-image:url( /wp-content/plugins/elementor/assets/images/placeholder.png );}.elementor-17959 .elementor-element.elementor-element-df73bd8 .desktop-menu-active .sub-menu{background-color:#000000;padding:10px 0px 10px 0px;}.elementor-17959 .elementor-element.elementor-element-df73bd8 .desktop-menu-active .sub-menu .menu-item a{background-color:#000000;font-size:1.1vw;border-style:none;padding:10px 10px 10px 15px;fill:#FFFFFF;color:#FFFFFF;}.elementor-17959 .elementor-element.elementor-element-df73bd8 .desktop-menu-active .sub-menu .menu-item a:hover, .elementor-17959 .elementor-element.elementor-element-df73bd8 .desktop-menu-active .sub-menu .menu-item a:focus{background-color:#FFFFFF;color:#000000;fill:#000000;}.elementor-17959 .elementor-element.elementor-element-df73bd8 .desktop-menu-active .menu-item a{font-family:"Roboto", Sans-serif;font-size:1.1vw;font-weight:600;text-transform:uppercase;fill:#FFFFFF;color:#FFFFFF;}.elementor-17959 .elementor-element.elementor-element-df73bd8 .nav-back-link{gap:50px;}.elementor-17959 .elementor-element.elementor-element-c54568d{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;--margin-top:0px;--margin-bottom:0px;--margin-left:0px;--margin-right:0px;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px;}.elementor-17959 .elementor-element.elementor-element-c54568d.e-con{--flex-grow:0;--flex-shrink:0;}.elementor-17959 .elementor-element.elementor-element-c54568d .wcf-image-hover{background-image:url( /wp-content/plugins/elementor/assets/images/placeholder.png );}.elementor-17959 .elementor-element.elementor-element-3c09be8{--grid-template-columns:repeat(0, auto);width:var( --container-widget-width, 100% );max-width:100%;--container-widget-width:100%;--container-widget-flex-grow:0;--icon-size:1.5vw;--grid-column-gap:5px;--grid-row-gap:0px;}.elementor-17959 .elementor-element.elementor-element-3c09be8 .elementor-widget-container{text-align:right;}.elementor-17959 .elementor-element.elementor-element-3c09be8 .elementor-social-icon{background-color:#000000;--icon-padding:0.5em;}.elementor-17959 .elementor-element.elementor-element-3c09be8 .elementor-social-icon i{color:#FFFFFF;}.elementor-17959 .elementor-element.elementor-element-3c09be8 .elementor-social-icon svg{fill:#FFFFFF;}.elementor-17959 .elementor-element.elementor-element-3c09be8 .elementor-social-icon:hover{background-color:#1F1F1F;}@media(max-width:1366px){.elementor-17959 .elementor-element.elementor-element-3c09be8 > .elementor-widget-container{margin:0px 0px 0px 0px;padding:0px 0px 0px 0px;}}@media(max-width:1200px){.elementor-17959 .elementor-element.elementor-element-01ec82b{--justify-content:center;--align-items:center;--container-widget-width:calc( ( 1 - var( --container-widget-flex-grow ) ) * 100% );}.elementor-17959 .elementor-element.elementor-element-11563fa{--margin-top:0px;--margin-bottom:0px;--margin-left:0px;--margin-right:0px;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px;}.elementor-17959 .elementor-element.elementor-element-6b5a46f > .elementor-widget-container{margin:0vw 0vw 0vw 0vw;padding:0vw 0vw 0vw 0vw;}.elementor-17959 .elementor-element.elementor-element-6b5a46f{text-align:right;}.elementor-17959 .elementor-element.elementor-element-143806d{--justify-content:center;--margin-top:0px;--margin-bottom:0px;--margin-left:0px;--margin-right:0px;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px;}.elementor-17959 .elementor-element.elementor-element-df73bd8 > .elementor-widget-container{margin:0px 0px 0px 0px;padding:0px 0px 0px 0px;}.elementor-17959 .elementor-element.elementor-element-c54568d{--justify-content:center;--align-items:center;--container-widget-width:calc( ( 1 - var( --container-widget-flex-grow ) ) * 100% );}}@media(max-width:1024px){.elementor-17959 .elementor-element.elementor-element-11563fa{--margin-top:0px;--margin-bottom:0px;--margin-left:0px;--margin-right:0px;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px;}.elementor-17959 .elementor-element.elementor-element-6b5a46f > .elementor-widget-container{margin:0px 0px 0px 0px;padding:0px 0px 0px 0px;}.elementor-17959 .elementor-element.elementor-element-6b5a46f img{width:82%;}.elementor-17959 .elementor-element.elementor-element-143806d{--justify-content:center;--align-items:flex-end;--container-widget-width:calc( ( 1 - var( --container-widget-flex-grow ) ) * 100% );--margin-top:0px;--margin-bottom:0px;--margin-left:0px;--margin-right:0px;--padding-top:0vw;--padding-bottom:0vw;--padding-left:0vw;--padding-right:0vw;}.elementor-17959 .elementor-element.elementor-element-143806d.e-con{--align-self:flex-end;}.elementor-17959 .elementor-element.elementor-element-df73bd8{width:var( --container-widget-width, 3.5% );max-width:3.5%;--container-widget-width:3.5%;--container-widget-flex-grow:0;z-index:4;}.elementor-17959 .elementor-element.elementor-element-df73bd8 > .elementor-widget-container{margin:0.5vw 0vw 0vw 0vw;padding:0vw 0vw 0vw 0vw;}}@media(max-width:767px){.elementor-17959 .elementor-element.elementor-element-143806d{--width:67.2%;}.elementor-17959 .elementor-element.elementor-element-df73bd8{z-index:999;}.elementor-17959 .elementor-element.elementor-element-c54568d{--width:179.2%;}.elementor-17959 .elementor-element.elementor-element-3c09be8{--grid-template-columns:repeat(0, auto);--icon-size:6px;--grid-column-gap:5px;}.elementor-17959 .elementor-element.elementor-element-3c09be8 .elementor-widget-container{text-align:right;}.elementor-17959 .elementor-element.elementor-element-3c09be8 .elementor-social-icon{--icon-padding:0em;}}@media(min-width:768px){.elementor-17959 .elementor-element.elementor-element-11563fa{--width:14%;}.elementor-17959 .elementor-element.elementor-element-143806d{--width:70%;}.elementor-17959 .elementor-element.elementor-element-c54568d{--width:15%;}}@media(max-width:1366px) and (min-width:768px){.elementor-17959 .elementor-element.elementor-element-01ec82b{--width:100%;}}@media(max-width:1200px) and (min-width:768px){.elementor-17959 .elementor-element.elementor-element-143806d{--width:67%;}}@media(max-width:1024px) and (min-width:768px){.elementor-17959 .elementor-element.elementor-element-11563fa{--width:24%;}.elementor-17959 .elementor-element.elementor-element-143806d{--width:70%;}}/* Start custom CSS for wcf--nav-menu, class: .elementor-element-df73bd8 */.elementor-17959 .elementor-element.elementor-element-df73bd8{
+			<style>.elementor-17959 .elementor-element.elementor-element-01ec82b{--display:flex;--flex-direction:row;--container-widget-width:initial;--container-widget-height:100%;--container-widget-flex-grow:1;--container-widget-align-self:stretch;--flex-wrap-mobile:wrap;--gap:0px 0px;--row-gap:0px;--column-gap:0px;--margin-top:0px;--margin-bottom:0px;--margin-left:0px;--margin-right:0px;--padding-top:1.5vw;--padding-bottom:1.5vw;--padding-left:0vw;--padding-right:0vw;--z-index:10000;}.elementor-17959 .elementor-element.elementor-element-01ec82b:not(.elementor-motion-effects-element-type-background), .elementor-17959 .elementor-element.elementor-element-01ec82b > .elementor-motion-effects-container > .elementor-motion-effects-layer{background-color:transparent;background-image:linear-gradient(180deg, #00000099 48%, #00000000 100%);}.elementor-17959 .elementor-element.elementor-element-01ec82b .wcf-image-hover{background-image:none;}.elementor-17959 .elementor-element.elementor-element-11563fa{--display:flex;--flex-direction:column;--container-widget-width:calc( ( 1 - var( --container-widget-flex-grow ) ) * 100% );--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;--justify-content:center;--align-items:flex-end;--margin-top:0px;--margin-bottom:0px;--margin-left:0px;--margin-right:0px;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px;}.elementor-17959 .elementor-element.elementor-element-11563fa .wcf-image-hover{background-image:none;}.elementor-widget-wcf--site-logo .widget-image-caption{color:var( --e-global-color-text );font-family:var( --e-global-typography-text-font-family ), Sans-serif;font-weight:var( --e-global-typography-text-font-weight );}.elementor-17959 .elementor-element.elementor-element-6b5a46f > .elementor-widget-container{margin:0vw -3vw 0vw 4vw;padding:0vw 0vw 0vw 0vw;}.elementor-17959 .elementor-element.elementor-element-6b5a46f{text-align:right;}.elementor-17959 .elementor-element.elementor-element-6b5a46f img{width:73%;}.elementor-17959 .elementor-element.elementor-element-143806d{--display:flex;--flex-direction:column;--container-widget-width:calc( ( 1 - var( --container-widget-flex-grow ) ) * 100% );--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;--justify-content:center;--align-items:center;}.elementor-17959 .elementor-element.elementor-element-143806d.e-con{--flex-grow:0;--flex-shrink:0;}.elementor-17959 .elementor-element.elementor-element-143806d .wcf-image-hover{background-image:none;}.elementor-17959 .elementor-element.elementor-element-df73bd8 .desktop-menu-active .sub-menu{background-color:#000000;padding:10px 0px 10px 0px;}.elementor-17959 .elementor-element.elementor-element-df73bd8 .desktop-menu-active .sub-menu .menu-item a{background-color:#000000;font-size:1.1vw;border-style:none;padding:10px 10px 10px 15px;fill:#FFFFFF;color:#FFFFFF;}.elementor-17959 .elementor-element.elementor-element-df73bd8 .desktop-menu-active .sub-menu .menu-item a:hover, .elementor-17959 .elementor-element.elementor-element-df73bd8 .desktop-menu-active .sub-menu .menu-item a:focus{background-color:#FFFFFF;color:#000000;fill:#000000;}.elementor-17959 .elementor-element.elementor-element-df73bd8 .desktop-menu-active .menu-item a{font-family:"Roboto", Sans-serif;font-size:1.1vw;font-weight:600;text-transform:uppercase;fill:#FFFFFF;color:#FFFFFF;}.elementor-17959 .elementor-element.elementor-element-df73bd8 .nav-back-link{gap:50px;}.elementor-17959 .elementor-element.elementor-element-c54568d{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;--margin-top:0px;--margin-bottom:0px;--margin-left:0px;--margin-right:0px;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px;}.elementor-17959 .elementor-element.elementor-element-c54568d.e-con{--flex-grow:0;--flex-shrink:0;}.elementor-17959 .elementor-element.elementor-element-c54568d .wcf-image-hover{background-image:none;}.elementor-17959 .elementor-element.elementor-element-3c09be8{--grid-template-columns:repeat(0, auto);width:var( --container-widget-width, 100% );max-width:100%;--container-widget-width:100%;--container-widget-flex-grow:0;--icon-size:1.5vw;--grid-column-gap:5px;--grid-row-gap:0px;}.elementor-17959 .elementor-element.elementor-element-3c09be8 .elementor-widget-container{text-align:right;}.elementor-17959 .elementor-element.elementor-element-3c09be8 .elementor-social-icon{background-color:#000000;--icon-padding:0.5em;}.elementor-17959 .elementor-element.elementor-element-3c09be8 .elementor-social-icon i{color:#FFFFFF;}.elementor-17959 .elementor-element.elementor-element-3c09be8 .elementor-social-icon svg{fill:#FFFFFF;}.elementor-17959 .elementor-element.elementor-element-3c09be8 .elementor-social-icon:hover{background-color:#1F1F1F;}@media(max-width:1366px){.elementor-17959 .elementor-element.elementor-element-3c09be8 > .elementor-widget-container{margin:0px 0px 0px 0px;padding:0px 0px 0px 0px;}}@media(max-width:1200px){.elementor-17959 .elementor-element.elementor-element-01ec82b{--justify-content:center;--align-items:center;--container-widget-width:calc( ( 1 - var( --container-widget-flex-grow ) ) * 100% );}.elementor-17959 .elementor-element.elementor-element-11563fa{--margin-top:0px;--margin-bottom:0px;--margin-left:0px;--margin-right:0px;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px;}.elementor-17959 .elementor-element.elementor-element-6b5a46f > .elementor-widget-container{margin:0vw 0vw 0vw 0vw;padding:0vw 0vw 0vw 0vw;}.elementor-17959 .elementor-element.elementor-element-6b5a46f{text-align:right;}.elementor-17959 .elementor-element.elementor-element-143806d{--justify-content:center;--margin-top:0px;--margin-bottom:0px;--margin-left:0px;--margin-right:0px;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px;}.elementor-17959 .elementor-element.elementor-element-df73bd8 > .elementor-widget-container{margin:0px 0px 0px 0px;padding:0px 0px 0px 0px;}.elementor-17959 .elementor-element.elementor-element-c54568d{--justify-content:center;--align-items:center;--container-widget-width:calc( ( 1 - var( --container-widget-flex-grow ) ) * 100% );}}@media(max-width:1024px){.elementor-17959 .elementor-element.elementor-element-11563fa{--margin-top:0px;--margin-bottom:0px;--margin-left:0px;--margin-right:0px;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px;}.elementor-17959 .elementor-element.elementor-element-6b5a46f > .elementor-widget-container{margin:0px 0px 0px 0px;padding:0px 0px 0px 0px;}.elementor-17959 .elementor-element.elementor-element-6b5a46f img{width:82%;}.elementor-17959 .elementor-element.elementor-element-143806d{--justify-content:center;--align-items:flex-end;--container-widget-width:calc( ( 1 - var( --container-widget-flex-grow ) ) * 100% );--margin-top:0px;--margin-bottom:0px;--margin-left:0px;--margin-right:0px;--padding-top:0vw;--padding-bottom:0vw;--padding-left:0vw;--padding-right:0vw;}.elementor-17959 .elementor-element.elementor-element-143806d.e-con{--align-self:flex-end;}.elementor-17959 .elementor-element.elementor-element-df73bd8{width:var( --container-widget-width, 3.5% );max-width:3.5%;--container-widget-width:3.5%;--container-widget-flex-grow:0;z-index:4;}.elementor-17959 .elementor-element.elementor-element-df73bd8 > .elementor-widget-container{margin:0.5vw 0vw 0vw 0vw;padding:0vw 0vw 0vw 0vw;}}@media(max-width:767px){.elementor-17959 .elementor-element.elementor-element-143806d{--width:67.2%;}.elementor-17959 .elementor-element.elementor-element-df73bd8{z-index:999;}.elementor-17959 .elementor-element.elementor-element-c54568d{--width:179.2%;}.elementor-17959 .elementor-element.elementor-element-3c09be8{--grid-template-columns:repeat(0, auto);--icon-size:6px;--grid-column-gap:5px;}.elementor-17959 .elementor-element.elementor-element-3c09be8 .elementor-widget-container{text-align:right;}.elementor-17959 .elementor-element.elementor-element-3c09be8 .elementor-social-icon{--icon-padding:0em;}}@media(min-width:768px){.elementor-17959 .elementor-element.elementor-element-11563fa{--width:14%;}.elementor-17959 .elementor-element.elementor-element-143806d{--width:70%;}.elementor-17959 .elementor-element.elementor-element-c54568d{--width:15%;}}@media(max-width:1366px) and (min-width:768px){.elementor-17959 .elementor-element.elementor-element-01ec82b{--width:100%;}}@media(max-width:1200px) and (min-width:768px){.elementor-17959 .elementor-element.elementor-element-143806d{--width:67%;}}@media(max-width:1024px) and (min-width:768px){.elementor-17959 .elementor-element.elementor-element-11563fa{--width:24%;}.elementor-17959 .elementor-element.elementor-element-143806d{--width:70%;}}/* Start custom CSS for wcf--nav-menu, class: .elementor-element-df73bd8 */.elementor-17959 .elementor-element.elementor-element-df73bd8{
     position: static;
 }
 .wcf__nav-menu.desktop-menu-active .menu-item-has-children .sub-menu{
@@ -438,7 +429,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 				<div class="elementor-widget-container">
 										<div class="elementor-image">
 															<a href="/"						aria-label="Site Logo">
-										<img fetchpriority="high" width="768" height="305" class="attachment-full size-full wp-image-8655" alt="" srcset="/wp-content/uploads/2024/06/13-utopia-logo-012.png 1691w, /wp-content/uploads/2024/06/13-utopia-logo-012-350x139.png 350w, /wp-content/uploads/2024/06/13-utopia-logo-012-300x119.png 300w, /wp-content/uploads/2024/06/13-utopia-logo-012-768x305.png 768w, /wp-content/uploads/2024/06/13-utopia-logo-012-1024x406.png 1024w, /wp-content/uploads/2024/06/13-utopia-logo-012-1536x609.png 1536w" sizes="(max-width: 768px) 48vw, 220px" src="/wp-content/uploads/2024/06/13-utopia-logo-012-768x305.png">										</a>
+										<img fetchpriority="high" width="768" height="305" class="attachment-full size-full wp-image-8655" alt="13 UTOPiA" srcset="/wp-content/uploads/2024/06/13-utopia-logo-012.png 1691w, /wp-content/uploads/2024/06/13-utopia-logo-012-350x139.png 350w, /wp-content/uploads/2024/06/13-utopia-logo-012-300x119.png 300w, /wp-content/uploads/2024/06/13-utopia-logo-012-768x305.png 768w, /wp-content/uploads/2024/06/13-utopia-logo-012-1024x406.png 1024w, /wp-content/uploads/2024/06/13-utopia-logo-012-1536x609.png 1536w" sizes="(max-width: 768px) 48vw, 220px" src="/wp-content/uploads/2024/06/13-utopia-logo-012-768x305.png">										</a>
 																		</div>
 						</div>
 				</div>
@@ -808,20 +799,20 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <button class="wcf-menu-hamburger" type="button" aria-label="hamburger-icon">
 	            <svg aria-hidden="true" class="e-font-icon-svg e-fas-bars" viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M16 132h416c8.837 0 16-7.163 16-16V76c0-8.837-7.163-16-16-16H16C7.163 60 0 67.163 0 76v40c0 8.837 7.163 16 16 16zm0 160h416c8.837 0 16-7.163 16-16v-40c0-8.837-7.163-16-16-16H16c-8.837 0-16 7.163-16 16v40c0 8.837 7.163 16 16 16zm0 160h416c8.837 0 16-7.163 16-16v-40c0-8.837-7.163-16-16-16H16c-8.837 0-16 7.163-16 16v40c0 8.837 7.163 16 16 16z"></path></svg>            </button>
 			<div class="wcf-nav-menu-container"><ul id="menu-home" class="wcf-nav-menu-nav menu-layout-horizontal"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home current-menu-item page_item page-item-16636 current_page_item menu-item-16842"><a href="/" aria-current="page" class="wcf-nav-item">Home</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13381"><a href="/about-us/" class="wcf-nav-item">About Us</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13381"><a href="/about-us" class="wcf-nav-item">About Us</a></li>
 <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-work"><a href="/work" class="wcf-nav-item">Work</a></li>
 <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-8644"><a href="#" class="wcf-nav-item">Services<span class="wcf-submenu-indicator"><svg aria-hidden="true" class="e-font-icon-svg e-fas-angle-down" viewBox="0 0 320 512" xmlns="http://www.w3.org/2000/svg"><path d="M143 352.3L7 216.3c-9.4-9.4-9.4-24.6 0-33.9l22.6-22.6c9.4-9.4 24.6-9.4 33.9 0l96.4 96.4 96.4-96.4c9.4-9.4 24.6-9.4 33.9 0l22.6 22.6c9.4 9.4 9.4 24.6 0 33.9l-136 136c-9.2 9.4-24.4 9.4-33.8 0z"></path></svg></span></a>
 <ul class="sub-menu">
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13382"><a href="/search-engine-optimization/">Search Engine Optimization</a></li>
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13763"><a href="/digital-marketing/">Digital Marketing</a></li>
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13770"><a href="/web-development/">Web Development</a></li>
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13762"><a href="/cgi-videos/">CGI Videos</a></li>
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13765"><a href="/online-reputation-management/">Online Reputation Management</a></li>
-	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13764"><a href="/email-marketing/">Email Marketing</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13382"><a href="/search-engine-optimization">Search Engine Optimization</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13763"><a href="/digital-marketing">Digital Marketing</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13770"><a href="/web-development">Web Development</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13762"><a href="/cgi-videos">CGI Videos</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13765"><a href="/online-reputation-management">Online Reputation Management</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13764"><a href="/email-marketing">Email Marketing</a></li>
 </ul>
 </li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-19924"><a href="/blog/" class="wcf-nav-item">Blog</a></li>
-<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13383"><a href="/contact-us/" class="wcf-nav-item">Contact Us</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-19924"><a href="/blog" class="wcf-nav-item">Blog</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-13383"><a href="/contact-us" class="wcf-nav-item">Contact Us</a></li>
 </ul><button class="wcf-menu-close" type="button"><svg aria-hidden="true" class="e-font-icon-svg e-fas-times" viewBox="0 0 352 512" xmlns="http://www.w3.org/2000/svg"><path d="M242.72 256l100.07-100.07c12.28-12.28 12.28-32.19 0-44.48l-22.24-22.24c-12.28-12.28-32.19-12.28-44.48 0L176 189.28 75.93 89.21c-12.28-12.28-32.19-12.28-44.48 0L9.21 111.45c-12.28 12.28-12.28 32.19 0 44.48L109.28 256 9.21 356.07c-12.28 12.28-12.28 32.19 0 44.48l22.24 22.24c12.28 12.28 32.2 12.28 44.48 0L176 322.72l100.07 100.07c12.28 12.28 32.2 12.28 44.48 0l22.24-22.24c12.28-12.28 12.28-32.19 0-44.48L242.72 256z"></path></svg></button></div>            <div class="wcf-menu-overlay"></div>
 		</div>
 	
@@ -900,7 +891,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 				<div class="elementor-element elementor-element-a774dc8 elementor-align-right elementor-widget-laptop__width-initial elementor-mobile-align-center elementor-widget__width-initial .hero-button elementor-widget elementor-widget-button" data-id="a774dc8" data-element_type="widget" data-e-type="widget" id=".hero-button" data-widget_type="button.default">
 				<div class="elementor-widget-container">
 									<div class="elementor-button-wrapper">
-					<a class="elementor-button elementor-button-link elementor-size-sm" href="/search-engine-optimization/">
+					<a class="elementor-button elementor-button-link elementor-size-sm" href="/search-engine-optimization">
 						<span class="elementor-button-content-wrapper">
 									<span class="elementor-button-text">Explore Our SEO &amp; Marketing Services</span>
 					</span>
@@ -911,7 +902,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 				<div class="elementor-element elementor-element-3340651 elementor-align-right elementor-widget-laptop__width-initial elementor-mobile-align-center elementor-widget__width-initial .hero-button elementor-widget elementor-widget-button" data-id="3340651" data-element_type="widget" data-e-type="widget" id=".hero-button" data-widget_type="button.default">
 				<div class="elementor-widget-container">
 									<div class="elementor-button-wrapper">
-					<a class="elementor-button elementor-button-link elementor-size-sm" href="/contact-us/">
+					<a class="elementor-button elementor-button-link elementor-size-sm" href="/contact-us">
 						<span class="elementor-button-content-wrapper">
 									<span class="elementor-button-text">Get a Free Consultation</span>
 					</span>
@@ -952,7 +943,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 				<div class="elementor-element elementor-element-88502ac elementor-align-right elementor-widget-laptop__width-initial elementor-mobile-align-center elementor-widget elementor-widget-button" data-id="88502ac" data-element_type="widget" data-e-type="widget" data-widget_type="button.default">
 				<div class="elementor-widget-container">
 									<div class="elementor-button-wrapper">
-					<a class="elementor-button elementor-button-link elementor-size-sm" href="/search-engine-optimization/">
+					<a class="elementor-button elementor-button-link elementor-size-sm" href="/search-engine-optimization">
 						<span class="elementor-button-content-wrapper">
 									<span class="elementor-button-text">Explore Our SEO &amp; Marketing Services</span>
 					</span>
@@ -963,7 +954,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 				<div class="elementor-element elementor-element-205514f elementor-align-right elementor-widget-laptop__width-initial elementor-mobile-align-center elementor-widget elementor-widget-button" data-id="205514f" data-element_type="widget" data-e-type="widget" data-widget_type="button.default">
 				<div class="elementor-widget-container">
 									<div class="elementor-button-wrapper">
-					<a class="elementor-button elementor-button-link elementor-size-sm" href="/contact-us/">
+					<a class="elementor-button elementor-button-link elementor-size-sm" href="/contact-us">
 						<span class="elementor-button-content-wrapper">
 									<span class="elementor-button-text">Get a Free Consultation</span>
 					</span>
@@ -1128,7 +1119,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 				<div class="elementor-element elementor-element-d9f2b27 arolax-btn-width-full elementor-widget__width-initial elementor-widget elementor-widget-wcf--arolax-button" data-id="d9f2b27" data-element_type="widget" data-e-type="widget" data-widget_type="wcf--arolax-button.default">
 				<div class="elementor-widget-container">
 					        <div class="wc-btn-wrapper style-3">
-			                <a href="/about-us/" class="wc-btn-primary btn-text-flip">
+			                <a href="/about-us" class="wc-btn-primary btn-text-flip">
                     <span data-text="About Us">
                         About Us                    </span>
 					<i aria-hidden="true" class="arolax-theme arolax-wcf-icon icon-wcf-video"></i>                </a>
@@ -1264,7 +1255,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 		<div class="elementor-element elementor-element-0bd59b2 e-con-full e-flex wcf-starter-animations-none e-con e-child" data-id="0bd59b2" data-element_type="container" data-e-type="container" data-settings="{&quot;wcf_enable_cursor_hover_effect_text&quot;:&quot;View&quot;}">
 				<div class="elementor-element elementor-element-3bb7a4a ff wcf-starter-animations-none elementor-widget elementor-widget-heading" data-id="3bb7a4a" data-element_type="widget" data-e-type="widget" id="ff" data-settings="{&quot;wcf_starter_animations&quot;:&quot;none&quot;,&quot;wcf_anim_duration&quot;:1000,&quot;wcf_anim_delay&quot;:0,&quot;wcf_anim_ease&quot;:&quot;ease&quot;}" data-widget_type="heading.default">
 				<div class="elementor-widget-container">
-					<h2 class="elementor-heading-title elementor-size-default"><a href="/search-engine-optimization/">
+					<h2 class="elementor-heading-title elementor-size-default"><a href="/search-engine-optimization">
 SEARCH ENGINE OPTIMIZATION</a></h2>				</div>
 				</div>
 				</div>
@@ -1285,7 +1276,7 @@ SEARCH ENGINE OPTIMIZATION</a></h2>				</div>
 		<div class="elementor-element elementor-element-ba72a2e e-con-full e-flex wcf-starter-animations-none e-con e-child" data-id="ba72a2e" data-element_type="container" data-e-type="container" data-settings="{&quot;wcf_enable_cursor_hover_effect_text&quot;:&quot;View&quot;}">
 				<div class="elementor-element elementor-element-45fc7c7 ff wcf-starter-animations-none elementor-widget elementor-widget-heading" data-id="45fc7c7" data-element_type="widget" data-e-type="widget" data-settings="{&quot;wcf_starter_animations&quot;:&quot;none&quot;,&quot;wcf_anim_duration&quot;:1000,&quot;wcf_anim_delay&quot;:0,&quot;wcf_anim_ease&quot;:&quot;ease&quot;}" data-widget_type="heading.default">
 				<div class="elementor-widget-container">
-					<h2 class="elementor-heading-title elementor-size-default"><a href="/digital-marketing/">DIGITAL MARKETING</a></h2>				</div>
+					<h2 class="elementor-heading-title elementor-size-default"><a href="/digital-marketing">DIGITAL MARKETING</a></h2>				</div>
 				</div>
 				</div>
 		<div class="elementor-element elementor-element-dcbc384 e-con-full e-flex wcf-starter-animations-none e-con e-child" data-id="dcbc384" data-element_type="container" data-e-type="container" data-settings="{&quot;wcf_enable_cursor_hover_effect_text&quot;:&quot;View&quot;}">
@@ -1305,7 +1296,7 @@ SEARCH ENGINE OPTIMIZATION</a></h2>				</div>
 		<div class="elementor-element elementor-element-bdde1b5 e-con-full e-flex wcf-starter-animations-none e-con e-child" data-id="bdde1b5" data-element_type="container" data-e-type="container" data-settings="{&quot;wcf_enable_cursor_hover_effect_text&quot;:&quot;View&quot;}">
 				<div class="elementor-element elementor-element-b4ebd2a ff wcf-starter-animations-none elementor-widget elementor-widget-heading" data-id="b4ebd2a" data-element_type="widget" data-e-type="widget" data-settings="{&quot;wcf_starter_animations&quot;:&quot;none&quot;,&quot;wcf_anim_duration&quot;:1000,&quot;wcf_anim_delay&quot;:0,&quot;wcf_anim_ease&quot;:&quot;ease&quot;}" data-widget_type="heading.default">
 				<div class="elementor-widget-container">
-					<h2 class="elementor-heading-title elementor-size-default"><a href="/web-development/">WEB DEVELOPMENT</a></h2>				</div>
+					<h2 class="elementor-heading-title elementor-size-default"><a href="/web-development">WEB DEVELOPMENT</a></h2>				</div>
 				</div>
 				</div>
 		<div class="elementor-element elementor-element-0b60200 e-con-full e-flex wcf-starter-animations-none e-con e-child" data-id="0b60200" data-element_type="container" data-e-type="container" data-settings="{&quot;wcf_enable_cursor_hover_effect_text&quot;:&quot;View&quot;}">
@@ -1325,7 +1316,7 @@ SEARCH ENGINE OPTIMIZATION</a></h2>				</div>
 		<div class="elementor-element elementor-element-66c82a9 e-con-full e-flex wcf-starter-animations-none e-con e-child" data-id="66c82a9" data-element_type="container" data-e-type="container" data-settings="{&quot;wcf_enable_cursor_hover_effect_text&quot;:&quot;View&quot;}">
 				<div class="elementor-element elementor-element-0aa6b5b ff wcf-starter-animations-none elementor-widget elementor-widget-heading" data-id="0aa6b5b" data-element_type="widget" data-e-type="widget" data-settings="{&quot;wcf_starter_animations&quot;:&quot;none&quot;,&quot;wcf_anim_duration&quot;:1000,&quot;wcf_anim_delay&quot;:0,&quot;wcf_anim_ease&quot;:&quot;ease&quot;}" data-widget_type="heading.default">
 				<div class="elementor-widget-container">
-					<h2 class="elementor-heading-title elementor-size-default"><a href="/cgi-videos/">CGI VIDEOS</a></h2>				</div>
+					<h2 class="elementor-heading-title elementor-size-default"><a href="/cgi-videos">CGI VIDEOS</a></h2>				</div>
 				</div>
 				</div>
 		<div class="elementor-element elementor-element-f90a3d2 e-con-full e-flex wcf-starter-animations-none e-con e-child" data-id="f90a3d2" data-element_type="container" data-e-type="container" data-settings="{&quot;wcf_enable_cursor_hover_effect_text&quot;:&quot;View&quot;}">
@@ -1345,7 +1336,7 @@ SEARCH ENGINE OPTIMIZATION</a></h2>				</div>
 		<div class="elementor-element elementor-element-58f62eb e-con-full e-flex wcf-starter-animations-none e-con e-child" data-id="58f62eb" data-element_type="container" data-e-type="container" data-settings="{&quot;wcf_enable_cursor_hover_effect_text&quot;:&quot;View&quot;}">
 				<div class="elementor-element elementor-element-2d0215e ff wcf-starter-animations-none elementor-widget elementor-widget-heading" data-id="2d0215e" data-element_type="widget" data-e-type="widget" data-settings="{&quot;wcf_starter_animations&quot;:&quot;none&quot;,&quot;wcf_anim_duration&quot;:1000,&quot;wcf_anim_delay&quot;:0,&quot;wcf_anim_ease&quot;:&quot;ease&quot;}" data-widget_type="heading.default">
 				<div class="elementor-widget-container">
-					<h2 class="elementor-heading-title elementor-size-default"><a href="/online-reputation-management/">ORM</a></h2>				</div>
+					<h2 class="elementor-heading-title elementor-size-default"><a href="/online-reputation-management">ORM</a></h2>				</div>
 				</div>
 				</div>
 		<div class="elementor-element elementor-element-ccb3ef7 e-con-full e-flex wcf-starter-animations-none e-con e-child" data-id="ccb3ef7" data-element_type="container" data-e-type="container" data-settings="{&quot;wcf_enable_cursor_hover_effect_text&quot;:&quot;View&quot;}">
@@ -1365,7 +1356,7 @@ SEARCH ENGINE OPTIMIZATION</a></h2>				</div>
 		<div class="elementor-element elementor-element-9b20ff7 e-con-full e-flex wcf-starter-animations-none e-con e-child" data-id="9b20ff7" data-element_type="container" data-e-type="container" data-settings="{&quot;wcf_enable_cursor_hover_effect_text&quot;:&quot;View&quot;}">
 				<div class="elementor-element elementor-element-8a631cc ff wcf-starter-animations-none elementor-widget elementor-widget-heading" data-id="8a631cc" data-element_type="widget" data-e-type="widget" data-settings="{&quot;wcf_starter_animations&quot;:&quot;none&quot;,&quot;wcf_anim_duration&quot;:1000,&quot;wcf_anim_delay&quot;:0,&quot;wcf_anim_ease&quot;:&quot;ease&quot;}" data-widget_type="heading.default">
 				<div class="elementor-widget-container">
-					<h2 class="elementor-heading-title elementor-size-default"><a href="/email-marketing/">EMAIL MARKETING</a></h2>				</div>
+					<h2 class="elementor-heading-title elementor-size-default"><a href="/email-marketing">EMAIL MARKETING</a></h2>				</div>
 				</div>
 				</div>
 		<div class="elementor-element elementor-element-3b371c5 e-con-full e-flex wcf-starter-animations-none e-con e-child" data-id="3b371c5" data-element_type="container" data-e-type="container" data-settings="{&quot;wcf_enable_cursor_hover_effect_text&quot;:&quot;View&quot;}">
@@ -1480,7 +1471,7 @@ SEARCH ENGINE OPTIMIZATION</a></h2>				</div>
 				<div class="elementor-element elementor-element-7be9cd0 elementor-widget elementor-widget-wcf--button" data-id="7be9cd0" data-element_type="widget" data-e-type="widget" data-widget_type="wcf--button.default">
 				<div class="elementor-widget-container">
 							<div class="wcf__btn icon-position-after">
-							<a href="/contact-us/" class="wcf-btn-default btn-hover-none">
+							<a href="/contact-us" class="wcf-btn-default btn-hover-none">
 					<svg xmlns="http://www.w3.org/2000/svg" width="21" height="7" viewBox="0 0 21 7" fill="none"><path fill-rule="evenodd" clip-rule="evenodd" d="M11.726 0.366792C12.0758 -0.0606525 12.7058 -0.123655 13.1332 0.226073L20.8014 6.50003H1C0.447715 6.50003 0 6.05231 0 5.50003C0 4.94775 0.447715 4.50003 1 4.50003H15.1986L11.8668 1.77399C11.4393 1.42426 11.3763 0.794237 11.726 0.366792Z" fill="white"></path></svg>					Contact Us				</a>
 						</div>
 						</div>
@@ -1495,7 +1486,7 @@ SEARCH ENGINE OPTIMIZATION</a></h2>				</div>
 				<div class="elementor-widget-container">
 										<div class="elementor-image">
 															<a href="/"						aria-label="Site Logo">
-										<img width="768" height="305" class="attachment-full size-full wp-image-8655" alt="" srcset="/wp-content/uploads/2024/06/13-utopia-logo-012.png 1691w, /wp-content/uploads/2024/06/13-utopia-logo-012-350x139.png 350w, /wp-content/uploads/2024/06/13-utopia-logo-012-300x119.png 300w, /wp-content/uploads/2024/06/13-utopia-logo-012-768x305.png 768w, /wp-content/uploads/2024/06/13-utopia-logo-012-1024x406.png 1024w, /wp-content/uploads/2024/06/13-utopia-logo-012-1536x609.png 1536w" sizes="(max-width: 768px) 48vw, 220px" src="/wp-content/uploads/2024/06/13-utopia-logo-012-768x305.png">										</a>
+										<img width="768" height="305" class="attachment-full size-full wp-image-8655" alt="13 UTOPiA" srcset="/wp-content/uploads/2024/06/13-utopia-logo-012.png 1691w, /wp-content/uploads/2024/06/13-utopia-logo-012-350x139.png 350w, /wp-content/uploads/2024/06/13-utopia-logo-012-300x119.png 300w, /wp-content/uploads/2024/06/13-utopia-logo-012-768x305.png 768w, /wp-content/uploads/2024/06/13-utopia-logo-012-1024x406.png 1024w, /wp-content/uploads/2024/06/13-utopia-logo-012-1536x609.png 1536w" sizes="(max-width: 768px) 48vw, 220px" src="/wp-content/uploads/2024/06/13-utopia-logo-012-768x305.png">										</a>
 																		</div>
 						</div>
 				</div>
@@ -1531,19 +1522,19 @@ SEARCH ENGINE OPTIMIZATION</a></h2>				</div>
 				<div class="elementor-widget-container">
 							<ul class="elementor-icon-list-items">
 							<li class="elementor-icon-list-item">
-											<a href="/privacy-policy/">
+											<a href="/privacy-policy">
 
 											<span class="elementor-icon-list-text">  Privacy Policy</span>
 											</a>
 									</li>
 								<li class="elementor-icon-list-item">
-											<a href="/terms-and-condition/">
+											<a href="/terms-and-condition">
 
 											<span class="elementor-icon-list-text">Terms and Condition</span>
 											</a>
 									</li>
 								<li class="elementor-icon-list-item">
-											<a href="/refund-and-return/">
+											<a href="/refund-and-return">
 
 											<span class="elementor-icon-list-text">Refund and Return</span>
 											</a>
@@ -1581,7 +1572,7 @@ SEARCH ENGINE OPTIMIZATION</a></h2>				</div>
 			<label class="wpforms-field-label" for="wpforms-23882-field_1" >Email</label>
 			<input type="text" id="wpforms-23882-field_1" class="wpforms-field-medium" name="wpforms[fields][1]" >
 		</div>
-		<div id="wpforms-23882-field_2-container" class="wpforms-field wpforms-field-email" data-field-id="2"><label class="wpforms-field-label" for="wpforms-23882-field_2">Email <span class="wpforms-required-label" aria-hidden="true">*</span></label><input type="email" id="wpforms-23882-field_2" class="wpforms-field-large wpforms-field-required" name="wpforms[fields][2]" placeholder="Email" spellcheck="false" aria-errormessage="wpforms-23882-field_2-error" required></div></div><!-- .wpforms-field-container --><div class="wpforms-recaptcha-container wpforms-is-hcaptcha" ><div class="h-captcha" data-sitekey="f11a35a2-4886-4d72-b832-9ef2634232da"></div><input type="text" name="g-recaptcha-hidden" class="wpforms-recaptcha-hidden" style="position:absolute!important;clip:rect(0,0,0,0)!important;height:1px!important;width:1px!important;border:0!important;overflow:hidden!important;padding:0!important;margin:0!important;" data-rule-hcaptcha="1"></div><div class="wpforms-submit-container" ><input type="hidden" name="wpforms[id]" value="23882"><input type="hidden" name="page_title" value="Home"><input type="hidden" name="page_url" value="/"><input type="hidden" name="url_referer" value=""><input type="hidden" name="page_id" value="16636"><input type="hidden" name="wpforms[post_id]" value="16636"><button type="submit" name="wpforms[submit]" id="wpforms-submit-23882" class="wpforms-submit" data-alt-text="Sending..." data-submit-text="Submit" aria-live="assertive" value="wpforms-submit">Submit</button><img class="wpforms-submit-spinner" style="display: none;" width="26" height="26" alt="Loading" src="/wp-content/plugins/wpforms-lite/assets/images/submit-spin.svg"></div></form></div>  <!-- .wpforms-container -->				</div>
+		<div id="wpforms-23882-field_2-container" class="wpforms-field wpforms-field-email" data-field-id="2"><label class="wpforms-field-label" for="wpforms-23882-field_2">Email <span class="wpforms-required-label" aria-hidden="true">*</span></label><input type="email" id="wpforms-23882-field_2" class="wpforms-field-large wpforms-field-required" name="wpforms[fields][2]" placeholder="Email" spellcheck="false" aria-errormessage="wpforms-23882-field_2-error" required></div></div><!-- .wpforms-field-container --><div class="wpforms-recaptcha-container wpforms-is-hcaptcha" ><div class="h-captcha" data-sitekey="f11a35a2-4886-4d72-b832-9ef2634232da"></div><input type="text" name="g-recaptcha-hidden" class="wpforms-recaptcha-hidden" style="position:absolute!important;clip:rect(0,0,0,0)!important;height:1px!important;width:1px!important;border:0!important;overflow:hidden!important;padding:0!important;margin:0!important;" data-rule-hcaptcha="1"></div><div class="wpforms-submit-container" ><input type="hidden" name="wpforms[id]" value="23882"><input type="hidden" name="page_title" value="Home"><input type="hidden" name="page_url" value="/"><input type="hidden" name="url_referer" value=""><input type="hidden" name="page_id" value="16636"><input type="hidden" name="wpforms[post_id]" value="16636"><button type="submit" name="wpforms[submit]" id="wpforms-submit-23882" class="wpforms-submit" data-alt-text="Sending..." data-submit-text="Submit" aria-live="assertive" value="wpforms-submit">Submit</button><img class="wpforms-submit-spinner" style="display: none;" width="26" height="26" alt="Loading" src="/img/submit-spin.svg"></div></form></div>  <!-- .wpforms-container -->				</div>
 				</div>
 				</div>
 		<div class="elementor-element elementor-element-13ef23df e-con-full e-flex wcf-starter-animations-none e-con e-child" data-id="13ef23df" data-element_type="container" data-e-type="container" data-settings="{&quot;wcf_enable_cursor_hover_effect_text&quot;:&quot;View&quot;}">
@@ -1593,37 +1584,37 @@ SEARCH ENGINE OPTIMIZATION</a></h2>				</div>
 				<div class="elementor-widget-container">
 							<ul class="elementor-icon-list-items">
 							<li class="elementor-icon-list-item">
-											<a href="/search-engine-optimization/">
+											<a href="/search-engine-optimization">
 
 											<span class="elementor-icon-list-text">SEO</span>
 											</a>
 									</li>
 								<li class="elementor-icon-list-item">
-											<a href="/digital-marketing/">
+											<a href="/digital-marketing">
 
 											<span class="elementor-icon-list-text">Digital Marketing</span>
 											</a>
 									</li>
 								<li class="elementor-icon-list-item">
-											<a href="/web-development/">
+											<a href="/web-development">
 
 											<span class="elementor-icon-list-text">Web Development</span>
 											</a>
 									</li>
 								<li class="elementor-icon-list-item">
-											<a href="/cgi-videos/">
+											<a href="/cgi-videos">
 
 											<span class="elementor-icon-list-text">CGI Videos</span>
 											</a>
 									</li>
 								<li class="elementor-icon-list-item">
-											<a href="/online-reputation-management/">
+											<a href="/online-reputation-management">
 
 											<span class="elementor-icon-list-text">ORM</span>
 											</a>
 									</li>
 								<li class="elementor-icon-list-item">
-											<a href="/email-marketing/">
+											<a href="/email-marketing">
 
 											<span class="elementor-icon-list-text">Email Marketing</span>
 											</a>
@@ -1675,7 +1666,7 @@ SEARCH ENGINE OPTIMIZATION</a></h2>				</div>
 				<div class="elementor-widget-container">
 										<div class="elementor-image">
 															<a href="/"						aria-label="Site Logo">
-										<img width="768" height="305" class="attachment-full size-full wp-image-8655" alt="" srcset="/wp-content/uploads/2024/06/13-utopia-logo-012.png 1691w, /wp-content/uploads/2024/06/13-utopia-logo-012-350x139.png 350w, /wp-content/uploads/2024/06/13-utopia-logo-012-300x119.png 300w, /wp-content/uploads/2024/06/13-utopia-logo-012-768x305.png 768w, /wp-content/uploads/2024/06/13-utopia-logo-012-1024x406.png 1024w, /wp-content/uploads/2024/06/13-utopia-logo-012-1536x609.png 1536w" sizes="(max-width: 768px) 48vw, 220px" src="/wp-content/uploads/2024/06/13-utopia-logo-012-768x305.png">										</a>
+										<img width="768" height="305" class="attachment-full size-full wp-image-8655" alt="13 UTOPiA" srcset="/wp-content/uploads/2024/06/13-utopia-logo-012.png 1691w, /wp-content/uploads/2024/06/13-utopia-logo-012-350x139.png 350w, /wp-content/uploads/2024/06/13-utopia-logo-012-300x119.png 300w, /wp-content/uploads/2024/06/13-utopia-logo-012-768x305.png 768w, /wp-content/uploads/2024/06/13-utopia-logo-012-1024x406.png 1024w, /wp-content/uploads/2024/06/13-utopia-logo-012-1536x609.png 1536w" sizes="(max-width: 768px) 48vw, 220px" src="/wp-content/uploads/2024/06/13-utopia-logo-012-768x305.png">										</a>
 																		</div>
 						</div>
 				</div>
@@ -1722,37 +1713,37 @@ SEARCH ENGINE OPTIMIZATION</a></h2>				</div>
 				<div class="elementor-widget-container">
 							<ul class="elementor-icon-list-items">
 							<li class="elementor-icon-list-item">
-											<a href="/search-engine-optimization/">
+											<a href="/search-engine-optimization">
 
 											<span class="elementor-icon-list-text">SEO</span>
 											</a>
 									</li>
 								<li class="elementor-icon-list-item">
-											<a href="/digital-marketing/">
+											<a href="/digital-marketing">
 
 											<span class="elementor-icon-list-text">Digital Marketing</span>
 											</a>
 									</li>
 								<li class="elementor-icon-list-item">
-											<a href="/web-development/">
+											<a href="/web-development">
 
 											<span class="elementor-icon-list-text">Web Development</span>
 											</a>
 									</li>
 								<li class="elementor-icon-list-item">
-											<a href="/cgi-videos/">
+											<a href="/cgi-videos">
 
 											<span class="elementor-icon-list-text">CGI Videos</span>
 											</a>
 									</li>
 								<li class="elementor-icon-list-item">
-											<a href="/online-reputation-management/">
+											<a href="/online-reputation-management">
 
 											<span class="elementor-icon-list-text">ORM</span>
 											</a>
 									</li>
 								<li class="elementor-icon-list-item">
-											<a href="/email-marketing/">
+											<a href="/email-marketing">
 
 											<span class="elementor-icon-list-text">Email Marketing</span>
 											</a>
@@ -1804,19 +1795,19 @@ SEARCH ENGINE OPTIMIZATION</a></h2>				</div>
 				<div class="elementor-widget-container">
 							<ul class="elementor-icon-list-items">
 							<li class="elementor-icon-list-item">
-											<a href="/privacy-policy/">
+											<a href="/privacy-policy">
 
 											<span class="elementor-icon-list-text">  Privacy Policy</span>
 											</a>
 									</li>
 								<li class="elementor-icon-list-item">
-											<a href="/terms-and-condition/">
+											<a href="/terms-and-condition">
 
 											<span class="elementor-icon-list-text">Terms and Conditions</span>
 											</a>
 									</li>
 								<li class="elementor-icon-list-item">
-											<a href="/refund-and-return/">
+											<a href="/refund-and-return">
 
 											<span class="elementor-icon-list-text">Refund and Return</span>
 											</a>
@@ -1894,16 +1885,8 @@ SEARCH ENGINE OPTIMIZATION</a></h2>				</div>
 /*# sourceURL=wcf-preloader-inline-css */
 </style>
 <link rel='stylesheet' id='widget-nav-menu-css' href='/wp-content/uploads/elementor/css/custom-pro-widget-nav-menu.min.css?ver=1788497237' media='all' />
-<link rel='stylesheet' id='wcf--nav-menu-css' href='/wp-content/plugins/animation-addons-for-elementor/assets/css/widgets/nav-menu.min.css?ver=7.1' media='all' />
-<link rel='stylesheet' id='e-sticky-css' href='/wp-content/plugins/elementor-pro/assets/css/modules/sticky.min.css?ver=3.35.1' media='all' />
-<link rel='stylesheet' id='e-animation-grow-css' href='/wp-content/plugins/elementor/assets/lib/animations/styles/e-animation-grow.min.css?ver=4.2.3' media='all' />
-<link rel='stylesheet' id='widget-social-icons-css' href='/wp-content/plugins/elementor/assets/css/widget-social-icons.min.css?ver=4.2.3' media='all' />
 <link rel='stylesheet' id='e-apple-webkit-css' href='/wp-content/uploads/elementor/css/custom-apple-webkit.min.css?ver=1788497236' media='all' />
-<link rel='stylesheet' id='arolax-button-css' href='/wp-content/plugins/arolax-essential/assets/css/arolax-button.css?ver=7.1' media='all' />
-<link rel='stylesheet' id='arolax-testimonial-css' href='/wp-content/plugins/arolax-essential/assets/css/arolax-testimonial.css?ver=7.1' media='all' />
-<link rel='stylesheet' id='wcf--social-icons-css' href='/wp-content/plugins/animation-addons-for-elementor/assets/css/widgets/social-icons.min.css?ver=7.1' media='all' />
 <link rel='stylesheet' id='widget-icon-list-css' href='/wp-content/uploads/elementor/css/custom-widget-icon-list.min.css?ver=1788497236' media='all' />
-<link rel='stylesheet' id='widget-form-css' href='/wp-content/plugins/elementor-pro/assets/css/widget-form.min.css?ver=3.35.1' media='all' />
 <style id="wcf-scroll-to-top-inline-css">
 
             .wcf-scroll-to-top {
@@ -1930,7 +1913,6 @@ SEARCH ENGINE OPTIMIZATION</a></h2>				</div>
 .wcf-cursor {width: px;height: px;border-color: #FFFFFF;mix-blend-mode: difference;}.wcf-cursor-follower {width: px;height: px;background-color: #FFFFFF;mix-blend-mode: difference;}
 /*# sourceURL=wcf-cursor-inline-css */
 </style>
-<link rel='stylesheet' id='wpforms-modern-full-css' href='/wp-content/plugins/wpforms-lite/assets/css/frontend/modern/wpforms-full.min.css?ver=2.0.1.1' media='all' />
 <style id="wpforms-modern-full-inline-css">
 :root {
 				--wpforms-field-border-radius: 3px;
@@ -2047,7 +2029,7 @@ SEARCH ENGINE OPTIMIZATION</a></h2>				</div>
 
 <!-- scc90561-89f12b -->
 		
-		`,
+		</div>`,
         }}
       />
     </>

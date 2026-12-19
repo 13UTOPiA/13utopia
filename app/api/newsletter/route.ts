@@ -38,7 +38,10 @@ export async function POST(req: Request) {
       return NextResponse.json({ error: 'Too many requests.' }, { status: 429 });
     }
 
-    const body = (await req.json()) as NewsletterBody;
+    const body = (await req.json().catch(() => null)) as NewsletterBody | null;
+    if (!body || typeof body !== 'object') {
+      return NextResponse.json({ error: 'Invalid request.' }, { status: 400 });
+    }
     if (body.website && body.website.trim().length > 0) {
       return NextResponse.json({ ok: true });
     }
@@ -58,7 +61,7 @@ export async function POST(req: Request) {
       console.info('[newsletter] RESEND_API_KEY missing — logged only:', email);
       if (process.env.VERCEL || process.env.NODE_ENV === 'production') {
         return NextResponse.json(
-          { error: 'Email delivery is not configured. Set RESEND_API_KEY on Vercel.' },
+          { error: 'Our form is temporarily unavailable. Please email info@13utopia.com or message us on WhatsApp.' },
           { status: 503 }
         );
       }

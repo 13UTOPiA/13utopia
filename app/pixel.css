@@ -79,3 +79,36 @@ html.pixel-exact .pixel-hero-stage {
     transform: none !important;
   }
 }
+
+/* Legal pages: the inline email link inherited black text on the dark panel */
+html.pixel-exact .elementor-element-f96bcb0 a .elementor-icon-list-text,
+html.pixel-exact .elementor-element-ac7b969 a .elementor-icon-list-text {
+  color: #fff !important;
+  font-weight: 700;
+}
+
+/* Mobile footer: "Newsletter" heading had no colour set (dark grey on black) */
+html.pixel-exact .elementor-element-9adfccc .wcf--title {
+  color: #fff !important;
+  font-family: Teko, sans-serif !important;
+  text-transform: uppercase;
+}
+
+@media (max-width: 767px) {
+  /* Titles started underneath the 94px fixed header */
+  html.pixel-exact .elementor-element-275bba3,
+  html.pixel-exact .elementor-element-5172409 {
+    margin-top: 76px !important;
+  }
+
+  /* Client logos were wider than their column and got cropped */
+  html.pixel-exact body .pixel-main .elementor.elementor-16904 .elementor-element.my-image.elementor-widget-image img {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  /* Keep the copyright line clear of the floating WhatsApp button */
+  html.pixel-exact .elementor-element-a4cd6b5 {
+    padding-bottom: 72px !important;
+  }
+}

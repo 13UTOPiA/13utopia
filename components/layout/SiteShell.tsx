@@ -189,15 +189,46 @@ export default function SiteShell({ children }: { children: React.ReactNode }) {
     };
   }, [pathname]);
 
+  // Mobile footer newsletter is an Elementor form; without WordPress it had no handler
+  useEffect(() => {
+    const onSubmit = async (e: SubmitEvent) => {
+      const form = e.target as HTMLFormElement | null;
+      if (!form?.matches?.('form.elementor-form')) return;
+      e.preventDefault();
+      e.stopPropagation();
+      const email = form.querySelector<HTMLInputElement>('input[type="email"]')?.value.trim();
+      const label = form.querySelector<HTMLElement>('.elementor-button-text');
+      if (!email || !label || form.dataset.sending) return;
+      form.dataset.sending = '1';
+      label.textContent = 'Sending…';
+      let ok = false;
+      try {
+        const res = await fetch('/api/newsletter', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ email }),
+        });
+        ok = res.ok;
+      } catch {
+        /* shown as "Try again" below */
+      }
+      if (ok) form.reset();
+      label.textContent = ok ? 'Subscribed' : 'Try again';
+      delete form.dataset.sending;
+    };
+    document.addEventListener('submit', onSubmit, true);
+    return () => document.removeEventListener('submit', onSubmit, true);
+  }, []);
+
   // /work owns its own fullscreen chrome (BrandLogo + WebGL) — no site header/footer
   const shell = useFullscreenNative ? (
-    <main className="flex-grow">{children}</main>
+    <main id="content" className="flex-grow">{children}</main>
   ) : usePixelChrome ? (
-    <main className="flex-grow pixel-main">{children}</main>
+    <main id="content" className="flex-grow pixel-main">{children}</main>
   ) : (
     <>
       <Navbar />
-      <main className="flex-grow">{children}</main>
+      <main id="content" className="flex-grow">{children}</main>
       <Footer />
       <WhatsAppButton />
     </>

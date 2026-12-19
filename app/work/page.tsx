@@ -1,14 +1,9 @@
 import type { Metadata } from "next";
 import WorkClientView from "@/components/work-showcase/WorkClientView";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Work & Portfolio",
-  description:
-    "Curated work index and real-time WebGL portfolio showcase of 13 UTOPIA. Creative technology and design engineering.",
-};
+export const metadata: Metadata = buildPageMetadata("/work");
 
 export default function WorkPage() {
   return <WorkClientView />;
 }
-
-

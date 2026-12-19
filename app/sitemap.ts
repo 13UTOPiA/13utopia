@@ -11,6 +11,7 @@ const priorities: Record<string, number> = {
   '/email-marketing': 0.8,
   '/about-us': 0.75,
   '/portfolio': 0.7,
+  '/work': 0.7,
   '/blog': 0.7,
   '/contact-us': 0.85,
   '/privacy-policy': 0.3,

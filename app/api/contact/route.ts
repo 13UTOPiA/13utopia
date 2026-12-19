@@ -44,7 +44,10 @@ export async function POST(req: Request) {
       return NextResponse.json({ error: 'Too many requests. Please try again later.' }, { status: 429 });
     }
 
-    const body = (await req.json()) as ContactBody;
+    const body = (await req.json().catch(() => null)) as ContactBody | null;
+    if (!body || typeof body !== 'object') {
+      return NextResponse.json({ error: 'Invalid request.' }, { status: 400 });
+    }
 
     // Honeypot — bots fill hidden fields
     if (body.website && body.website.trim().length > 0) {
@@ -101,7 +104,7 @@ export async function POST(req: Request) {
       // Production must fail loud so cutover smoke tests catch missing env
       if (process.env.VERCEL || process.env.NODE_ENV === 'production') {
         return NextResponse.json(
-          { error: 'Email delivery is not configured. Set RESEND_API_KEY on Vercel.' },
+          { error: 'Our form is temporarily unavailable. Please email info@13utopia.com or message us on WhatsApp.' },
           { status: 503 }
         );
       }
