@@ -7,6 +7,7 @@ import {
   SOCIAL,
   absoluteUrl,
 } from '@/lib/seo';
+import type { BlogPost } from '@/lib/blog';
 import { servicesList } from '@/lib/constants';
 
 function postalAddresses() {
@@ -191,5 +192,34 @@ export function breadcrumbGraph(items: { name: string; path: string }[]) {
       name: item.name,
       item: absoluteUrl(item.path),
     })),
+  };
+}
+
+export function blogPostGraph(post: BlogPost) {
+  const url = absoluteUrl(`/blog/${post.slug}`);
+  return {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'BlogPosting',
+        '@id': `${url}#article`,
+        mainEntityOfPage: url,
+        headline: post.title,
+        description: post.description,
+        image: absoluteUrl(post.cover.src),
+        datePublished: post.date,
+        author: { '@id': `${SITE_URL}/#organization` },
+        publisher: { '@id': `${SITE_URL}/#organization` },
+        inLanguage: 'en',
+      },
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Home', item: SITE_URL },
+          { '@type': 'ListItem', position: 2, name: 'Blog', item: absoluteUrl('/blog') },
+          { '@type': 'ListItem', position: 3, name: post.title, item: url },
+        ],
+      },
+    ],
   };
 }

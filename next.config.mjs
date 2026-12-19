@@ -1,3 +1,5 @@
+import { readFileSync } from 'node:fs';
+
 /** @type {import('next').NextConfig} */
 const securityHeaders = [
   { key: 'X-Frame-Options', value: 'SAMEORIGIN' },
@@ -14,23 +16,8 @@ const securityHeaders = [
   },
 ];
 
-/** Old WP blog post slugs still linked from /blog and indexed in GSC — park on /blog until posts are migrated. */
-const LEGACY_BLOG_SLUGS = [
-  'digital-marketing-experts-in-ahmedabad-transforming-businesses-with-strategy',
-  'e-commerce-website-development-ahmedabad-building-smarter-online-stores',
-  'how-cgi-videos-transform-brand-storytelling-in-the-digital-era',
-  'https-13utopia-com-email-marketing-ahmedabad-growth',
-  'innovative-brand-design-shaping-the-future-of-modern-branding',
-  'interactive-web-design-creating-engaging-digital-experiences-for-modern-users',
-  'local-seo-services-driving-visibility-for-local-businesses',
-  'ppc-services-in-ahmedabad-driving-results-with-targeted-advertising',
-  'seo-services-in-ahmedabad-proven-strategy-predictable-results',
-  'social-media-experts-in-gujarat-building-brands-with-digital-influence',
-  'the-future-of-advertising-why-brands-are-turning-to-cgi',
-  'the-role-of-email-marketing-in-building-lasting-customer-relationships',
-  'top-5-essential-tools-for-digital-marketing-success-in-2025',
-  'why-online-reputation-management-is-essential-for-modern-businesses',
-];
+/** Articles moved from the WordPress root (/slug) to /blog/slug; the old URLs are still indexed. */
+const BLOG_POSTS = JSON.parse(readFileSync(new URL('./data/blogPosts.json', import.meta.url), 'utf8'));
 
 const nextConfig = {
   reactStrictMode: true,
@@ -100,9 +87,9 @@ const nextConfig = {
     ];
   },
   async redirects() {
-    const blogRedirects = LEGACY_BLOG_SLUGS.flatMap((slug) => [
-      { source: `/${slug}`, destination: '/blog', permanent: true },
-      { source: `/${slug}/`, destination: '/blog', permanent: true },
+    const blogRedirects = BLOG_POSTS.flatMap(({ legacySlug, slug }) => [
+      { source: `/${legacySlug}`, destination: `/blog/${slug}`, permanent: true },
+      { source: `/${legacySlug}/`, destination: `/blog/${slug}`, permanent: true },
     ]);
     return [
       ...blogRedirects,

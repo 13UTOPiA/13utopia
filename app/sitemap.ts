@@ -1,4 +1,5 @@
 import type { MetadataRoute } from 'next';
+import { BLOG_POSTS } from '@/lib/blog';
 import { PAGE_SEO, SITE_URL } from '@/lib/seo';
 
 const priorities: Record<string, number> = {
@@ -22,7 +23,7 @@ const priorities: Record<string, number> = {
 export default function sitemap(): MetadataRoute.Sitemap {
   const lastModified = new Date();
 
-  return Object.values(PAGE_SEO).map((page) => {
+  const pages: MetadataRoute.Sitemap = Object.values(PAGE_SEO).map((page) => {
     const isHome = page.path === '/';
     const isLegal =
       page.path.includes('policy') ||
@@ -36,4 +37,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: priorities[page.path] ?? 0.6,
     };
   });
+
+  const posts: MetadataRoute.Sitemap = BLOG_POSTS.map((post) => ({
+    url: `${SITE_URL}/blog/${post.slug}`,
+    lastModified: post.date,
+    changeFrequency: 'yearly',
+    priority: 0.6,
+  }));
+
+  return [...pages, ...posts];
 }
