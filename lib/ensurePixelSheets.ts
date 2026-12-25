@@ -31,7 +31,7 @@ export const PIXEL_SHEETS = [
   ...HOME_PIXEL_SHEETS,
 ] as const;
 
-export const SHEET_VERSION = 'pixel-cube-94';
+export const SHEET_VERSION = 'pixel-cube-95';
 
 function sheetUrl(href: string) {
   return `${href}${href.includes('?') ? '&' : '?'}v=${SHEET_VERSION}`;

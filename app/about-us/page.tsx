@@ -343,28 +343,6 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
             .progress-wrap svg.progress-circle path{
                 stroke: #ffffff;
               }
-          
-
-                        @font-face {
-                          font-family: Beatrice Trial;
-                          src: url(https://crowdytheme.com/wp/arolax/inner-pages/wp-content/uploads/sites/2/2024/06/BeatriceTRIAL-Regular.ttf);
-                          font-weight: 400;                         
-                        }
-                        @font-face {
-                          font-family: Beatrice Trial;
-                          src: url(https://crowdytheme.com/wp/arolax/inner-pages/wp-content/uploads/sites/2/2024/06/BeatriceTRIAL-Medium.ttf);
-                          font-weight: 500;                         
-                        }
-                        @font-face {
-                          font-family: Beatrice Trial;
-                          src: url(https://crowdytheme.com/wp/arolax/inner-pages/wp-content/uploads/sites/2/2024/06/BeatriceTRIAL-SemiboldItalic.ttf);
-                          font-weight: 600;                         
-                        }
-                        @font-face {
-                          font-family: Beatrice Trial;
-                          src: url(https://crowdytheme.com/wp/arolax/inner-pages/wp-content/uploads/sites/2/2024/06/BeatriceTRIAL-Bold.ttf);
-                          font-weight: 700;                         
-                        }
 /*# sourceURL=arolax-style-inline-css */
 
 
@@ -1862,7 +1840,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 		<div class="elementor-element elementor-element-06a9c8e e-con-full elementor-hidden-mobile_extra elementor-hidden-mobile e-flex wcf-starter-animations-none e-con e-child" data-id="06a9c8e" data-element_type="container" data-e-type="container" data-settings="{&quot;wcf_enable_cursor_hover_effect_text&quot;:&quot;View&quot;}">
 				<div class="elementor-element elementor-element-31f9cb4 elementor-hidden-mobile_extra elementor-hidden-mobile wcf-starter-animations-none elementor-widget elementor-widget-image" data-id="31f9cb4" data-element_type="widget" data-e-type="widget" data-settings="{&quot;wcf_starter_animations&quot;:&quot;none&quot;,&quot;wcf_anim_duration&quot;:1000,&quot;wcf_anim_delay&quot;:0,&quot;wcf_anim_ease&quot;:&quot;ease&quot;}" data-widget_type="image.default">
 				<div class="elementor-widget-container">
-															<img decoding="async" width="736" height="736" class="attachment-large size-large wp-image-11801" alt="Creative Marketing Strategies by 13 Utopia" srcset="/wp-content/uploads/2024/09/GODDESS.webp 736w, /wp-content/uploads/2024/09/GODDESS-100x100.webp 100w, /wp-content/uploads/2024/09/GODDESS-350x350.webp 350w, /wp-content/uploads/2024/09/GODDESS-300x300.webp 300w, /wp-content/uploads/2024/09/GODDESS-150x150.webp 150w" sizes="(max-width: 736px) 100vw, 736px" src="/wp-content/uploads/2024/09/GODDESS.webp">															</div>
+															<img loading="lazy" decoding="async" decoding="async" width="736" height="736" class="attachment-large size-large wp-image-11801" alt="Creative Marketing Strategies by 13 Utopia" srcset="/wp-content/uploads/2024/09/GODDESS.webp 736w, /wp-content/uploads/2024/09/GODDESS-100x100.webp 100w, /wp-content/uploads/2024/09/GODDESS-350x350.webp 350w, /wp-content/uploads/2024/09/GODDESS-300x300.webp 300w, /wp-content/uploads/2024/09/GODDESS-150x150.webp 150w" sizes="(max-width: 736px) 100vw, 736px" src="/wp-content/uploads/2024/09/GODDESS.webp">															</div>
 				</div>
 				</div>
 		<div class="elementor-element elementor-element-f90719d e-con-full e-flex wcf-starter-animations-none e-con e-child" data-id="f90719d" data-element_type="container" data-e-type="container" data-settings="{&quot;wcf_enable_cursor_hover_effect_text&quot;:&quot;View&quot;}">
@@ -1885,7 +1863,7 @@ ABOU<span class="highlight">T</span> <br>US</h2>				</div>
 		<div class="elementor-element elementor-element-5ac2b05 e-con-full elementor-hidden-mobile_extra elementor-hidden-mobile e-flex wcf-starter-animations-none e-con e-child" data-id="5ac2b05" data-element_type="container" data-e-type="container" data-settings="{&quot;wcf_enable_cursor_hover_effect_text&quot;:&quot;View&quot;}">
 				<div class="elementor-element elementor-element-25a3cfa wcf-starter-animations-none elementor-widget elementor-widget-image" data-id="25a3cfa" data-element_type="widget" data-e-type="widget" data-settings="{&quot;wcf_starter_animations&quot;:&quot;none&quot;,&quot;wcf_anim_duration&quot;:1000,&quot;wcf_anim_delay&quot;:0,&quot;wcf_anim_ease&quot;:&quot;ease&quot;}" data-widget_type="image.default">
 				<div class="elementor-widget-container">
-															<img decoding="async" width="736" height="736" class="attachment-large size-large wp-image-11801" alt="Creative Marketing Strategies by 13 Utopia" srcset="/wp-content/uploads/2024/09/GODDESS.webp 736w, /wp-content/uploads/2024/09/GODDESS-100x100.webp 100w, /wp-content/uploads/2024/09/GODDESS-350x350.webp 350w, /wp-content/uploads/2024/09/GODDESS-300x300.webp 300w, /wp-content/uploads/2024/09/GODDESS-150x150.webp 150w" sizes="(max-width: 736px) 100vw, 736px" src="/wp-content/uploads/2024/09/GODDESS.webp">															</div>
+															<img loading="lazy" decoding="async" decoding="async" width="736" height="736" class="attachment-large size-large wp-image-11801" alt="Creative Marketing Strategies by 13 Utopia" srcset="/wp-content/uploads/2024/09/GODDESS.webp 736w, /wp-content/uploads/2024/09/GODDESS-100x100.webp 100w, /wp-content/uploads/2024/09/GODDESS-350x350.webp 350w, /wp-content/uploads/2024/09/GODDESS-300x300.webp 300w, /wp-content/uploads/2024/09/GODDESS-150x150.webp 150w" sizes="(max-width: 736px) 100vw, 736px" src="/wp-content/uploads/2024/09/GODDESS.webp">															</div>
 				</div>
 				</div>
 		<div class="elementor-element elementor-element-c5ad47d e-con-full elementor-hidden-mobile_extra elementor-hidden-mobile e-flex wcf-starter-animations-none e-con e-child" data-id="c5ad47d" data-element_type="container" data-e-type="container" data-settings="{&quot;wcf_enable_cursor_hover_effect_text&quot;:&quot;View&quot;}">
@@ -1983,7 +1961,7 @@ ABOU<span class="highlight">T</span> <br>US</h2>				</div>
 							<div class="wcf--counter">
 			<div class="count">
 				<span class="wcf--counter-number-prefix"></span>
-				<span  class="wcf--counter-number" data-duration="2000" data-to-value="5" data-from-value="0" data-delimiter=",">0</span>
+				<span  class="wcf--counter-number" data-duration="2000" data-to-value="3" data-from-value="0" data-delimiter=",">0</span>
 				<span class="wcf--counter-number-suffix">+</span>
 			</div>
 
@@ -2052,7 +2030,7 @@ ABOU<span class="highlight">T</span> <br>US</h2>				</div>
 		<div class="elementor-element elementor-element-f4a91c4 e-con-full e-flex wcf-starter-animations-none e-con e-child" data-id="f4a91c4" data-element_type="container" data-e-type="container" data-settings="{&quot;wcf_enable_cursor_hover_effect_text&quot;:&quot;View&quot;,&quot;background_background&quot;:&quot;classic&quot;}">
 				<div class="elementor-element elementor-element-1d48651 wcf-starter-animations-none elementor-widget elementor-widget-image" data-id="1d48651" data-element_type="widget" data-e-type="widget" data-settings="{&quot;wcf_starter_animations&quot;:&quot;none&quot;,&quot;wcf_anim_duration&quot;:1000,&quot;wcf_anim_delay&quot;:0,&quot;wcf_anim_ease&quot;:&quot;ease&quot;}" data-widget_type="image.default">
 				<div class="elementor-widget-container">
-															<img decoding="async" width="576" height="1024" class="attachment-large size-large wp-image-12654" alt="Learn About 13 Utopia&apos;s Vision" src="/wp-content/uploads/2024/09/goddess2-e1758002227318.webp">															</div>
+															<img loading="lazy" decoding="async" decoding="async" width="576" height="1024" class="attachment-large size-large wp-image-12654" alt="Learn About 13 Utopia&apos;s Vision" src="/wp-content/uploads/2024/09/goddess2-e1758002227318.webp">															</div>
 				</div>
 				</div>
 				</div>
@@ -2169,7 +2147,7 @@ ABOU<span class="highlight">T</span> <br>US</h2>				</div>
 				<div class="elementor-widget-container">
 										<div class="elementor-image">
 															<a href="/"						aria-label="Site Logo">
-										<img width="768" height="305" class="attachment-full size-full wp-image-8655" alt="13 UTOPiA" srcset="/wp-content/uploads/2024/06/13-utopia-logo-012.png 1691w, /wp-content/uploads/2024/06/13-utopia-logo-012-350x139.png 350w, /wp-content/uploads/2024/06/13-utopia-logo-012-300x119.png 300w, /wp-content/uploads/2024/06/13-utopia-logo-012-768x305.png 768w, /wp-content/uploads/2024/06/13-utopia-logo-012-1024x406.png 1024w, /wp-content/uploads/2024/06/13-utopia-logo-012-1536x609.png 1536w" sizes="(max-width: 768px) 48vw, 220px" src="/wp-content/uploads/2024/06/13-utopia-logo-012-768x305.png">										</a>
+										<img loading="lazy" decoding="async" width="768" height="305" class="attachment-full size-full wp-image-8655" alt="13 UTOPiA" srcset="/wp-content/uploads/2024/06/13-utopia-logo-012.png 1691w, /wp-content/uploads/2024/06/13-utopia-logo-012-350x139.png 350w, /wp-content/uploads/2024/06/13-utopia-logo-012-300x119.png 300w, /wp-content/uploads/2024/06/13-utopia-logo-012-768x305.png 768w, /wp-content/uploads/2024/06/13-utopia-logo-012-1024x406.png 1024w, /wp-content/uploads/2024/06/13-utopia-logo-012-1536x609.png 1536w" sizes="(max-width: 768px) 48vw, 220px" src="/wp-content/uploads/2024/06/13-utopia-logo-012-768x305.png">										</a>
 																		</div>
 						</div>
 				</div>
@@ -2255,7 +2233,7 @@ ABOU<span class="highlight">T</span> <br>US</h2>				</div>
 			<label class="wpforms-field-label" for="wpforms-23882-field_1" >Email</label>
 			<input type="text" id="wpforms-23882-field_1" class="wpforms-field-medium" name="wpforms[fields][1]" >
 		</div>
-		<div id="wpforms-23882-field_2-container" class="wpforms-field wpforms-field-email" data-field-id="2"><label class="wpforms-field-label" for="wpforms-23882-field_2">Email <span class="wpforms-required-label" aria-hidden="true">*</span></label><input type="email" id="wpforms-23882-field_2" class="wpforms-field-large wpforms-field-required" name="wpforms[fields][2]" placeholder="Email" spellcheck="false" aria-errormessage="wpforms-23882-field_2-error" required></div></div><!-- .wpforms-field-container --><div class="wpforms-recaptcha-container wpforms-is-hcaptcha" ><div class="h-captcha" data-sitekey="f11a35a2-4886-4d72-b832-9ef2634232da"></div><input type="text" name="g-recaptcha-hidden" class="wpforms-recaptcha-hidden" style="position:absolute!important;clip:rect(0,0,0,0)!important;height:1px!important;width:1px!important;border:0!important;overflow:hidden!important;padding:0!important;margin:0!important;" data-rule-hcaptcha="1"></div><div class="wpforms-submit-container" ><input type="hidden" name="wpforms[id]" value="23882"><input type="hidden" name="page_title" value="About Us"><input type="hidden" name="page_url" value="/about-us/"><input type="hidden" name="url_referer" value=""><input type="hidden" name="page_id" value="6035"><input type="hidden" name="wpforms[post_id]" value="6035"><button type="submit" name="wpforms[submit]" id="wpforms-submit-23882" class="wpforms-submit" data-alt-text="Sending..." data-submit-text="Submit" aria-live="assertive" value="wpforms-submit">Submit</button><img class="wpforms-submit-spinner" style="display: none;" width="26" height="26" alt="Loading" src="/img/submit-spin.svg"></div></form></div>  <!-- .wpforms-container -->				</div>
+		<div id="wpforms-23882-field_2-container" class="wpforms-field wpforms-field-email" data-field-id="2"><label class="wpforms-field-label" for="wpforms-23882-field_2">Email <span class="wpforms-required-label" aria-hidden="true">*</span></label><input type="email" id="wpforms-23882-field_2" class="wpforms-field-large wpforms-field-required" name="wpforms[fields][2]" placeholder="Email" spellcheck="false" aria-errormessage="wpforms-23882-field_2-error" required></div></div><!-- .wpforms-field-container --><div class="wpforms-recaptcha-container wpforms-is-hcaptcha" ><div class="h-captcha" data-sitekey="f11a35a2-4886-4d72-b832-9ef2634232da"></div><input type="text" name="g-recaptcha-hidden" class="wpforms-recaptcha-hidden" style="position:absolute!important;clip:rect(0,0,0,0)!important;height:1px!important;width:1px!important;border:0!important;overflow:hidden!important;padding:0!important;margin:0!important;" data-rule-hcaptcha="1"></div><div class="wpforms-submit-container" ><input type="hidden" name="wpforms[id]" value="23882"><input type="hidden" name="page_title" value="About Us"><input type="hidden" name="page_url" value="/about-us/"><input type="hidden" name="url_referer" value=""><input type="hidden" name="page_id" value="6035"><input type="hidden" name="wpforms[post_id]" value="6035"><button type="submit" name="wpforms[submit]" id="wpforms-submit-23882" class="wpforms-submit" data-alt-text="Sending..." data-submit-text="Submit" aria-live="assertive" value="wpforms-submit">Submit</button><img loading="lazy" decoding="async" class="wpforms-submit-spinner" style="display: none;" width="26" height="26" alt="Loading" src="/img/submit-spin.svg"></div></form></div>  <!-- .wpforms-container -->				</div>
 				</div>
 				</div>
 		<div class="elementor-element elementor-element-13ef23df e-con-full e-flex wcf-starter-animations-none e-con e-child" data-id="13ef23df" data-element_type="container" data-e-type="container" data-settings="{&quot;wcf_enable_cursor_hover_effect_text&quot;:&quot;View&quot;}">
@@ -2349,7 +2327,7 @@ ABOU<span class="highlight">T</span> <br>US</h2>				</div>
 				<div class="elementor-widget-container">
 										<div class="elementor-image">
 															<a href="/"						aria-label="Site Logo">
-										<img width="768" height="305" class="attachment-full size-full wp-image-8655" alt="13 UTOPiA" srcset="/wp-content/uploads/2024/06/13-utopia-logo-012.png 1691w, /wp-content/uploads/2024/06/13-utopia-logo-012-350x139.png 350w, /wp-content/uploads/2024/06/13-utopia-logo-012-300x119.png 300w, /wp-content/uploads/2024/06/13-utopia-logo-012-768x305.png 768w, /wp-content/uploads/2024/06/13-utopia-logo-012-1024x406.png 1024w, /wp-content/uploads/2024/06/13-utopia-logo-012-1536x609.png 1536w" sizes="(max-width: 768px) 48vw, 220px" src="/wp-content/uploads/2024/06/13-utopia-logo-012-768x305.png">										</a>
+										<img loading="lazy" decoding="async" width="768" height="305" class="attachment-full size-full wp-image-8655" alt="13 UTOPiA" srcset="/wp-content/uploads/2024/06/13-utopia-logo-012.png 1691w, /wp-content/uploads/2024/06/13-utopia-logo-012-350x139.png 350w, /wp-content/uploads/2024/06/13-utopia-logo-012-300x119.png 300w, /wp-content/uploads/2024/06/13-utopia-logo-012-768x305.png 768w, /wp-content/uploads/2024/06/13-utopia-logo-012-1024x406.png 1024w, /wp-content/uploads/2024/06/13-utopia-logo-012-1536x609.png 1536w" sizes="(max-width: 768px) 48vw, 220px" src="/wp-content/uploads/2024/06/13-utopia-logo-012-768x305.png">										</a>
 																		</div>
 						</div>
 				</div>
@@ -2547,7 +2525,7 @@ ABOU<span class="highlight">T</span> <br>US</h2>				</div>
 				style="display: none;  position: fixed; bottom: 50px; right: 20px;"   >
 												<div class="ht_ctc_style ht_ctc_chat_style">
 								
-<img class="own-img ctc-analytics ctc_s_99 ctc_cta" title="WhatsApp us" id="style-99" style="height: 50px; " alt="whatsapp-logo" src="/wp-content/plugins/click-to-chat-for-whatsapp/./new/inc/assets/img/whatsapp-logo.svg">
+<img loading="lazy" decoding="async" class="own-img ctc-analytics ctc_s_99 ctc_cta" title="WhatsApp us" id="style-99" style="height: 50px; " alt="whatsapp-logo" src="/wp-content/plugins/click-to-chat-for-whatsapp/./new/inc/assets/img/whatsapp-logo.svg">
 								</div>
 							</div>
 							<span class="ht_ctc_chat_data" data-settings="{&quot;number&quot;:&quot;919924131397&quot;,&quot;pre_filled&quot;:&quot;&quot;,&quot;dis_m&quot;:&quot;show&quot;,&quot;dis_d&quot;:&quot;show&quot;,&quot;css&quot;:&quot;cursor: pointer; z-index: 99999999;&quot;,&quot;pos_d&quot;:&quot;position: fixed; bottom: 50px; right: 20px;&quot;,&quot;pos_m&quot;:&quot;position: fixed; bottom: 50px; right: 20px;&quot;,&quot;side_d&quot;:&quot;right&quot;,&quot;side_m&quot;:&quot;right&quot;,&quot;schedule&quot;:&quot;no&quot;,&quot;se&quot;:150,&quot;ani&quot;:&quot;ht_ctc_an_bounce&quot;,&quot;page_id&quot;:6035,&quot;url_target_d&quot;:&quot;popup&quot;,&quot;ga&quot;:&quot;yes&quot;,&quot;gtm&quot;:&quot;1&quot;,&quot;fb&quot;:&quot;yes&quot;,&quot;g_init&quot;:&quot;default&quot;,&quot;g_an_event_name&quot;:&quot;click to chat&quot;,&quot;gtm_event_name&quot;:&quot;Click to Chat&quot;,&quot;pixel_event_name&quot;:&quot;Click to Chat by HoliThemes&quot;}" data-rest="93f936c613"></span>

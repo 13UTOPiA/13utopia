@@ -1,7 +1,7 @@
 "use client";
 
-import { MiragePortfolioExperience } from "./MiragePortfolioExperience";
+import WorkRing from "./WorkRing";
 
 export default function WorkClientView() {
-  return <MiragePortfolioExperience />;
+  return <WorkRing />;
 }

@@ -1852,7 +1852,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 				<div class="elementor-widget-container">
 							<div class="elementor-image-carousel-wrapper swiper" role="region" aria-roledescription="carousel" aria-label="Image Carousel" dir="ltr">
 			<div class="elementor-image-carousel swiper-wrapper" aria-live="off">
-								<div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="1 of 3"><figure class="swiper-slide-inner"><img decoding="async" class="swiper-slide-image" alt="Hermes the god of Email Marketing" src="/wp-content/uploads/2024/10/25.webp"></figure></div><div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="2 of 3"><figure class="swiper-slide-inner"><img decoding="async" class="swiper-slide-image" alt="Hermes the god of Email Marketing 2" src="/wp-content/uploads/2024/10/23.webp"></figure></div><div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="3 of 3"><figure class="swiper-slide-inner"><img decoding="async" class="swiper-slide-image" alt="Hermes the god of Email Marketing 3" src="/wp-content/uploads/2024/10/22.webp"></figure></div>			</div>
+								<div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="1 of 3"><figure class="swiper-slide-inner"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="Hermes the god of Email Marketing" src="/wp-content/uploads/2024/10/25.webp"></figure></div><div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="2 of 3"><figure class="swiper-slide-inner"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="Hermes the god of Email Marketing 2" src="/wp-content/uploads/2024/10/23.webp"></figure></div><div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="3 of 3"><figure class="swiper-slide-inner"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="Hermes the god of Email Marketing 3" src="/wp-content/uploads/2024/10/22.webp"></figure></div>			</div>
 							
 									</div>
 						</div>
@@ -1861,7 +1861,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 		<div class="elementor-element elementor-element-64ce3981 e-con-full e-flex wcf-starter-animations-none e-con e-child" data-id="64ce3981" data-element_type="container" data-e-type="container" data-settings="{&quot;wcf_enable_cursor_hover_effect_text&quot;:&quot;View&quot;}">
 				<div class="elementor-element elementor-element-3b72e4c elementor-widget-mobile__width-initial wcf-starter-animations-none elementor-widget elementor-widget-heading" data-id="3b72e4c" data-element_type="widget" data-e-type="widget" data-settings="{&quot;wcf_starter_animations&quot;:&quot;none&quot;,&quot;wcf_anim_duration&quot;:1000,&quot;wcf_anim_delay&quot;:0,&quot;wcf_anim_ease&quot;:&quot;ease&quot;}" data-widget_type="heading.default">
 				<div class="elementor-widget-container">
-					<h1 class="elementor-heading-title elementor-size-default">Deliver Targeted Campaigns with Hermes' Speed in Email Marketing</h1>				</div>
+					<h1 class="elementor-heading-title elementor-size-default">Deliver Targeted Campaigns with Hermes' Speed in Email Marketing<span class="screen-reader-text"> | email marketing services by 13 UTOPiA</span></h1>				</div>
 				</div>
 				<div class="elementor-element elementor-element-0de7a29 wcf-starter-animations-none elementor-widget elementor-widget-text-editor" data-id="0de7a29" data-element_type="widget" data-e-type="widget" data-settings="{&quot;wcf_starter_animations&quot;:&quot;none&quot;,&quot;wcf_anim_duration&quot;:1000,&quot;wcf_anim_delay&quot;:0,&quot;wcf_anim_ease&quot;:&quot;ease&quot;}" data-widget_type="text-editor.default">
 				<div class="elementor-widget-container">
@@ -1892,7 +1892,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 			
             <div class="wcf--image-box style-1" >
             <div class="thumb">
-	            <img decoding="async" class="swiper-slide-image" alt="Hermes the god of Email Marketing" src="/wp-content/uploads/2024/10/25.webp">				            </div>
+	            <img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="Hermes the god of Email Marketing" src="/wp-content/uploads/2024/10/25.webp">				            </div>
 
             <div class="content">
                 <div class="wrap">
@@ -1914,7 +1914,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 			
             <div class="wcf--image-box style-1 wcf--image-box style-1" >
             <div class="thumb">
-	            <img decoding="async" class="swiper-slide-image" alt="Hermes the god of Email Marketing 2" src="/wp-content/uploads/2024/10/23.webp">				            </div>
+	            <img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="Hermes the god of Email Marketing 2" src="/wp-content/uploads/2024/10/23.webp">				            </div>
 
             <div class="content">
                 <div class="wrap">
@@ -1936,7 +1936,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 			
             <div class="wcf--image-box style-1 wcf--image-box style-1 wcf--image-box style-1" >
             <div class="thumb">
-	            <img decoding="async" class="swiper-slide-image" alt="Hermes the god of Email Marketing 3" src="/wp-content/uploads/2024/10/22.webp">				            </div>
+	            <img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="Hermes the god of Email Marketing 3" src="/wp-content/uploads/2024/10/22.webp">				            </div>
 
             <div class="content">
                 <div class="wrap">
@@ -1968,7 +1968,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 		<div class="elementor-element elementor-element-80632bf e-con-full e-flex wcf-starter-animations-none e-con e-child" data-id="80632bf" data-element_type="container" data-e-type="container" data-settings="{&quot;wcf_enable_cursor_hover_effect_text&quot;:&quot;View&quot;}">
 				<div class="elementor-element elementor-element-6879f80 wcf-starter-animations-none elementor-widget elementor-widget-heading" data-id="6879f80" data-element_type="widget" data-e-type="widget" data-settings="{&quot;wcf_starter_animations&quot;:&quot;none&quot;,&quot;wcf_anim_duration&quot;:1000,&quot;wcf_anim_delay&quot;:0,&quot;wcf_anim_ease&quot;:&quot;ease&quot;}" data-widget_type="heading.default">
 				<div class="elementor-widget-container">
-					<h1 class="elementor-heading-title elementor-size-default">Deliver Targeted Campaigns with Hermes' Speed in Email Marketing</h1>				</div>
+					<p class="elementor-heading-title elementor-size-default">Deliver Targeted Campaigns with Hermes' Speed in Email Marketing</p>				</div>
 				</div>
 				<div class="elementor-element elementor-element-43c94d5 elementor-widget__width-initial wcf-starter-animations-none elementor-widget elementor-widget-text-editor" data-id="43c94d5" data-element_type="widget" data-e-type="widget" data-settings="{&quot;wcf_starter_animations&quot;:&quot;none&quot;,&quot;wcf_anim_duration&quot;:1000,&quot;wcf_anim_delay&quot;:0,&quot;wcf_anim_ease&quot;:&quot;ease&quot;}" data-widget_type="text-editor.default">
 				<div class="elementor-widget-container">
@@ -1997,7 +1997,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 			
             <div class="wcf--image-box style-1" >
             <div class="thumb">
-	            <img decoding="async" class="swiper-slide-image" alt="Hermes the god of Email Marketing" src="/wp-content/uploads/2024/10/25.webp">				            </div>
+	            <img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="Hermes the god of Email Marketing" src="/wp-content/uploads/2024/10/25.webp">				            </div>
 
             <div class="content">
                 <div class="wrap">
@@ -2019,7 +2019,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 			
             <div class="wcf--image-box style-1 wcf--image-box style-1" >
             <div class="thumb">
-	            <img decoding="async" class="swiper-slide-image" alt="Hermes the god of Email Marketing 2" src="/wp-content/uploads/2024/10/23.webp">				            </div>
+	            <img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="Hermes the god of Email Marketing 2" src="/wp-content/uploads/2024/10/23.webp">				            </div>
 
             <div class="content">
                 <div class="wrap">
@@ -2041,7 +2041,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 			
             <div class="wcf--image-box style-1 wcf--image-box style-1 wcf--image-box style-1" >
             <div class="thumb">
-	            <img decoding="async" class="swiper-slide-image" alt="Hermes the god of Email Marketing 3" src="/wp-content/uploads/2024/10/22.webp">				            </div>
+	            <img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="Hermes the god of Email Marketing 3" src="/wp-content/uploads/2024/10/22.webp">				            </div>
 
             <div class="content">
                 <div class="wrap">
@@ -2092,7 +2092,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 				<!-- Additional required wrapper -->
 				<div class="swiper-wrapper">
 					<!-- Slides -->
-					<div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="BAS Logp" src="/wp-content/uploads/2026/05/BAS-Logp-1.png"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="OOKO LOGO" src="/wp-content/uploads/2024/09/7.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Mayur Dairy Logo" src="/img/logos/mayur-dairy.png"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="chintamani post (17)" src="/wp-content/uploads/2026/05/chintamani-post-17.png"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Fujitec Expresss Logo" src="/wp-content/uploads/2026/05/Fujitec-Expresss-Logo-1.png"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Tanya&apos;s Dental House LOGO" src="/wp-content/uploads/2024/09/1.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Odhani Concept LOGO" src="/wp-content/uploads/2024/09/2.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="ZuuZuu (2)" src="/wp-content/uploads/2026/05/ZuuZuu-2.png"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="VHNM LOGO" src="/wp-content/uploads/2024/09/4.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="left-logo" src="/wp-content/uploads/2026/05/left-logo.png"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Navkar Tubes & Tools Logo" src="/wp-content/uploads/2024/09/6.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Pehnaava" src="/wp-content/uploads/2024/09/5-1.png"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Rayon Lab Tech LOGO" src="/wp-content/uploads/2025/01/Untitled-design-30-2.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Kripal Homes LOGO" src="/wp-content/uploads/2025/01/Untitled-design-30-3.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Gajjar LOGO" src="/wp-content/uploads/2025/01/Untitled-design-30-4.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="ZFL LOGO" src="/wp-content/uploads/2025/02/ZFL.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Shivangi Pancholi Logo" src="/wp-content/uploads/2025/02/Shivangi-.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Arteve" src="/wp-content/uploads/2025/02/Arteve.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Diet Diary LOGO" src="/wp-content/uploads/2025/02/Diet-Diary.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Zaab LOGO" src="/wp-content/uploads/2025/02/Zaab.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="SFW THE GYM" src="/wp-content/uploads/2025/09/2-3.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="RAJBHOG LOGO" src="/wp-content/uploads/2025/09/1-2.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="AXION LOGO" src="/wp-content/uploads/2025/09/4-1.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="TAKSONZ LOGO" src="/wp-content/uploads/2025/09/3-2.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="ZENITHIVE LOGO" src="/wp-content/uploads/2025/09/5-1.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="6 (1)" src="/wp-content/uploads/2025/09/6-1-e1756722299614.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="swaadus" src="/wp-content/uploads/2025/11/swaadus.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="zaign" src="/wp-content/uploads/2025/11/zaign.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Untitled design (51)" src="/wp-content/uploads/2025/11/Untitled-design-51.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Untitled design (52)" src="/wp-content/uploads/2025/11/Untitled-design-52.webp"></div>				</div>
+					<div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="BAS Logp" src="/wp-content/uploads/2026/05/BAS-Logp-1.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="OOKO LOGO" src="/wp-content/uploads/2024/09/7.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="Mayur Dairy Logo" src="/img/logos/mayur-dairy.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="chintamani post (17)" src="/wp-content/uploads/2026/05/chintamani-post-17.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="Fujitec Expresss Logo" src="/wp-content/uploads/2026/05/Fujitec-Expresss-Logo-1.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="Tanya&apos;s Dental House LOGO" src="/wp-content/uploads/2024/09/1.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="Odhani Concept LOGO" src="/wp-content/uploads/2024/09/2.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="ZuuZuu (2)" src="/wp-content/uploads/2026/05/ZuuZuu-2.png"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="VHNM LOGO" src="/wp-content/uploads/2024/09/4.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="left-logo" src="/wp-content/uploads/2026/05/left-logo.png"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="Navkar Tubes & Tools Logo" src="/wp-content/uploads/2024/09/6.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="Pehnaava" src="/wp-content/uploads/2024/09/5-1.png"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="Rayon Lab Tech LOGO" src="/wp-content/uploads/2025/01/Untitled-design-30-2.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="Kripal Homes LOGO" src="/wp-content/uploads/2025/01/Untitled-design-30-3.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="Gajjar LOGO" src="/wp-content/uploads/2025/01/Untitled-design-30-4.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="ZFL LOGO" src="/wp-content/uploads/2025/02/ZFL.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="Shivangi Pancholi Logo" src="/wp-content/uploads/2025/02/Shivangi-.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="Arteve" src="/wp-content/uploads/2025/02/Arteve.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="Diet Diary LOGO" src="/wp-content/uploads/2025/02/Diet-Diary.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="Zaab LOGO" src="/wp-content/uploads/2025/02/Zaab.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="SFW THE GYM" src="/wp-content/uploads/2025/09/2-3.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="RAJBHOG LOGO" src="/wp-content/uploads/2025/09/1-2.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="AXION LOGO" src="/wp-content/uploads/2025/09/4-1.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="TAKSONZ LOGO" src="/wp-content/uploads/2025/09/3-2.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="ZENITHIVE LOGO" src="/wp-content/uploads/2025/09/5-1.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="6 (1)" src="/wp-content/uploads/2025/09/6-1-e1756722299614.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="swaadus" src="/wp-content/uploads/2025/11/swaadus.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="zaign" src="/wp-content/uploads/2025/11/zaign.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="Untitled design (51)" src="/wp-content/uploads/2025/11/Untitled-design-51.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="Untitled design (52)" src="/wp-content/uploads/2025/11/Untitled-design-52.webp"></div>				</div>
 				<!-- navigation and pagination -->
 									
 									
@@ -2108,7 +2108,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 				<div class="elementor-element elementor-element-c9c599b wcf-starter-animations-none elementor-widget elementor-widget-wcf--image" data-id="c9c599b" data-element_type="widget" data-e-type="widget" data-settings="{&quot;wcf_starter_animations&quot;:&quot;none&quot;,&quot;wcf_anim_duration&quot;:1000,&quot;wcf_anim_delay&quot;:0,&quot;wcf_anim_ease&quot;:&quot;ease&quot;}" data-widget_type="wcf--image.default">
 				<div class="elementor-widget-container">
 							<div class="wcf--image">
-							<img decoding="async" width="552" height="1104" class="attachment-full size-full wp-image-8936" alt="Increase Customer Engagement via Email" srcset="/wp-content/uploads/2024/09/DOW.webp 552w, /wp-content/uploads/2024/09/DOW-350x700.webp 350w, /wp-content/uploads/2024/09/DOW-150x300.webp 150w, /wp-content/uploads/2024/09/DOW-512x1024.webp 512w" sizes="(max-width: 552px) 100vw, 552px" src="/wp-content/uploads/2024/09/DOW.webp">						</div>
+							<img loading="lazy" decoding="async" decoding="async" width="552" height="1104" class="attachment-full size-full wp-image-8936" alt="Increase Customer Engagement via Email" srcset="/wp-content/uploads/2024/09/DOW.webp 552w, /wp-content/uploads/2024/09/DOW-350x700.webp 350w, /wp-content/uploads/2024/09/DOW-150x300.webp 150w, /wp-content/uploads/2024/09/DOW-512x1024.webp 512w" sizes="(max-width: 552px) 100vw, 552px" src="/wp-content/uploads/2024/09/DOW.webp">						</div>
 						</div>
 				</div>
 				</div>
@@ -2145,31 +2145,31 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <div class="swiper-poster advance_slider swiper-container">
                 <div class="swiper-wrapper">
 					        <div class="swiper-slide">
-            <img decoding="async" data-swiper-parallax-scale="1.1" alt="" src="/wp-content/uploads/2024/10/cgi02.webp">
+            <img loading="lazy" decoding="async" alt="Cgi02" decoding="async" data-swiper-parallax-scale="1.1" src="/wp-content/uploads/2024/10/cgi02.webp">
 
             <div class="swiper-slide-content">
 												            </div>
         </div>
 		        <div class="swiper-slide">
-            <img decoding="async" data-swiper-parallax-scale="1.1" alt="" src="/wp-content/uploads/2024/10/cgi05.webp">
+            <img loading="lazy" decoding="async" alt="Cgi05" decoding="async" data-swiper-parallax-scale="1.1" src="/wp-content/uploads/2024/10/cgi05.webp">
 
             <div class="swiper-slide-content">
 												            </div>
         </div>
 		        <div class="swiper-slide">
-            <img decoding="async" data-swiper-parallax-scale="1.1" alt="" src="/wp-content/uploads/2024/10/cgi04.webp">
+            <img loading="lazy" decoding="async" alt="Cgi04" decoding="async" data-swiper-parallax-scale="1.1" src="/wp-content/uploads/2024/10/cgi04.webp">
 
             <div class="swiper-slide-content">
 												            </div>
         </div>
 		        <div class="swiper-slide">
-            <img decoding="async" data-swiper-parallax-scale="1.1" alt="" src="/wp-content/uploads/2024/10/cgi03.webp">
+            <img loading="lazy" decoding="async" alt="Cgi03" decoding="async" data-swiper-parallax-scale="1.1" src="/wp-content/uploads/2024/10/cgi03.webp">
 
             <div class="swiper-slide-content">
 												            </div>
         </div>
 		        <div class="swiper-slide">
-            <img decoding="async" data-swiper-parallax-scale="1.1" alt="" src="/wp-content/uploads/2024/10/cgi01.webp">
+            <img loading="lazy" decoding="async" alt="Cgi01" decoding="async" data-swiper-parallax-scale="1.1" src="/wp-content/uploads/2024/10/cgi01.webp">
 
             <div class="swiper-slide-content">
 												            </div>
@@ -2204,7 +2204,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 				<div class="elementor-element elementor-element-c2429f5 elementor-widget__width-initial wcf-starter-animations-none elementor-widget elementor-widget-wcf--image" data-id="c2429f5" data-element_type="widget" data-e-type="widget" data-settings="{&quot;wcf_starter_animations&quot;:&quot;none&quot;,&quot;wcf_anim_duration&quot;:1000,&quot;wcf_anim_delay&quot;:0,&quot;wcf_anim_ease&quot;:&quot;ease&quot;}" data-widget_type="wcf--image.default">
 				<div class="elementor-widget-container">
 							<div class="wcf--image">
-							<img decoding="async" width="150" height="150" class="attachment-full size-full wp-image-13899" alt="Personalized Communication" srcset="/wp-content/uploads/2024/10/emailicon1.webp 150w, /wp-content/uploads/2024/10/emailicon1-100x100.webp 100w" sizes="(max-width: 150px) 100vw, 150px" src="/wp-content/uploads/2024/10/emailicon1.webp">						</div>
+							<img loading="lazy" decoding="async" decoding="async" width="150" height="150" class="attachment-full size-full wp-image-13899" alt="Personalized Communication" srcset="/wp-content/uploads/2024/10/emailicon1.webp 150w, /wp-content/uploads/2024/10/emailicon1-100x100.webp 100w" sizes="(max-width: 150px) 100vw, 150px" src="/wp-content/uploads/2024/10/emailicon1.webp">						</div>
 						</div>
 				</div>
 				<div class="elementor-element elementor-element-1b45b38 elementor-widget__width-initial wcf-starter-animations-none elementor-widget elementor-widget-heading" data-id="1b45b38" data-element_type="widget" data-e-type="widget" data-settings="{&quot;wcf_starter_animations&quot;:&quot;none&quot;,&quot;wcf_anim_duration&quot;:1000,&quot;wcf_anim_delay&quot;:0,&quot;wcf_anim_ease&quot;:&quot;ease&quot;}" data-widget_type="heading.default">
@@ -2291,13 +2291,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 	                                <div class="slide elementor-repeater-item-6af42b7">
             <div class="content">
 				                    <div class="logo">
-                        <img decoding="async" alt="Quote" src="/wp-content/uploads/2024/07/rating.png">
+                        <img loading="lazy" decoding="async" decoding="async" alt="Quote" src="/wp-content/uploads/2024/07/rating.png">
                     </div>
 				                <div class="top_text">Default Text </div>
                 <div class="feedback">
 					13 Utopia's email marketing strategy has helped us significantly improve our customer engagement and conversion rates. The team’s attention to detail, personalized email campaigns, and timely execution have exceeded our expectations. Their analytical insights helped us optimize our approach and see tangible results.                </div>
 				                    <div class="quote">
-                        <img decoding="async" alt="Quote" src="/wp-content/uploads/2024/07/quote-style-1.svg">
+                        <img loading="lazy" decoding="async" decoding="async" alt="Quote" src="/wp-content/uploads/2024/07/quote-style-1.svg">
                     </div>
 				            </div>
             <div class="wrap">
@@ -2312,13 +2312,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 	                                <div class="slide elementor-repeater-item-f22b06c">
             <div class="content">
 				                    <div class="logo">
-                        <img decoding="async" alt="Quote" src="/wp-content/uploads/2024/07/rating.png">
+                        <img loading="lazy" decoding="async" decoding="async" alt="Quote" src="/wp-content/uploads/2024/07/rating.png">
                     </div>
 				                <div class="top_text">Default Text </div>
                 <div class="feedback">
 					What sets 13 Utopia apart is their creativity and how they use data to create effective email campaigns. Every detail is covered, from design to content to analyzing campaign performance.                </div>
 				                    <div class="quote">
-                        <img decoding="async" alt="Quote" src="/wp-content/uploads/2024/07/quote-style-1.svg">
+                        <img loading="lazy" decoding="async" decoding="async" alt="Quote" src="/wp-content/uploads/2024/07/quote-style-1.svg">
                     </div>
 				            </div>
             <div class="wrap">
@@ -2333,13 +2333,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 	                                <div class="slide elementor-repeater-item-d74ce0a">
             <div class="content">
 				                    <div class="logo">
-                        <img decoding="async" alt="Quote" src="/wp-content/uploads/2024/07/rating.png">
+                        <img loading="lazy" decoding="async" decoding="async" alt="Quote" src="/wp-content/uploads/2024/07/rating.png">
                     </div>
 				                <div class="top_text">Default Text </div>
                 <div class="feedback">
 					We partnered with 13 Utopia to boost our email marketing, and they did not disappoint. The campaigns were well-crafted, and the results were impressive, with increased customer engagement and significant growth in our subscriber base. Their team's expertise and quick response to our needs make them a valuable partner.                </div>
 				                    <div class="quote">
-                        <img decoding="async" alt="Quote" src="/wp-content/uploads/2024/07/quote-style-1.svg">
+                        <img loading="lazy" decoding="async" decoding="async" alt="Quote" src="/wp-content/uploads/2024/07/quote-style-1.svg">
                     </div>
 				            </div>
             <div class="wrap">
@@ -2396,7 +2396,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 				<div class="elementor-widget-container">
 										<div class="elementor-image">
 															<a href="/"						aria-label="Site Logo">
-										<img width="768" height="305" class="attachment-full size-full wp-image-8655" alt="13 UTOPiA" srcset="/wp-content/uploads/2024/06/13-utopia-logo-012.png 1691w, /wp-content/uploads/2024/06/13-utopia-logo-012-350x139.png 350w, /wp-content/uploads/2024/06/13-utopia-logo-012-300x119.png 300w, /wp-content/uploads/2024/06/13-utopia-logo-012-768x305.png 768w, /wp-content/uploads/2024/06/13-utopia-logo-012-1024x406.png 1024w, /wp-content/uploads/2024/06/13-utopia-logo-012-1536x609.png 1536w" sizes="(max-width: 768px) 48vw, 220px" src="/wp-content/uploads/2024/06/13-utopia-logo-012-768x305.png">										</a>
+										<img loading="lazy" decoding="async" width="768" height="305" class="attachment-full size-full wp-image-8655" alt="13 UTOPiA" srcset="/wp-content/uploads/2024/06/13-utopia-logo-012.png 1691w, /wp-content/uploads/2024/06/13-utopia-logo-012-350x139.png 350w, /wp-content/uploads/2024/06/13-utopia-logo-012-300x119.png 300w, /wp-content/uploads/2024/06/13-utopia-logo-012-768x305.png 768w, /wp-content/uploads/2024/06/13-utopia-logo-012-1024x406.png 1024w, /wp-content/uploads/2024/06/13-utopia-logo-012-1536x609.png 1536w" sizes="(max-width: 768px) 48vw, 220px" src="/wp-content/uploads/2024/06/13-utopia-logo-012-768x305.png">										</a>
 																		</div>
 						</div>
 				</div>
@@ -2482,7 +2482,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 			<label class="wpforms-field-label" for="wpforms-23882-field_1" >Email</label>
 			<input type="text" id="wpforms-23882-field_1" class="wpforms-field-medium" name="wpforms[fields][1]" >
 		</div>
-		<div id="wpforms-23882-field_2-container" class="wpforms-field wpforms-field-email" data-field-id="2"><label class="wpforms-field-label" for="wpforms-23882-field_2">Email <span class="wpforms-required-label" aria-hidden="true">*</span></label><input type="email" id="wpforms-23882-field_2" class="wpforms-field-large wpforms-field-required" name="wpforms[fields][2]" placeholder="Email" spellcheck="false" aria-errormessage="wpforms-23882-field_2-error" required></div></div><!-- .wpforms-field-container --><div class="wpforms-recaptcha-container wpforms-is-hcaptcha" ><div class="h-captcha" data-sitekey="f11a35a2-4886-4d72-b832-9ef2634232da"></div><input type="text" name="g-recaptcha-hidden" class="wpforms-recaptcha-hidden" style="position:absolute!important;clip:rect(0,0,0,0)!important;height:1px!important;width:1px!important;border:0!important;overflow:hidden!important;padding:0!important;margin:0!important;" data-rule-hcaptcha="1"></div><div class="wpforms-submit-container" ><input type="hidden" name="wpforms[id]" value="23882"><input type="hidden" name="page_title" value="Email Marketing"><input type="hidden" name="page_url" value="/email-marketing/"><input type="hidden" name="url_referer" value=""><input type="hidden" name="page_id" value="13412"><input type="hidden" name="wpforms[post_id]" value="13412"><button type="submit" name="wpforms[submit]" id="wpforms-submit-23882" class="wpforms-submit" data-alt-text="Sending..." data-submit-text="Submit" aria-live="assertive" value="wpforms-submit">Submit</button><img class="wpforms-submit-spinner" style="display: none;" width="26" height="26" alt="Loading" src="/img/submit-spin.svg"></div></form></div>  <!-- .wpforms-container -->				</div>
+		<div id="wpforms-23882-field_2-container" class="wpforms-field wpforms-field-email" data-field-id="2"><label class="wpforms-field-label" for="wpforms-23882-field_2">Email <span class="wpforms-required-label" aria-hidden="true">*</span></label><input type="email" id="wpforms-23882-field_2" class="wpforms-field-large wpforms-field-required" name="wpforms[fields][2]" placeholder="Email" spellcheck="false" aria-errormessage="wpforms-23882-field_2-error" required></div></div><!-- .wpforms-field-container --><div class="wpforms-recaptcha-container wpforms-is-hcaptcha" ><div class="h-captcha" data-sitekey="f11a35a2-4886-4d72-b832-9ef2634232da"></div><input type="text" name="g-recaptcha-hidden" class="wpforms-recaptcha-hidden" style="position:absolute!important;clip:rect(0,0,0,0)!important;height:1px!important;width:1px!important;border:0!important;overflow:hidden!important;padding:0!important;margin:0!important;" data-rule-hcaptcha="1"></div><div class="wpforms-submit-container" ><input type="hidden" name="wpforms[id]" value="23882"><input type="hidden" name="page_title" value="Email Marketing"><input type="hidden" name="page_url" value="/email-marketing/"><input type="hidden" name="url_referer" value=""><input type="hidden" name="page_id" value="13412"><input type="hidden" name="wpforms[post_id]" value="13412"><button type="submit" name="wpforms[submit]" id="wpforms-submit-23882" class="wpforms-submit" data-alt-text="Sending..." data-submit-text="Submit" aria-live="assertive" value="wpforms-submit">Submit</button><img loading="lazy" decoding="async" class="wpforms-submit-spinner" style="display: none;" width="26" height="26" alt="Loading" src="/img/submit-spin.svg"></div></form></div>  <!-- .wpforms-container -->				</div>
 				</div>
 				</div>
 		<div class="elementor-element elementor-element-13ef23df e-con-full e-flex wcf-starter-animations-none e-con e-child" data-id="13ef23df" data-element_type="container" data-e-type="container" data-settings="{&quot;wcf_enable_cursor_hover_effect_text&quot;:&quot;View&quot;}">
@@ -2576,7 +2576,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 				<div class="elementor-widget-container">
 										<div class="elementor-image">
 															<a href="/"						aria-label="Site Logo">
-										<img width="768" height="305" class="attachment-full size-full wp-image-8655" alt="13 UTOPiA" srcset="/wp-content/uploads/2024/06/13-utopia-logo-012.png 1691w, /wp-content/uploads/2024/06/13-utopia-logo-012-350x139.png 350w, /wp-content/uploads/2024/06/13-utopia-logo-012-300x119.png 300w, /wp-content/uploads/2024/06/13-utopia-logo-012-768x305.png 768w, /wp-content/uploads/2024/06/13-utopia-logo-012-1024x406.png 1024w, /wp-content/uploads/2024/06/13-utopia-logo-012-1536x609.png 1536w" sizes="(max-width: 768px) 48vw, 220px" src="/wp-content/uploads/2024/06/13-utopia-logo-012-768x305.png">										</a>
+										<img loading="lazy" decoding="async" width="768" height="305" class="attachment-full size-full wp-image-8655" alt="13 UTOPiA" srcset="/wp-content/uploads/2024/06/13-utopia-logo-012.png 1691w, /wp-content/uploads/2024/06/13-utopia-logo-012-350x139.png 350w, /wp-content/uploads/2024/06/13-utopia-logo-012-300x119.png 300w, /wp-content/uploads/2024/06/13-utopia-logo-012-768x305.png 768w, /wp-content/uploads/2024/06/13-utopia-logo-012-1024x406.png 1024w, /wp-content/uploads/2024/06/13-utopia-logo-012-1536x609.png 1536w" sizes="(max-width: 768px) 48vw, 220px" src="/wp-content/uploads/2024/06/13-utopia-logo-012-768x305.png">										</a>
 																		</div>
 						</div>
 				</div>
@@ -2774,7 +2774,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 				style="display: none;  position: fixed; bottom: 50px; right: 20px;"   >
 												<div class="ht_ctc_style ht_ctc_chat_style">
 								
-<img class="own-img ctc-analytics ctc_s_99 ctc_cta" title="WhatsApp us" id="style-99" style="height: 50px; " alt="whatsapp-logo" src="/wp-content/plugins/click-to-chat-for-whatsapp/./new/inc/assets/img/whatsapp-logo.svg">
+<img loading="lazy" decoding="async" class="own-img ctc-analytics ctc_s_99 ctc_cta" title="WhatsApp us" id="style-99" style="height: 50px; " alt="whatsapp-logo" src="/wp-content/plugins/click-to-chat-for-whatsapp/./new/inc/assets/img/whatsapp-logo.svg">
 								</div>
 							</div>
 							<span class="ht_ctc_chat_data" data-settings="{&quot;number&quot;:&quot;919924131397&quot;,&quot;pre_filled&quot;:&quot;&quot;,&quot;dis_m&quot;:&quot;show&quot;,&quot;dis_d&quot;:&quot;show&quot;,&quot;css&quot;:&quot;cursor: pointer; z-index: 99999999;&quot;,&quot;pos_d&quot;:&quot;position: fixed; bottom: 50px; right: 20px;&quot;,&quot;pos_m&quot;:&quot;position: fixed; bottom: 50px; right: 20px;&quot;,&quot;side_d&quot;:&quot;right&quot;,&quot;side_m&quot;:&quot;right&quot;,&quot;schedule&quot;:&quot;no&quot;,&quot;se&quot;:150,&quot;ani&quot;:&quot;ht_ctc_an_bounce&quot;,&quot;page_id&quot;:13412,&quot;url_target_d&quot;:&quot;popup&quot;,&quot;ga&quot;:&quot;yes&quot;,&quot;gtm&quot;:&quot;1&quot;,&quot;fb&quot;:&quot;yes&quot;,&quot;g_init&quot;:&quot;default&quot;,&quot;g_an_event_name&quot;:&quot;click to chat&quot;,&quot;gtm_event_name&quot;:&quot;Click to Chat&quot;,&quot;pixel_event_name&quot;:&quot;Click to Chat by HoliThemes&quot;}" data-rest="93f936c613"></span>

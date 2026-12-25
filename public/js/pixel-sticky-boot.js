@@ -143,7 +143,10 @@
 
     var caHtml = '<p><span class="LrzXr">30 Kimbercroft Ct, Scarborough, ON M1S 4K9, Canada (Markham Corners)</span></p>';
     var inHtml = '<p><span class="LrzXr">1123, Iconic Shyamal, Shyamal Cross Roads, 132 Feet Ring Rd, Ahmedabad, Gujarat 380015</span></p>';
-    var targetAddressHtml = isCa ? caHtml : inHtml;
+    // Footer lists both offices on every domain, home market first.
+    var inBlock = '<p class="pixel-office"><strong>Ahmedabad</strong><span class="LrzXr">1123, Iconic Shyamal, Shyamal Cross Roads, 132 Feet Ring Rd, Ahmedabad, Gujarat 380015</span><a href="tel:+919924131397">+91 99241 31397</a></p>';
+    var caBlock = '<p class="pixel-office"><strong>Toronto</strong><span class="LrzXr">30 Kimbercroft Ct, Scarborough, ON M1S 4K9, Canada</span><a href="tel:+14376039004">+1 437-603-9004</a></p>';
+    var targetAddressHtml = isCa ? caBlock + inBlock : inBlock + caBlock;
 
     var desktop = document.querySelector('.elementor-element-ef3e567 .wcf--text');
     var mobile = document.querySelector('.elementor-element-53ba325 .wcf--text');

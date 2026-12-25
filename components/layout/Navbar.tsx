@@ -140,9 +140,9 @@ export default function Navbar() {
             </div>
 
             <Link
-              href="/portfolio"
+              href="/work"
               className={`text-sm uppercase font-medium tracking-wider transition-colors ${
-                pathname === '/portfolio' ? 'text-[#C8F31D] font-semibold' : 'text-white/70 hover:text-[#C8F31D]'
+                pathname === '/work' ? 'text-[#C8F31D] font-semibold' : 'text-white/70 hover:text-[#C8F31D]'
               }`}
             >
               Portfolio

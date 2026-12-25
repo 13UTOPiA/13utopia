@@ -76,10 +76,10 @@ export default function SiteShell({ children }: { children: React.ReactNode }) {
     if (!usePixelChrome) return;
     ensurePixelSheets();
 
-    loadScriptOnce('/js/pixel-lazy-boot.js?v=lazy-5', 'pixel-lazy-boot-v5', [
+    loadScriptOnce('/js/pixel-lazy-boot.js?v=lazy-6', 'pixel-lazy-boot-v6', [
       'data-pixel-lazy-boot',
     ]);
-    loadScriptOnce('/js/pixel-sticky-boot.js?v=sticky-pin-16', 'pixel-sticky-boot-v16', [
+    loadScriptOnce('/js/pixel-sticky-boot.js?v=sticky-pin-17', 'pixel-sticky-boot-v16', [
       'data-pixel-sticky-boot',
     ]);
     loadScriptOnce('/js/pixel-menu-boot.js?v=menu-5', 'pixel-menu-boot-v5', [
@@ -90,7 +90,7 @@ export default function SiteShell({ children }: { children: React.ReactNode }) {
       async: false,
     });
     loadScriptOnce(
-      '/js/pixel-swiper-boot.js?v=swiper-16',
+      '/js/pixel-swiper-boot.js?v=swiper-17',
       'pixel-swiper-boot-v16',
       ['data-pixel-swiper-boot'],
       { forceSrc: true }

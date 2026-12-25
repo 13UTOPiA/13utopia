@@ -22,7 +22,7 @@ export default function AgencyManifesto() {
         <div className="flex justify-center py-4">
           <div className="relative w-[280px] sm:w-[320px] h-[360px] sm:h-[400px]">
             <Image
-              src="/wp-content/uploads/2024/09/Ai-Gerado-Poseidon-Escultura-Imagens-gratis-no-Pixabay.jpeg"
+              src="/wp-content/uploads/2024/09/Ai-Gerado-Poseidon-Escultura-Imagens-gratis-no-Pixabay.webp"
               alt="Digital Marketing Gods Poseidon"
               fill
               sizes="320px"

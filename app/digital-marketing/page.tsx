@@ -1854,7 +1854,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 				<div class="elementor-widget-container">
 							<div class="elementor-image-carousel-wrapper swiper" role="region" aria-roledescription="carousel" aria-label="Image Carousel" dir="ltr">
 			<div class="elementor-image-carousel swiper-wrapper" aria-live="off">
-								<div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="1 of 3"><figure class="swiper-slide-inner"><img decoding="async" class="swiper-slide-image" alt="DIGITAL MARKETING GREEK GOD 1" src="/wp-content/uploads/2024/10/P5-1.webp"></figure></div><div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="2 of 3"><figure class="swiper-slide-inner"><img decoding="async" class="swiper-slide-image" alt="DIGITAL MARKETING GREEK GOD 2" src="/wp-content/uploads/2024/10/P3-1.webp"></figure></div><div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="3 of 3"><figure class="swiper-slide-inner"><img decoding="async" class="swiper-slide-image" alt="DIGITAL MARKETING GREEK GOD 3" src="/wp-content/uploads/2024/10/P4-1.webp"></figure></div>			</div>
+								<div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="1 of 3"><figure class="swiper-slide-inner"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="DIGITAL MARKETING GREEK GOD 1" src="/wp-content/uploads/2024/10/P5-1.webp"></figure></div><div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="2 of 3"><figure class="swiper-slide-inner"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="DIGITAL MARKETING GREEK GOD 2" src="/wp-content/uploads/2024/10/P3-1.webp"></figure></div><div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="3 of 3"><figure class="swiper-slide-inner"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="DIGITAL MARKETING GREEK GOD 3" src="/wp-content/uploads/2024/10/P4-1.webp"></figure></div>			</div>
 							
 									</div>
 						</div>
@@ -1863,7 +1863,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 		<div class="elementor-element elementor-element-64ce3981 e-con-full e-flex wcf-starter-animations-none e-con e-child" data-id="64ce3981" data-element_type="container" data-e-type="container" data-settings="{&quot;wcf_enable_cursor_hover_effect_text&quot;:&quot;View&quot;}">
 				<div class="elementor-element elementor-element-3b72e4c elementor-widget-mobile__width-initial wcf-starter-animations-none elementor-widget elementor-widget-heading" data-id="3b72e4c" data-element_type="widget" data-e-type="widget" data-settings="{&quot;wcf_starter_animations&quot;:&quot;none&quot;,&quot;wcf_anim_duration&quot;:1000,&quot;wcf_anim_delay&quot;:0,&quot;wcf_anim_ease&quot;:&quot;ease&quot;}" data-widget_type="heading.default">
 				<div class="elementor-widget-container">
-					<h1 class="elementor-heading-title elementor-size-default"> Poseidon Commanding The Waves, Representing Digital Traffic Flow.</h1>				</div>
+					<h1 class="elementor-heading-title elementor-size-default"> Poseidon Commanding The Waves, Representing Digital Traffic Flow.<span class="screen-reader-text"> | digital marketing and paid ads agency in Ahmedabad and Toronto</span></h1>				</div>
 				</div>
 				<div class="elementor-element elementor-element-0de7a29 wcf-starter-animations-none elementor-widget elementor-widget-text-editor" data-id="0de7a29" data-element_type="widget" data-e-type="widget" data-settings="{&quot;wcf_starter_animations&quot;:&quot;none&quot;,&quot;wcf_anim_duration&quot;:1000,&quot;wcf_anim_delay&quot;:0,&quot;wcf_anim_ease&quot;:&quot;ease&quot;}" data-widget_type="text-editor.default">
 				<div class="elementor-widget-container">
@@ -1894,7 +1894,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 			
             <div class="wcf--image-box style-1" >
             <div class="thumb">
-	            <img decoding="async" class="swiper-slide-image" alt="Poseidon the God Of Digital Marketing" src="/wp-content/uploads/2024/10/P5.webp">				            </div>
+	            <img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="Poseidon the God Of Digital Marketing" src="/wp-content/uploads/2024/10/P5.webp">				            </div>
 
             <div class="content">
                 <div class="wrap">
@@ -1916,7 +1916,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 			
             <div class="wcf--image-box style-1 wcf--image-box style-1" >
             <div class="thumb">
-	            <img decoding="async" class="swiper-slide-image" alt="Poseidon the God Of Digital Marketing 2" src="/wp-content/uploads/2024/10/P3.webp">				            </div>
+	            <img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="Poseidon the God Of Digital Marketing 2" src="/wp-content/uploads/2024/10/P3.webp">				            </div>
 
             <div class="content">
                 <div class="wrap">
@@ -1938,7 +1938,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 			
             <div class="wcf--image-box style-1 wcf--image-box style-1 wcf--image-box style-1" >
             <div class="thumb">
-	            <img decoding="async" class="swiper-slide-image" alt="Poseidon the God Of Digital Marketing 3" src="/wp-content/uploads/2024/10/P4.webp">				            </div>
+	            <img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="Poseidon the God Of Digital Marketing 3" src="/wp-content/uploads/2024/10/P4.webp">				            </div>
 
             <div class="content">
                 <div class="wrap">
@@ -1970,7 +1970,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 		<div class="elementor-element elementor-element-5f02806 e-con-full e-flex wcf-starter-animations-none e-con e-child" data-id="5f02806" data-element_type="container" data-e-type="container" data-settings="{&quot;wcf_enable_cursor_hover_effect_text&quot;:&quot;View&quot;}">
 				<div class="elementor-element elementor-element-73c58b2 wcf-starter-animations-none elementor-widget elementor-widget-heading" data-id="73c58b2" data-element_type="widget" data-e-type="widget" data-settings="{&quot;wcf_starter_animations&quot;:&quot;none&quot;,&quot;wcf_anim_duration&quot;:1000,&quot;wcf_anim_delay&quot;:0,&quot;wcf_anim_ease&quot;:&quot;ease&quot;}" data-widget_type="heading.default">
 				<div class="elementor-widget-container">
-					<h1 class="elementor-heading-title elementor-size-default"> Poseidon Commanding The Waves, Representing Digital Traffic Flow.</h1>				</div>
+					<p class="elementor-heading-title elementor-size-default"> Poseidon Commanding The Waves, Representing Digital Traffic Flow.</p>				</div>
 				</div>
 				<div class="elementor-element elementor-element-9be21b6 elementor-widget__width-initial wcf-starter-animations-none elementor-widget elementor-widget-text-editor" data-id="9be21b6" data-element_type="widget" data-e-type="widget" data-settings="{&quot;wcf_starter_animations&quot;:&quot;none&quot;,&quot;wcf_anim_duration&quot;:1000,&quot;wcf_anim_delay&quot;:0,&quot;wcf_anim_ease&quot;:&quot;ease&quot;}" data-widget_type="text-editor.default">
 				<div class="elementor-widget-container">
@@ -1999,7 +1999,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 			
             <div class="wcf--image-box style-1" >
             <div class="thumb">
-	            <img decoding="async" class="swiper-slide-image" alt="DIGITAL MARKETING GREEK GOD 1" src="/wp-content/uploads/2024/10/P5-1.webp">				            </div>
+	            <img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="DIGITAL MARKETING GREEK GOD 1" src="/wp-content/uploads/2024/10/P5-1.webp">				            </div>
 
             <div class="content">
                 <div class="wrap">
@@ -2021,7 +2021,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 			
             <div class="wcf--image-box style-1 wcf--image-box style-1" >
             <div class="thumb">
-	            <img decoding="async" class="swiper-slide-image" alt="DIGITAL MARKETING GREEK GOD 2" src="/wp-content/uploads/2024/10/P3-1.webp">				            </div>
+	            <img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="DIGITAL MARKETING GREEK GOD 2" src="/wp-content/uploads/2024/10/P3-1.webp">				            </div>
 
             <div class="content">
                 <div class="wrap">
@@ -2043,7 +2043,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 			
             <div class="wcf--image-box style-1 wcf--image-box style-1 wcf--image-box style-1" >
             <div class="thumb">
-	            <img decoding="async" class="swiper-slide-image" alt="DIGITAL MARKETING GREEK GOD 3" src="/wp-content/uploads/2024/10/P4-1.webp">				            </div>
+	            <img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="DIGITAL MARKETING GREEK GOD 3" src="/wp-content/uploads/2024/10/P4-1.webp">				            </div>
 
             <div class="content">
                 <div class="wrap">
@@ -2094,7 +2094,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 				<!-- Additional required wrapper -->
 				<div class="swiper-wrapper">
 					<!-- Slides -->
-					<div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="chintamani post (17)" src="/wp-content/uploads/2026/05/chintamani-post-17.png"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="OOKO LOGO" src="/wp-content/uploads/2024/09/7.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Fujitec Expresss Logo" src="/wp-content/uploads/2026/05/Fujitec-Expresss-Logo-1.png"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Tanya&apos;s Dental House LOGO" src="/wp-content/uploads/2024/09/1.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="BAS Logp" src="/wp-content/uploads/2026/05/BAS-Logp-1.png"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="left-logo" src="/wp-content/uploads/2026/05/left-logo.png"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Odhani Concept LOGO" src="/wp-content/uploads/2024/09/2.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="VHNM LOGO" src="/wp-content/uploads/2024/09/4.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="ZuuZuu (2)" src="/wp-content/uploads/2026/05/ZuuZuu-2.png"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Navkar Tubes & Tools Logo" src="/wp-content/uploads/2024/09/6.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Pehnaava" src="/wp-content/uploads/2024/09/5-1.png"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Rayon Lab Tech LOGO" src="/wp-content/uploads/2025/01/Untitled-design-30-2.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Kripal Homes LOGO" src="/wp-content/uploads/2025/01/Untitled-design-30-3.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Gajjar LOGO" src="/wp-content/uploads/2025/01/Untitled-design-30-4.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="ZFL LOGO" src="/wp-content/uploads/2025/02/ZFL.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Shivangi Pancholi Logo" src="/wp-content/uploads/2025/02/Shivangi-.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Arteve" src="/wp-content/uploads/2025/02/Arteve.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Diet Diary LOGO" src="/wp-content/uploads/2025/02/Diet-Diary.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Zaab LOGO" src="/wp-content/uploads/2025/02/Zaab.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="SFW THE GYM" src="/wp-content/uploads/2025/09/2-3.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="RAJBHOG LOGO" src="/wp-content/uploads/2025/09/1-2.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="AXION LOGO" src="/wp-content/uploads/2025/09/4-1.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="TAKSONZ LOGO" src="/wp-content/uploads/2025/09/3-2.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="ZENITHIVE LOGO" src="/wp-content/uploads/2025/09/5-1.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="6 (1)" src="/wp-content/uploads/2025/09/6-1-e1756722299614.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="swaadus" src="/wp-content/uploads/2025/11/swaadus.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="zaign" src="/wp-content/uploads/2025/11/zaign.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Untitled design (51)" src="/wp-content/uploads/2025/11/Untitled-design-51.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Untitled design (52)" src="/wp-content/uploads/2025/11/Untitled-design-52.webp"></div>				</div>
+					<div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="chintamani post (17)" src="/wp-content/uploads/2026/05/chintamani-post-17.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="OOKO LOGO" src="/wp-content/uploads/2024/09/7.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="Fujitec Expresss Logo" src="/wp-content/uploads/2026/05/Fujitec-Expresss-Logo-1.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="Tanya&apos;s Dental House LOGO" src="/wp-content/uploads/2024/09/1.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="BAS Logp" src="/wp-content/uploads/2026/05/BAS-Logp-1.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="left-logo" src="/wp-content/uploads/2026/05/left-logo.png"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="Odhani Concept LOGO" src="/wp-content/uploads/2024/09/2.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="VHNM LOGO" src="/wp-content/uploads/2024/09/4.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="ZuuZuu (2)" src="/wp-content/uploads/2026/05/ZuuZuu-2.png"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="Navkar Tubes & Tools Logo" src="/wp-content/uploads/2024/09/6.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="Pehnaava" src="/wp-content/uploads/2024/09/5-1.png"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="Rayon Lab Tech LOGO" src="/wp-content/uploads/2025/01/Untitled-design-30-2.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="Kripal Homes LOGO" src="/wp-content/uploads/2025/01/Untitled-design-30-3.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="Gajjar LOGO" src="/wp-content/uploads/2025/01/Untitled-design-30-4.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="ZFL LOGO" src="/wp-content/uploads/2025/02/ZFL.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="Shivangi Pancholi Logo" src="/wp-content/uploads/2025/02/Shivangi-.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="Arteve" src="/wp-content/uploads/2025/02/Arteve.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="Diet Diary LOGO" src="/wp-content/uploads/2025/02/Diet-Diary.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="Zaab LOGO" src="/wp-content/uploads/2025/02/Zaab.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="SFW THE GYM" src="/wp-content/uploads/2025/09/2-3.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="RAJBHOG LOGO" src="/wp-content/uploads/2025/09/1-2.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="AXION LOGO" src="/wp-content/uploads/2025/09/4-1.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="TAKSONZ LOGO" src="/wp-content/uploads/2025/09/3-2.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="ZENITHIVE LOGO" src="/wp-content/uploads/2025/09/5-1.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="6 (1)" src="/wp-content/uploads/2025/09/6-1-e1756722299614.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="swaadus" src="/wp-content/uploads/2025/11/swaadus.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="zaign" src="/wp-content/uploads/2025/11/zaign.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="Untitled design (51)" src="/wp-content/uploads/2025/11/Untitled-design-51.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="Untitled design (52)" src="/wp-content/uploads/2025/11/Untitled-design-52.webp"></div>				</div>
 				<!-- navigation and pagination -->
 									
 									
@@ -2110,7 +2110,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 				<div class="elementor-element elementor-element-c9c599b wcf-starter-animations-none elementor-widget elementor-widget-wcf--image" data-id="c9c599b" data-element_type="widget" data-e-type="widget" data-settings="{&quot;wcf_starter_animations&quot;:&quot;none&quot;,&quot;wcf_anim_duration&quot;:1000,&quot;wcf_anim_delay&quot;:0,&quot;wcf_anim_ease&quot;:&quot;ease&quot;}" data-widget_type="wcf--image.default">
 				<div class="elementor-widget-container">
 							<div class="wcf--image">
-							<img decoding="async" width="673" height="1200" class="attachment-full size-full wp-image-13472" alt="Increase Online Visibility with Digital Marketing" srcset="/wp-content/uploads/2024/09/Poseidon.webp 673w, /wp-content/uploads/2024/09/Poseidon-350x624.webp 350w, /wp-content/uploads/2024/09/Poseidon-168x300.webp 168w, /wp-content/uploads/2024/09/Poseidon-574x1024.webp 574w" sizes="(max-width: 673px) 100vw, 673px" src="/wp-content/uploads/2024/09/Poseidon.webp">						</div>
+							<img loading="lazy" decoding="async" decoding="async" width="673" height="1200" class="attachment-full size-full wp-image-13472" alt="Increase Online Visibility with Digital Marketing" srcset="/wp-content/uploads/2024/09/Poseidon.webp 673w, /wp-content/uploads/2024/09/Poseidon-350x624.webp 350w, /wp-content/uploads/2024/09/Poseidon-168x300.webp 168w, /wp-content/uploads/2024/09/Poseidon-574x1024.webp 574w" sizes="(max-width: 673px) 100vw, 673px" src="/wp-content/uploads/2024/09/Poseidon.webp">						</div>
 						</div>
 				</div>
 				</div>
@@ -2147,31 +2147,31 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <div class="swiper-poster advance_slider swiper-container">
                 <div class="swiper-wrapper">
 					        <div class="swiper-slide">
-            <img decoding="async" data-swiper-parallax-scale="1.1" alt="" src="/wp-content/uploads/2024/09/13.webp">
+            <img loading="lazy" decoding="async" decoding="async" data-swiper-parallax-scale="1.1" alt="Digital marketing process, step 1: search engine marketing" src="/wp-content/uploads/2024/09/13.webp">
 
             <div class="swiper-slide-content">
 												            </div>
         </div>
 		        <div class="swiper-slide">
-            <img decoding="async" data-swiper-parallax-scale="1.1" alt="" src="/wp-content/uploads/2024/09/14.webp">
+            <img loading="lazy" decoding="async" decoding="async" data-swiper-parallax-scale="1.1" alt="Digital marketing process, step 2" src="/wp-content/uploads/2024/09/14.webp">
 
             <div class="swiper-slide-content">
 												            </div>
         </div>
 		        <div class="swiper-slide">
-            <img decoding="async" data-swiper-parallax-scale="1.1" alt="" src="/wp-content/uploads/2024/09/15.webp">
+            <img loading="lazy" decoding="async" decoding="async" data-swiper-parallax-scale="1.1" alt="Digital marketing process, step 3" src="/wp-content/uploads/2024/09/15.webp">
 
             <div class="swiper-slide-content">
 												            </div>
         </div>
 		        <div class="swiper-slide">
-            <img decoding="async" data-swiper-parallax-scale="1.1" alt="" src="/wp-content/uploads/2024/09/Colorful-Playful-SEO-Informational-Presentation-3.webp">
+            <img loading="lazy" decoding="async" alt="Colorful playful seo informational presentation" decoding="async" data-swiper-parallax-scale="1.1" src="/wp-content/uploads/2024/09/Colorful-Playful-SEO-Informational-Presentation-3.webp">
 
             <div class="swiper-slide-content">
 												            </div>
         </div>
 		        <div class="swiper-slide">
-            <img decoding="async" data-swiper-parallax-scale="1.1" alt="" src="/wp-content/uploads/2024/09/17.webp">
+            <img loading="lazy" decoding="async" decoding="async" data-swiper-parallax-scale="1.1" alt="Digital marketing process, step 4" src="/wp-content/uploads/2024/09/17.webp">
 
             <div class="swiper-slide-content">
 												            </div>
@@ -2206,7 +2206,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 				<div class="elementor-element elementor-element-c2429f5 elementor-widget__width-initial wcf-starter-animations-none elementor-widget elementor-widget-wcf--image" data-id="c2429f5" data-element_type="widget" data-e-type="widget" data-settings="{&quot;wcf_starter_animations&quot;:&quot;none&quot;,&quot;wcf_anim_duration&quot;:1000,&quot;wcf_anim_delay&quot;:0,&quot;wcf_anim_ease&quot;:&quot;ease&quot;}" data-widget_type="wcf--image.default">
 				<div class="elementor-widget-container">
 							<div class="wcf--image">
-							<img decoding="async" width="150" height="150" class="attachment-full size-full wp-image-13820" alt="Increase Traffic" srcset="/wp-content/uploads/2024/10/digitalicon2.webp 150w, /wp-content/uploads/2024/10/digitalicon2-100x100.webp 100w" sizes="(max-width: 150px) 100vw, 150px" src="/wp-content/uploads/2024/10/digitalicon2.webp">						</div>
+							<img loading="lazy" decoding="async" decoding="async" width="150" height="150" class="attachment-full size-full wp-image-13820" alt="Increase Traffic" srcset="/wp-content/uploads/2024/10/digitalicon2.webp 150w, /wp-content/uploads/2024/10/digitalicon2-100x100.webp 100w" sizes="(max-width: 150px) 100vw, 150px" src="/wp-content/uploads/2024/10/digitalicon2.webp">						</div>
 						</div>
 				</div>
 				<div class="elementor-element elementor-element-1b45b38 elementor-widget__width-initial wcf-starter-animations-none elementor-widget elementor-widget-heading" data-id="1b45b38" data-element_type="widget" data-e-type="widget" data-settings="{&quot;wcf_starter_animations&quot;:&quot;none&quot;,&quot;wcf_anim_duration&quot;:1000,&quot;wcf_anim_delay&quot;:0,&quot;wcf_anim_ease&quot;:&quot;ease&quot;}" data-widget_type="heading.default">
@@ -2293,13 +2293,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 	                                <div class="slide elementor-repeater-item-6af42b7">
             <div class="content">
 				                    <div class="logo">
-                        <img decoding="async" alt="Quote" src="/wp-content/uploads/2024/07/rating.png">
+                        <img loading="lazy" decoding="async" decoding="async" alt="Quote" src="/wp-content/uploads/2024/07/rating.png">
                     </div>
 				                <div class="top_text">Default Text </div>
                 <div class="feedback">
 					Working with 13 Utopia has been a game changer for our business. Their digital marketing expertise helped us revamp our online presence and increase our customer engagement. The team is incredibly professional, creative, and results-driven. Within just a few months, we saw a significant boost in our website traffic and social media engagement. Highly recommend them for anyone looking to grow their brand online!                </div>
 				                    <div class="quote">
-                        <img decoding="async" alt="Quote" src="/wp-content/uploads/2024/07/quote-style-1.svg">
+                        <img loading="lazy" decoding="async" decoding="async" alt="Quote" src="/wp-content/uploads/2024/07/quote-style-1.svg">
                     </div>
 				            </div>
             <div class="wrap">
@@ -2314,13 +2314,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 	                                <div class="slide elementor-repeater-item-f22b06c">
             <div class="content">
 				                    <div class="logo">
-                        <img decoding="async" alt="Quote" src="/wp-content/uploads/2024/07/rating.png">
+                        <img loading="lazy" decoding="async" decoding="async" alt="Quote" src="/wp-content/uploads/2024/07/rating.png">
                     </div>
 				                <div class="top_text">Default Text </div>
                 <div class="feedback">
 					The team at 13 Utopia took time to understand our business goals and tailored a digital marketing plan that perfectly aligned with our needs. They handled everything from our website redesign to our social media strategy. The growth in our online presence has been remarkable, with a noticeable uptick in both traffic and conversions. They are truly experts in their field.                </div>
 				                    <div class="quote">
-                        <img decoding="async" alt="Quote" src="/wp-content/uploads/2024/07/quote-style-1.svg">
+                        <img loading="lazy" decoding="async" decoding="async" alt="Quote" src="/wp-content/uploads/2024/07/quote-style-1.svg">
                     </div>
 				            </div>
             <div class="wrap">
@@ -2335,13 +2335,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 	                                <div class="slide elementor-repeater-item-152eb57">
             <div class="content">
 				                    <div class="logo">
-                        <img decoding="async" alt="Quote" src="/wp-content/uploads/2024/07/rating.png">
+                        <img loading="lazy" decoding="async" decoding="async" alt="Quote" src="/wp-content/uploads/2024/07/rating.png">
                     </div>
 				                <div class="top_text">Default Text </div>
                 <div class="feedback">
 					13 Utopia completely transformed our digital presence. We were struggling with low website traffic and poor online visibility, but their SEO and PPC campaigns turned things around. In just a few months, we saw a 40% increase in online inquiries and an incredible improvement in search engine rankings. Their professionalism and expertise are unmatched!                </div>
 				                    <div class="quote">
-                        <img decoding="async" alt="Quote" src="/wp-content/uploads/2024/07/quote-style-1.svg">
+                        <img loading="lazy" decoding="async" decoding="async" alt="Quote" src="/wp-content/uploads/2024/07/quote-style-1.svg">
                     </div>
 				            </div>
             <div class="wrap">
@@ -2398,7 +2398,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 				<div class="elementor-widget-container">
 										<div class="elementor-image">
 															<a href="/"						aria-label="Site Logo">
-										<img width="768" height="305" class="attachment-full size-full wp-image-8655" alt="13 UTOPiA" srcset="/wp-content/uploads/2024/06/13-utopia-logo-012.png 1691w, /wp-content/uploads/2024/06/13-utopia-logo-012-350x139.png 350w, /wp-content/uploads/2024/06/13-utopia-logo-012-300x119.png 300w, /wp-content/uploads/2024/06/13-utopia-logo-012-768x305.png 768w, /wp-content/uploads/2024/06/13-utopia-logo-012-1024x406.png 1024w, /wp-content/uploads/2024/06/13-utopia-logo-012-1536x609.png 1536w" sizes="(max-width: 768px) 48vw, 220px" src="/wp-content/uploads/2024/06/13-utopia-logo-012-768x305.png">										</a>
+										<img loading="lazy" decoding="async" width="768" height="305" class="attachment-full size-full wp-image-8655" alt="13 UTOPiA" srcset="/wp-content/uploads/2024/06/13-utopia-logo-012.png 1691w, /wp-content/uploads/2024/06/13-utopia-logo-012-350x139.png 350w, /wp-content/uploads/2024/06/13-utopia-logo-012-300x119.png 300w, /wp-content/uploads/2024/06/13-utopia-logo-012-768x305.png 768w, /wp-content/uploads/2024/06/13-utopia-logo-012-1024x406.png 1024w, /wp-content/uploads/2024/06/13-utopia-logo-012-1536x609.png 1536w" sizes="(max-width: 768px) 48vw, 220px" src="/wp-content/uploads/2024/06/13-utopia-logo-012-768x305.png">										</a>
 																		</div>
 						</div>
 				</div>
@@ -2484,7 +2484,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 			<label class="wpforms-field-label" for="wpforms-23882-field_1" >Email</label>
 			<input type="text" id="wpforms-23882-field_1" class="wpforms-field-medium" name="wpforms[fields][1]" >
 		</div>
-		<div id="wpforms-23882-field_2-container" class="wpforms-field wpforms-field-email" data-field-id="2"><label class="wpforms-field-label" for="wpforms-23882-field_2">Email <span class="wpforms-required-label" aria-hidden="true">*</span></label><input type="email" id="wpforms-23882-field_2" class="wpforms-field-large wpforms-field-required" name="wpforms[fields][2]" placeholder="Email" spellcheck="false" aria-errormessage="wpforms-23882-field_2-error" required></div></div><!-- .wpforms-field-container --><div class="wpforms-recaptcha-container wpforms-is-hcaptcha" ><div class="h-captcha" data-sitekey="f11a35a2-4886-4d72-b832-9ef2634232da"></div><input type="text" name="g-recaptcha-hidden" class="wpforms-recaptcha-hidden" style="position:absolute!important;clip:rect(0,0,0,0)!important;height:1px!important;width:1px!important;border:0!important;overflow:hidden!important;padding:0!important;margin:0!important;" data-rule-hcaptcha="1"></div><div class="wpforms-submit-container" ><input type="hidden" name="wpforms[id]" value="23882"><input type="hidden" name="page_title" value="Digital Marketing"><input type="hidden" name="page_url" value="/digital-marketing/"><input type="hidden" name="url_referer" value=""><input type="hidden" name="page_id" value="13403"><input type="hidden" name="wpforms[post_id]" value="13403"><button type="submit" name="wpforms[submit]" id="wpforms-submit-23882" class="wpforms-submit" data-alt-text="Sending..." data-submit-text="Submit" aria-live="assertive" value="wpforms-submit">Submit</button><img class="wpforms-submit-spinner" style="display: none;" width="26" height="26" alt="Loading" src="/img/submit-spin.svg"></div></form></div>  <!-- .wpforms-container -->				</div>
+		<div id="wpforms-23882-field_2-container" class="wpforms-field wpforms-field-email" data-field-id="2"><label class="wpforms-field-label" for="wpforms-23882-field_2">Email <span class="wpforms-required-label" aria-hidden="true">*</span></label><input type="email" id="wpforms-23882-field_2" class="wpforms-field-large wpforms-field-required" name="wpforms[fields][2]" placeholder="Email" spellcheck="false" aria-errormessage="wpforms-23882-field_2-error" required></div></div><!-- .wpforms-field-container --><div class="wpforms-recaptcha-container wpforms-is-hcaptcha" ><div class="h-captcha" data-sitekey="f11a35a2-4886-4d72-b832-9ef2634232da"></div><input type="text" name="g-recaptcha-hidden" class="wpforms-recaptcha-hidden" style="position:absolute!important;clip:rect(0,0,0,0)!important;height:1px!important;width:1px!important;border:0!important;overflow:hidden!important;padding:0!important;margin:0!important;" data-rule-hcaptcha="1"></div><div class="wpforms-submit-container" ><input type="hidden" name="wpforms[id]" value="23882"><input type="hidden" name="page_title" value="Digital Marketing"><input type="hidden" name="page_url" value="/digital-marketing/"><input type="hidden" name="url_referer" value=""><input type="hidden" name="page_id" value="13403"><input type="hidden" name="wpforms[post_id]" value="13403"><button type="submit" name="wpforms[submit]" id="wpforms-submit-23882" class="wpforms-submit" data-alt-text="Sending..." data-submit-text="Submit" aria-live="assertive" value="wpforms-submit">Submit</button><img loading="lazy" decoding="async" class="wpforms-submit-spinner" style="display: none;" width="26" height="26" alt="Loading" src="/img/submit-spin.svg"></div></form></div>  <!-- .wpforms-container -->				</div>
 				</div>
 				</div>
 		<div class="elementor-element elementor-element-13ef23df e-con-full e-flex wcf-starter-animations-none e-con e-child" data-id="13ef23df" data-element_type="container" data-e-type="container" data-settings="{&quot;wcf_enable_cursor_hover_effect_text&quot;:&quot;View&quot;}">
@@ -2578,7 +2578,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 				<div class="elementor-widget-container">
 										<div class="elementor-image">
 															<a href="/"						aria-label="Site Logo">
-										<img width="768" height="305" class="attachment-full size-full wp-image-8655" alt="13 UTOPiA" srcset="/wp-content/uploads/2024/06/13-utopia-logo-012.png 1691w, /wp-content/uploads/2024/06/13-utopia-logo-012-350x139.png 350w, /wp-content/uploads/2024/06/13-utopia-logo-012-300x119.png 300w, /wp-content/uploads/2024/06/13-utopia-logo-012-768x305.png 768w, /wp-content/uploads/2024/06/13-utopia-logo-012-1024x406.png 1024w, /wp-content/uploads/2024/06/13-utopia-logo-012-1536x609.png 1536w" sizes="(max-width: 768px) 48vw, 220px" src="/wp-content/uploads/2024/06/13-utopia-logo-012-768x305.png">										</a>
+										<img loading="lazy" decoding="async" width="768" height="305" class="attachment-full size-full wp-image-8655" alt="13 UTOPiA" srcset="/wp-content/uploads/2024/06/13-utopia-logo-012.png 1691w, /wp-content/uploads/2024/06/13-utopia-logo-012-350x139.png 350w, /wp-content/uploads/2024/06/13-utopia-logo-012-300x119.png 300w, /wp-content/uploads/2024/06/13-utopia-logo-012-768x305.png 768w, /wp-content/uploads/2024/06/13-utopia-logo-012-1024x406.png 1024w, /wp-content/uploads/2024/06/13-utopia-logo-012-1536x609.png 1536w" sizes="(max-width: 768px) 48vw, 220px" src="/wp-content/uploads/2024/06/13-utopia-logo-012-768x305.png">										</a>
 																		</div>
 						</div>
 				</div>
@@ -2776,7 +2776,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 				style="display: none;  position: fixed; bottom: 50px; right: 20px;"   >
 												<div class="ht_ctc_style ht_ctc_chat_style">
 								
-<img class="own-img ctc-analytics ctc_s_99 ctc_cta" title="WhatsApp us" id="style-99" style="height: 50px; " alt="whatsapp-logo" src="/wp-content/plugins/click-to-chat-for-whatsapp/./new/inc/assets/img/whatsapp-logo.svg">
+<img loading="lazy" decoding="async" class="own-img ctc-analytics ctc_s_99 ctc_cta" title="WhatsApp us" id="style-99" style="height: 50px; " alt="whatsapp-logo" src="/wp-content/plugins/click-to-chat-for-whatsapp/./new/inc/assets/img/whatsapp-logo.svg">
 								</div>
 							</div>
 							<span class="ht_ctc_chat_data" data-settings="{&quot;number&quot;:&quot;919924131397&quot;,&quot;pre_filled&quot;:&quot;&quot;,&quot;dis_m&quot;:&quot;show&quot;,&quot;dis_d&quot;:&quot;show&quot;,&quot;css&quot;:&quot;cursor: pointer; z-index: 99999999;&quot;,&quot;pos_d&quot;:&quot;position: fixed; bottom: 50px; right: 20px;&quot;,&quot;pos_m&quot;:&quot;position: fixed; bottom: 50px; right: 20px;&quot;,&quot;side_d&quot;:&quot;right&quot;,&quot;side_m&quot;:&quot;right&quot;,&quot;schedule&quot;:&quot;no&quot;,&quot;se&quot;:150,&quot;ani&quot;:&quot;ht_ctc_an_bounce&quot;,&quot;page_id&quot;:13403,&quot;url_target_d&quot;:&quot;popup&quot;,&quot;ga&quot;:&quot;yes&quot;,&quot;gtm&quot;:&quot;1&quot;,&quot;fb&quot;:&quot;yes&quot;,&quot;g_init&quot;:&quot;default&quot;,&quot;g_an_event_name&quot;:&quot;click to chat&quot;,&quot;gtm_event_name&quot;:&quot;Click to Chat&quot;,&quot;pixel_event_name&quot;:&quot;Click to Chat by HoliThemes&quot;}" data-rest="93f936c613"></span>

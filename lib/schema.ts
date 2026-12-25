@@ -10,6 +10,24 @@ import {
 import type { BlogPost } from '@/lib/blog';
 import { servicesList } from '@/lib/constants';
 
+const AREA_SERVED = [
+  { '@type': 'City', name: 'Ahmedabad' },
+  { '@type': 'State', name: 'Gujarat' },
+  { '@type': 'Country', name: 'India' },
+  { '@type': 'City', name: 'Toronto' },
+  { '@type': 'State', name: 'Ontario' },
+  { '@type': 'Country', name: 'Canada' },
+];
+
+const OPENING_HOURS = [
+  {
+    '@type': 'OpeningHoursSpecification',
+    dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
+    opens: '09:00',
+    closes: '19:00',
+  },
+];
+
 function postalAddresses() {
   return NAP.addresses.map((a) => ({
     '@type': 'PostalAddress',
@@ -35,19 +53,33 @@ export function organizationGraph() {
         },
         image: LOGO_URL,
         email: NAP.email,
-        telephone: NAP.phoneE164,
+        telephone: NAP.phoneIndiaE164,
+        foundingDate: '2023-03',
+        founder: { '@type': 'Person', name: 'Yash Gandhi' },
         foundingLocation: {
           '@type': 'Place',
-          address: {
-            '@type': 'PostalAddress',
-            streetAddress: '30 Kimbercroft Ct, Markham Corners',
-            addressLocality: 'Scarborough',
-            addressRegion: 'Ontario',
-            postalCode: 'M1S 4K9',
-            addressCountry: 'CA',
-          },
+          address: { '@type': 'PostalAddress', ...NAP.addresses[0] },
         },
-        sameAs: [SOCIAL.facebook, SOCIAL.instagram, SOCIAL.linkedin].filter(Boolean),
+        address: postalAddresses(),
+        contactPoint: [
+          {
+            '@type': 'ContactPoint',
+            contactType: 'sales',
+            telephone: NAP.phoneIndiaE164,
+            email: NAP.email,
+            areaServed: 'IN',
+            availableLanguage: ['English', 'Hindi', 'Gujarati'],
+          },
+          {
+            '@type': 'ContactPoint',
+            contactType: 'sales',
+            telephone: NAP.phoneE164,
+            email: NAP.email,
+            areaServed: 'CA',
+            availableLanguage: ['English'],
+          },
+        ],
+        sameAs: [SOCIAL.facebook, SOCIAL.instagram, SOCIAL.linkedin, SOCIAL.behance].filter(Boolean),
         knowsAbout: [
           'Search engine optimization',
           'Digital marketing',
@@ -56,36 +88,34 @@ export function organizationGraph() {
           'Online reputation management',
           'Email marketing',
         ],
-        areaServed: [
-          { '@type': 'City', name: 'Toronto' },
-          { '@type': 'City', name: 'Scarborough' },
-          { '@type': 'State', name: 'Ontario' },
-          { '@type': 'Country', name: 'Canada' },
-        ],
+        areaServed: AREA_SERVED,
       },
       {
         '@type': 'LocalBusiness',
-        '@id': `${SITE_URL}/#localbusiness`,
-        name: SITE_NAME,
+        '@id': `${SITE_URL}/#ahmedabad`,
+        name: `${SITE_NAME} Ahmedabad`,
+        image: LOGO_URL,
+        url: SITE_URL,
+        telephone: NAP.phoneIndiaE164,
+        email: NAP.email,
+        priceRange: '$$',
+        address: { '@type': 'PostalAddress', ...NAP.addresses[0] },
+        geo: { '@type': 'GeoCoordinates', latitude: 23.0146, longitude: 72.5306 },
+        openingHoursSpecification: OPENING_HOURS,
+        parentOrganization: { '@id': `${SITE_URL}/#organization` },
+      },
+      {
+        '@type': 'LocalBusiness',
+        '@id': `${SITE_URL}/#toronto`,
+        name: `${SITE_NAME} Toronto`,
         image: LOGO_URL,
         url: SITE_URL,
         telephone: NAP.phoneE164,
         email: NAP.email,
         priceRange: '$$',
-        address: postalAddresses(),
-        geo: {
-          '@type': 'GeoCoordinates',
-          latitude: 43.7915,
-          longitude: -79.2427,
-        },
-        openingHoursSpecification: [
-          {
-            '@type': 'OpeningHoursSpecification',
-            dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
-            opens: '09:00',
-            closes: '19:00',
-          },
-        ],
+        address: { '@type': 'PostalAddress', ...NAP.addresses[1] },
+        geo: { '@type': 'GeoCoordinates', latitude: 43.7915, longitude: -79.2427 },
+        openingHoursSpecification: OPENING_HOURS,
         parentOrganization: { '@id': `${SITE_URL}/#organization` },
       },
       {
@@ -95,12 +125,7 @@ export function organizationGraph() {
         name: SITE_NAME,
         description: PAGE_SEO['/'].description,
         publisher: { '@id': `${SITE_URL}/#organization` },
-        inLanguage: 'en-CA',
-        potentialAction: {
-          '@type': 'SearchAction',
-          target: `${SITE_URL}/blog?q={search_term_string}`,
-          'query-input': 'required name=search_term_string',
-        },
+        inLanguage: 'en',
       },
       {
         '@type': 'ItemList',
@@ -115,7 +140,7 @@ export function organizationGraph() {
             description: s.desc,
             url: absoluteUrl(s.href),
             provider: { '@id': `${SITE_URL}/#organization` },
-            areaServed: { '@type': 'Country', name: 'Canada' },
+            areaServed: AREA_SERVED,
           },
         })),
       },
@@ -137,10 +162,7 @@ export function servicePageGraph(path: string) {
         description: page.description,
         url: absoluteUrl(path),
         provider: { '@id': `${SITE_URL}/#organization` },
-        areaServed: [
-          { '@type': 'City', name: 'Toronto' },
-          { '@type': 'Country', name: 'Canada' },
-        ],
+        areaServed: AREA_SERVED,
         brand: { '@id': `${SITE_URL}/#organization` },
       },
       {

@@ -44,6 +44,8 @@
     )
       return true;
     var r = img.getBoundingClientRect();
+    // Hidden copies (Elementor's desktop/phone duplicates) measure 0x0 at the top: not above the fold.
+    if (!r.width && !r.height) return false;
     var vh = window.innerHeight || 800;
     return r.top < vh * 1.35 && r.bottom > -80;
   }

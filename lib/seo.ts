@@ -7,6 +7,9 @@ export const SITE_LEGAL = '13 Utopia';
 export const NAP = {
   phoneDisplay: '+1 437-603-9004',
   phoneE164: '+14376039004',
+  /** Ahmedabad studio — the number shown in the site footer and WhatsApp */
+  phoneIndiaDisplay: '+91 99241 31397',
+  phoneIndiaE164: '+919924131397',
   email: 'info@13utopia.com',
   addresses: [
     {
@@ -28,7 +31,7 @@ export const NAP = {
 
 export const SOCIAL = {
   facebook: 'https://www.facebook.com/13UTOPIA/',
-  instagram: 'https://www.instagram.com/13_utopia/',
+  instagram: 'https://www.instagram.com/13_utopia_/',
   linkedin: 'https://www.linkedin.com/company/13utopia/',
   behance: 'https://www.behance.net/13utopia',
 } as const;
@@ -121,9 +124,9 @@ export const PAGE_SEO: Record<string, PageSeo> = {
   },
   '/work': {
     path: '/work',
-    title: 'Work — UTOPIANVERSE Project Showcase',
+    title: 'Our Work — Branding, Web, CGI & Marketing Portfolio',
     description:
-      'Explore the UTOPIANVERSE, an interactive 3D showcase of branding, video, CGI and web projects created by 13 UTOPiA for its clients.',
+      'Case studies from 13 UTOPiA: branding, websites, CGI and social video, and performance marketing for TQS Bearings, Fujitec Express, AIA Engineering, KaryaUp and more.',
   },
   '/blog': {
     path: '/blog',

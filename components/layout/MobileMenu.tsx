@@ -97,10 +97,10 @@ export default function MobileMenu({ isOpen, onClose, services }: MobileMenuProp
           </div>
 
           <Link
-            href="/portfolio"
+            href="/work"
             onClick={onClose}
             className={`font-teko text-4xl uppercase tracking-wider transition-colors ${
-              pathname === '/portfolio' ? 'text-[#C8F31D]' : 'text-white hover:text-[#C8F31D]'
+              pathname === '/work' ? 'text-[#C8F31D]' : 'text-white hover:text-[#C8F31D]'
             }`}
           >
             Portfolio

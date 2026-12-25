@@ -4,16 +4,16 @@ import Image from 'next/image';
 
 /** Keep in sync with CANONICAL_BRAND_LOGOS in public/js/pixel-swiper-boot.js */
 const clientLogos = [
-  { src: '/img/logos/mayur-dairy.png', alt: 'Mayur Dairy' },
-  { src: '/img/logos/snops.png', alt: 'Snops' },
-  { src: '/img/logos/sarathi.png', alt: 'Sarathi Physiotherapy' },
-  { src: '/img/logos/karyaup.png', alt: 'Karyaup' },
-  { src: '/img/logos/indai.png', alt: 'Indai Labtech' },
-  { src: '/img/logos/sunshine.png', alt: 'Sunshine' },
-  { src: '/img/logos/sse.png', alt: 'SSE' },
-  { src: '/img/logos/mitra.png', alt: 'Mitra' },
-  { src: '/img/logos/jainstar.png', alt: 'Jainstar' },
-  { src: '/img/logos/merasa.png', alt: 'Merasa' },
+  { src: '/img/logos/mayur-dairy.webp', alt: 'Mayur Dairy' },
+  { src: '/img/logos/snops.webp', alt: 'Snops' },
+  { src: '/img/logos/sarathi.webp', alt: 'Sarathi Physiotherapy' },
+  { src: '/img/logos/karyaup.webp', alt: 'Karyaup' },
+  { src: '/img/logos/indai.webp', alt: 'Indai Labtech' },
+  { src: '/img/logos/sunshine.webp', alt: 'Sunshine' },
+  { src: '/img/logos/sse.webp', alt: 'SSE' },
+  { src: '/img/logos/mitra.webp', alt: 'Mitra' },
+  { src: '/img/logos/jainstar.webp', alt: 'Jainstar' },
+  { src: '/img/logos/merasa.webp', alt: 'Merasa' },
 ];
 
 export default function BrandMarquee() {

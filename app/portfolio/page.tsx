@@ -1940,7 +1940,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 		</div>
 				<div class="content-wrap">
 					<div class="thumb">
-			<img decoding="async" alt="INSTAGRAM POST" src="/wp-content/uploads/2025/04/1.webp">		</div>
+			<img loading="lazy" decoding="async" decoding="async" alt="INSTAGRAM POST" src="/wp-content/uploads/2025/04/1.webp">		</div>
 					<div class="content">
 				
 									<h3 class="title">
@@ -1962,7 +1962,7 @@ We use design thinking in all of our creativity at 13UTOPIA. Our work summarizes
 		</div>
 				<div class="content-wrap">
 					<div class="thumb">
-			<img decoding="async" alt="CREATIVE POST" src="/wp-content/uploads/2025/04/2.webp">		</div>
+			<img loading="lazy" decoding="async" decoding="async" alt="CREATIVE POST" src="/wp-content/uploads/2025/04/2.webp">		</div>
 					<div class="content">
 				
 									<h3 class="title">
@@ -1984,7 +1984,7 @@ Our portfolio spans multidisciplinary domains such as fashion, technology, hospi
 		</div>
 				<div class="content-wrap">
 					<div class="thumb">
-			<img decoding="async" alt="MOCK-UP" src="/wp-content/uploads/2025/04/3.webp">		</div>
+			<img loading="lazy" decoding="async" decoding="async" alt="MOCK-UP" src="/wp-content/uploads/2025/04/3.webp">		</div>
 					<div class="content">
 				
 									<h3 class="title">
@@ -2006,7 +2006,7 @@ We develop identities that are more than just a logotype. Every brand that we cr
 		</div>
 				<div class="content-wrap">
 					<div class="thumb">
-			<img decoding="async" alt="WEBSITES" src="/wp-content/uploads/2025/04/4.webp">		</div>
+			<img loading="lazy" decoding="async" decoding="async" alt="WEBSITES" src="/wp-content/uploads/2025/04/4.webp">		</div>
 					<div class="content">
 				
 									<h3 class="title">
@@ -2028,7 +2028,7 @@ Marketing has shifted and so has website design. Our focus is building websites 
 		</div>
 				<div class="content-wrap">
 					<div class="thumb">
-			<img decoding="async" alt="GOOGLE PROFILE" src="/wp-content/uploads/2025/04/5.webp">		</div>
+			<img loading="lazy" decoding="async" decoding="async" alt="GOOGLE PROFILE" src="/wp-content/uploads/2025/04/5.webp">		</div>
 					<div class="content">
 				
 									<h3 class="title">
@@ -2050,7 +2050,7 @@ We listen, ideate, refine, and deliver outcomes that are more than what is expec
 		</div>
 				<div class="content-wrap">
 					<div class="thumb">
-			<img decoding="async" alt="LOGO" src="/wp-content/uploads/2025/04/6.webp">		</div>
+			<img loading="lazy" decoding="async" decoding="async" alt="LOGO" src="/wp-content/uploads/2025/04/6.webp">		</div>
 					<div class="content">
 				
 									<h3 class="title">
@@ -2080,13 +2080,13 @@ Every project at 13UTOPIA is an achievement in design, storytelling, and brand s
 		<div class="elementor-element elementor-element-2de3e15 e-con-full my-section e-flex wcf-starter-animations-none e-con e-child" data-id="2de3e15" data-element_type="container" data-e-type="container" data-settings="{&quot;wcf_enable_cursor_hover_effect_text&quot;:&quot;View&quot;}">
 				<div class="elementor-element elementor-element-d6f7849 my-image wcf-starter-animations-none elementor-widget elementor-widget-image" data-id="d6f7849" data-element_type="widget" data-e-type="widget" data-settings="{&quot;wcf_starter_animations&quot;:&quot;none&quot;,&quot;wcf_anim_duration&quot;:1000,&quot;wcf_anim_delay&quot;:0,&quot;wcf_anim_ease&quot;:&quot;ease&quot;}" data-widget_type="image.default">
 				<div class="elementor-widget-container">
-															<img decoding="async" width="250" height="250" class="attachment-full size-full wp-image-12361" alt="Navkar Tubes & Tools Logo" srcset="/wp-content/uploads/2024/09/6.webp 250w, /wp-content/uploads/2024/09/6-100x100.webp 100w, /wp-content/uploads/2024/09/6-150x150.webp 150w" sizes="(max-width: 250px) 100vw, 250px" src="/wp-content/uploads/2024/09/6.webp">															</div>
+															<img loading="lazy" decoding="async" decoding="async" width="250" height="250" class="attachment-full size-full wp-image-12361" alt="Navkar Tubes & Tools Logo" srcset="/wp-content/uploads/2024/09/6.webp 250w, /wp-content/uploads/2024/09/6-100x100.webp 100w, /wp-content/uploads/2024/09/6-150x150.webp 150w" sizes="(max-width: 250px) 100vw, 250px" src="/wp-content/uploads/2024/09/6.webp">															</div>
 				</div>
 				</div>
 		<div class="elementor-element elementor-element-cecbb5c e-con-full my-section e-flex wcf-starter-animations-none e-con e-child" data-id="cecbb5c" data-element_type="container" data-e-type="container" data-settings="{&quot;wcf_enable_cursor_hover_effect_text&quot;:&quot;View&quot;}">
 				<div class="elementor-element elementor-element-b824c55 my-image wcf-starter-animations-none elementor-widget elementor-widget-image" data-id="b824c55" data-element_type="widget" data-e-type="widget" data-settings="{&quot;wcf_starter_animations&quot;:&quot;none&quot;,&quot;wcf_anim_duration&quot;:1000,&quot;wcf_anim_delay&quot;:0,&quot;wcf_anim_ease&quot;:&quot;ease&quot;}" data-widget_type="image.default">
 				<div class="elementor-widget-container">
-															<img decoding="async" width="846" height="716" class="attachment-full size-full wp-image-16952" alt="DELTA GLOBAL LOGO" srcset="/wp-content/uploads/2025/01/Screenshot-93.webp 846w, /wp-content/uploads/2025/01/Screenshot-93-350x296.webp 350w, /wp-content/uploads/2025/01/Screenshot-93-300x254.webp 300w, /wp-content/uploads/2025/01/Screenshot-93-768x650.webp 768w" sizes="(max-width: 846px) 100vw, 846px" src="/wp-content/uploads/2025/01/Screenshot-93.webp">															</div>
+															<img loading="lazy" decoding="async" decoding="async" width="846" height="716" class="attachment-full size-full wp-image-16952" alt="DELTA GLOBAL LOGO" srcset="/wp-content/uploads/2025/01/Screenshot-93.webp 846w, /wp-content/uploads/2025/01/Screenshot-93-350x296.webp 350w, /wp-content/uploads/2025/01/Screenshot-93-300x254.webp 300w, /wp-content/uploads/2025/01/Screenshot-93-768x650.webp 768w" sizes="(max-width: 846px) 100vw, 846px" src="/wp-content/uploads/2025/01/Screenshot-93.webp">															</div>
 				</div>
 				</div>
 		<div class="elementor-element elementor-element-f6d72cb e-con-full my-section e-flex wcf-starter-animations-none e-con e-child" data-id="f6d72cb" data-element_type="container" data-e-type="container" data-settings="{&quot;wcf_enable_cursor_hover_effect_text&quot;:&quot;View&quot;}">
@@ -2144,13 +2144,13 @@ Every project at 13UTOPIA is an achievement in design, storytelling, and brand s
 		<div class="elementor-element elementor-element-b03eac5 e-con-full my-section e-flex wcf-starter-animations-none e-con e-child" data-id="b03eac5" data-element_type="container" data-e-type="container" data-settings="{&quot;wcf_enable_cursor_hover_effect_text&quot;:&quot;View&quot;}">
 				<div class="elementor-element elementor-element-a7e86cc my-image wcf-starter-animations-none elementor-widget elementor-widget-image" data-id="a7e86cc" data-element_type="widget" data-e-type="widget" data-settings="{&quot;wcf_starter_animations&quot;:&quot;none&quot;,&quot;wcf_anim_duration&quot;:1000,&quot;wcf_anim_delay&quot;:0,&quot;wcf_anim_ease&quot;:&quot;ease&quot;}" data-widget_type="image.default">
 				<div class="elementor-widget-container">
-															<img loading="lazy" decoding="async" width="1250" height="1250" class="attachment-full size-full wp-image-16932" alt="Derma LOGO" srcset="/wp-content/uploads/2025/01/Derma-logo.ai-1.jpg 1250w, /wp-content/uploads/2025/01/Derma-logo.ai-1-100x100.jpg 100w, /wp-content/uploads/2025/01/Derma-logo.ai-1-350x350.jpg 350w, /wp-content/uploads/2025/01/Derma-logo.ai-1-300x300.jpg 300w, /wp-content/uploads/2025/01/Derma-logo.ai-1-1024x1024.jpg 1024w, /wp-content/uploads/2025/01/Derma-logo.ai-1-150x150.jpg 150w, /wp-content/uploads/2025/01/Derma-logo.ai-1-768x768.jpg 768w" sizes="(max-width: 1250px) 100vw, 1250px" src="/wp-content/uploads/2025/01/Derma-logo.ai-1.jpg">															</div>
+															<img loading="lazy" decoding="async" width="1250" height="1250" class="attachment-full size-full wp-image-16932" alt="Derma LOGO" srcset="/wp-content/uploads/2025/01/Derma-logo.ai-1.webp 1250w, /wp-content/uploads/2025/01/Derma-logo.ai-1-100x100.jpg 100w, /wp-content/uploads/2025/01/Derma-logo.ai-1-350x350.jpg 350w, /wp-content/uploads/2025/01/Derma-logo.ai-1-300x300.jpg 300w, /wp-content/uploads/2025/01/Derma-logo.ai-1-1024x1024.webp 1024w, /wp-content/uploads/2025/01/Derma-logo.ai-1-150x150.jpg 150w, /wp-content/uploads/2025/01/Derma-logo.ai-1-768x768.jpg 768w" sizes="(max-width: 1250px) 100vw, 1250px" src="/wp-content/uploads/2025/01/Derma-logo.ai-1.webp">															</div>
 				</div>
 				</div>
 		<div class="elementor-element elementor-element-982e351 e-con-full my-section e-flex wcf-starter-animations-none e-con e-child" data-id="982e351" data-element_type="container" data-e-type="container" data-settings="{&quot;wcf_enable_cursor_hover_effect_text&quot;:&quot;View&quot;}">
 				<div class="elementor-element elementor-element-a3e5f53 my-image wcf-starter-animations-none elementor-widget elementor-widget-image" data-id="a3e5f53" data-element_type="widget" data-e-type="widget" data-settings="{&quot;wcf_starter_animations&quot;:&quot;none&quot;,&quot;wcf_anim_duration&quot;:1000,&quot;wcf_anim_delay&quot;:0,&quot;wcf_anim_ease&quot;:&quot;ease&quot;}" data-widget_type="image.default">
 				<div class="elementor-widget-container">
-															<img loading="lazy" decoding="async" width="2496" height="2496" class="attachment-full size-full wp-image-16934" alt="Body Melt LOGO" srcset="/wp-content/uploads/2025/01/Body-Melt-logo.ai-1.jpg 2496w, /wp-content/uploads/2025/01/Body-Melt-logo.ai-1-100x100.jpg 100w, /wp-content/uploads/2025/01/Body-Melt-logo.ai-1-350x350.jpg 350w, /wp-content/uploads/2025/01/Body-Melt-logo.ai-1-300x300.jpg 300w, /wp-content/uploads/2025/01/Body-Melt-logo.ai-1-1024x1024.jpg 1024w, /wp-content/uploads/2025/01/Body-Melt-logo.ai-1-150x150.jpg 150w, /wp-content/uploads/2025/01/Body-Melt-logo.ai-1-768x768.jpg 768w, /wp-content/uploads/2025/01/Body-Melt-logo.ai-1-1536x1536.jpg 1536w, /wp-content/uploads/2025/01/Body-Melt-logo.ai-1-2048x2048.jpg 2048w" sizes="(max-width: 2496px) 100vw, 2496px" src="/wp-content/uploads/2025/01/Body-Melt-logo.ai-1.jpg">															</div>
+															<img loading="lazy" decoding="async" width="2496" height="2496" class="attachment-full size-full wp-image-16934" alt="Body Melt LOGO" srcset="/wp-content/uploads/2025/01/Body-Melt-logo.ai-1.webp 2496w, /wp-content/uploads/2025/01/Body-Melt-logo.ai-1-100x100.jpg 100w, /wp-content/uploads/2025/01/Body-Melt-logo.ai-1-350x350.jpg 350w, /wp-content/uploads/2025/01/Body-Melt-logo.ai-1-300x300.jpg 300w, /wp-content/uploads/2025/01/Body-Melt-logo.ai-1-1024x1024.webp 1024w, /wp-content/uploads/2025/01/Body-Melt-logo.ai-1-150x150.jpg 150w, /wp-content/uploads/2025/01/Body-Melt-logo.ai-1-768x768.webp 768w, /wp-content/uploads/2025/01/Body-Melt-logo.ai-1-1536x1536.webp 1536w, /wp-content/uploads/2025/01/Body-Melt-logo.ai-1-2048x2048.webp 2048w" sizes="(max-width: 2496px) 100vw, 2496px" src="/wp-content/uploads/2025/01/Body-Melt-logo.ai-1.webp">															</div>
 				</div>
 				</div>
 				</div>
@@ -2158,25 +2158,25 @@ Every project at 13UTOPIA is an achievement in design, storytelling, and brand s
 		<div class="elementor-element elementor-element-02f5379 e-con-full my-section e-flex wcf-starter-animations-none e-con e-child" data-id="02f5379" data-element_type="container" data-e-type="container" data-settings="{&quot;wcf_enable_cursor_hover_effect_text&quot;:&quot;View&quot;}">
 				<div class="elementor-element elementor-element-31f61b3 my-image wcf-starter-animations-none elementor-widget elementor-widget-image" data-id="31f61b3" data-element_type="widget" data-e-type="widget" data-settings="{&quot;wcf_starter_animations&quot;:&quot;none&quot;,&quot;wcf_anim_duration&quot;:1000,&quot;wcf_anim_delay&quot;:0,&quot;wcf_anim_ease&quot;:&quot;ease&quot;}" data-widget_type="image.default">
 				<div class="elementor-widget-container">
-															<img loading="lazy" decoding="async" width="713" height="891" class="attachment-full size-full wp-image-25344" alt="Mayur Dairy" src="/img/logos/mayur-dairy.png">															</div>
+															<img loading="lazy" decoding="async" width="713" height="891" class="attachment-full size-full wp-image-25344" alt="Mayur Dairy" src="/img/logos/mayur-dairy.webp">															</div>
 				</div>
 				</div>
 		<div class="elementor-element elementor-element-33da282 e-con-full my-section e-flex wcf-starter-animations-none e-con e-child" data-id="33da282" data-element_type="container" data-e-type="container" data-settings="{&quot;wcf_enable_cursor_hover_effect_text&quot;:&quot;View&quot;}">
 				<div class="elementor-element elementor-element-d45e309 my-image wcf-starter-animations-none elementor-widget elementor-widget-image" data-id="d45e309" data-element_type="widget" data-e-type="widget" data-settings="{&quot;wcf_starter_animations&quot;:&quot;none&quot;,&quot;wcf_anim_duration&quot;:1000,&quot;wcf_anim_delay&quot;:0,&quot;wcf_anim_ease&quot;:&quot;ease&quot;}" data-widget_type="image.default">
 				<div class="elementor-widget-container">
-															<img loading="lazy" decoding="async" width="1080" height="714" class="attachment-full size-full wp-image-25346" alt="" srcset="/wp-content/uploads/2026/05/Fujitec-Expresss-Logo-1.png 1080w, /wp-content/uploads/2026/05/Fujitec-Expresss-Logo-1-300x198.png 300w, /wp-content/uploads/2026/05/Fujitec-Expresss-Logo-1-1024x677.png 1024w, /wp-content/uploads/2026/05/Fujitec-Expresss-Logo-1-768x508.png 768w, /wp-content/uploads/2026/05/Fujitec-Expresss-Logo-1-350x231.png 350w" sizes="(max-width: 1080px) 100vw, 1080px" src="/wp-content/uploads/2026/05/Fujitec-Expresss-Logo-1.png">															</div>
+															<img alt="Fujitec expresss logo" loading="lazy" decoding="async" width="1080" height="714" class="attachment-full size-full wp-image-25346" srcset="/wp-content/uploads/2026/05/Fujitec-Expresss-Logo-1.webp 1080w, /wp-content/uploads/2026/05/Fujitec-Expresss-Logo-1-300x198.png 300w, /wp-content/uploads/2026/05/Fujitec-Expresss-Logo-1-1024x677.webp 1024w, /wp-content/uploads/2026/05/Fujitec-Expresss-Logo-1-768x508.png 768w, /wp-content/uploads/2026/05/Fujitec-Expresss-Logo-1-350x231.png 350w" sizes="(max-width: 1080px) 100vw, 1080px" src="/wp-content/uploads/2026/05/Fujitec-Expresss-Logo-1.webp">															</div>
 				</div>
 				</div>
 		<div class="elementor-element elementor-element-0d91c63 e-con-full my-section e-flex wcf-starter-animations-none e-con e-child" data-id="0d91c63" data-element_type="container" data-e-type="container" data-settings="{&quot;wcf_enable_cursor_hover_effect_text&quot;:&quot;View&quot;}">
 				<div class="elementor-element elementor-element-4b05efe my-image wcf-starter-animations-none elementor-widget elementor-widget-image" data-id="4b05efe" data-element_type="widget" data-e-type="widget" data-settings="{&quot;wcf_starter_animations&quot;:&quot;none&quot;,&quot;wcf_anim_duration&quot;:1000,&quot;wcf_anim_delay&quot;:0,&quot;wcf_anim_ease&quot;:&quot;ease&quot;}" data-widget_type="image.default">
 				<div class="elementor-widget-container">
-															<img loading="lazy" decoding="async" width="1080" height="1094" class="attachment-full size-full wp-image-25347" alt="" srcset="/wp-content/uploads/2026/05/chintamani-post-17.png 1080w, /wp-content/uploads/2026/05/chintamani-post-17-296x300.png 296w, /wp-content/uploads/2026/05/chintamani-post-17-1011x1024.png 1011w, /wp-content/uploads/2026/05/chintamani-post-17-768x778.png 768w, /wp-content/uploads/2026/05/chintamani-post-17-350x355.png 350w, /wp-content/uploads/2026/05/chintamani-post-17-100x100.png 100w" sizes="(max-width: 1080px) 100vw, 1080px" src="/wp-content/uploads/2026/05/chintamani-post-17.png">															</div>
+															<img alt="Chintamani post" loading="lazy" decoding="async" width="1080" height="1094" class="attachment-full size-full wp-image-25347" srcset="/wp-content/uploads/2026/05/chintamani-post-17.webp 1080w, /wp-content/uploads/2026/05/chintamani-post-17-296x300.png 296w, /wp-content/uploads/2026/05/chintamani-post-17-1011x1024.webp 1011w, /wp-content/uploads/2026/05/chintamani-post-17-768x778.webp 768w, /wp-content/uploads/2026/05/chintamani-post-17-350x355.png 350w, /wp-content/uploads/2026/05/chintamani-post-17-100x100.png 100w" sizes="(max-width: 1080px) 100vw, 1080px" src="/wp-content/uploads/2026/05/chintamani-post-17.webp">															</div>
 				</div>
 				</div>
 		<div class="elementor-element elementor-element-350a223 e-con-full my-section e-flex wcf-starter-animations-none e-con e-child" data-id="350a223" data-element_type="container" data-e-type="container" data-settings="{&quot;wcf_enable_cursor_hover_effect_text&quot;:&quot;View&quot;}">
 				<div class="elementor-element elementor-element-d87e5dd my-image wcf-starter-animations-none elementor-widget elementor-widget-image" data-id="d87e5dd" data-element_type="widget" data-e-type="widget" data-settings="{&quot;wcf_starter_animations&quot;:&quot;none&quot;,&quot;wcf_anim_duration&quot;:1000,&quot;wcf_anim_delay&quot;:0,&quot;wcf_anim_ease&quot;:&quot;ease&quot;}" data-widget_type="image.default">
 				<div class="elementor-widget-container">
-															<img loading="lazy" decoding="async" width="883" height="455" class="attachment-full size-full wp-image-25352" alt="" srcset="/wp-content/uploads/2026/05/BAS-Logp-1.png 883w, /wp-content/uploads/2026/05/BAS-Logp-1-300x155.png 300w, /wp-content/uploads/2026/05/BAS-Logp-1-768x396.png 768w, /wp-content/uploads/2026/05/BAS-Logp-1-350x180.png 350w" sizes="(max-width: 883px) 100vw, 883px" src="/wp-content/uploads/2026/05/BAS-Logp-1.png">															</div>
+															<img alt="Bas logp" loading="lazy" decoding="async" width="883" height="455" class="attachment-full size-full wp-image-25352" srcset="/wp-content/uploads/2026/05/BAS-Logp-1.webp 883w, /wp-content/uploads/2026/05/BAS-Logp-1-300x155.png 300w, /wp-content/uploads/2026/05/BAS-Logp-1-768x396.webp 768w, /wp-content/uploads/2026/05/BAS-Logp-1-350x180.png 350w" sizes="(max-width: 883px) 100vw, 883px" src="/wp-content/uploads/2026/05/BAS-Logp-1.webp">															</div>
 				</div>
 				</div>
 				</div>
@@ -2320,19 +2320,19 @@ Every project at 13UTOPIA is an achievement in design, storytelling, and brand s
 		<div class="elementor-element elementor-element-7402e05 e-con-full my-section e-flex wcf-starter-animations-none e-con e-child" data-id="7402e05" data-element_type="container" data-e-type="container" data-settings="{&quot;wcf_enable_cursor_hover_effect_text&quot;:&quot;View&quot;}">
 				<div class="elementor-element elementor-element-75bdb35 my-image wcf-starter-animations-none elementor-widget elementor-widget-image" data-id="75bdb35" data-element_type="widget" data-e-type="widget" data-settings="{&quot;wcf_starter_animations&quot;:&quot;none&quot;,&quot;wcf_anim_duration&quot;:1000,&quot;wcf_anim_delay&quot;:0,&quot;wcf_anim_ease&quot;:&quot;ease&quot;}" data-widget_type="image.default">
 				<div class="elementor-widget-container">
-															<img loading="lazy" decoding="async" width="612" height="792" class="attachment-full size-full wp-image-24382" alt="" srcset="/wp-content/uploads/2025/11/zersey.webp 612w, /wp-content/uploads/2025/11/zersey-232x300.webp 232w, /wp-content/uploads/2025/11/zersey-350x453.webp 350w" sizes="(max-width: 612px) 100vw, 612px" src="/wp-content/uploads/2025/11/zersey.webp">															</div>
+															<img alt="Zersey" loading="lazy" decoding="async" width="612" height="792" class="attachment-full size-full wp-image-24382" srcset="/wp-content/uploads/2025/11/zersey.webp 612w, /wp-content/uploads/2025/11/zersey-232x300.webp 232w, /wp-content/uploads/2025/11/zersey-350x453.webp 350w" sizes="(max-width: 612px) 100vw, 612px" src="/wp-content/uploads/2025/11/zersey.webp">															</div>
 				</div>
 				</div>
 		<div class="elementor-element elementor-element-934fb9c e-con-full my-section e-flex wcf-starter-animations-none e-con e-child" data-id="934fb9c" data-element_type="container" data-e-type="container" data-settings="{&quot;wcf_enable_cursor_hover_effect_text&quot;:&quot;View&quot;}">
 				<div class="elementor-element elementor-element-82aa2d1 my-image wcf-starter-animations-none elementor-widget elementor-widget-image" data-id="82aa2d1" data-element_type="widget" data-e-type="widget" data-settings="{&quot;wcf_starter_animations&quot;:&quot;none&quot;,&quot;wcf_anim_duration&quot;:1000,&quot;wcf_anim_delay&quot;:0,&quot;wcf_anim_ease&quot;:&quot;ease&quot;}" data-widget_type="image.default">
 				<div class="elementor-widget-container">
-															<img loading="lazy" decoding="async" width="293" height="400" class="attachment-full size-full wp-image-24381" alt="" srcset="/wp-content/uploads/2025/11/inox.webp 293w, /wp-content/uploads/2025/11/inox-220x300.webp 220w" sizes="(max-width: 293px) 100vw, 293px" src="/wp-content/uploads/2025/11/inox.webp">															</div>
+															<img alt="Inox" loading="lazy" decoding="async" width="293" height="400" class="attachment-full size-full wp-image-24381" srcset="/wp-content/uploads/2025/11/inox.webp 293w, /wp-content/uploads/2025/11/inox-220x300.webp 220w" sizes="(max-width: 293px) 100vw, 293px" src="/wp-content/uploads/2025/11/inox.webp">															</div>
 				</div>
 				</div>
 		<div class="elementor-element elementor-element-8e5714b e-con-full my-section e-flex wcf-starter-animations-none e-con e-child" data-id="8e5714b" data-element_type="container" data-e-type="container" data-settings="{&quot;wcf_enable_cursor_hover_effect_text&quot;:&quot;View&quot;}">
 				<div class="elementor-element elementor-element-f0651c5 my-image wcf-starter-animations-none elementor-widget elementor-widget-image" data-id="f0651c5" data-element_type="widget" data-e-type="widget" data-settings="{&quot;wcf_starter_animations&quot;:&quot;none&quot;,&quot;wcf_anim_duration&quot;:1000,&quot;wcf_anim_delay&quot;:0,&quot;wcf_anim_ease&quot;:&quot;ease&quot;}" data-widget_type="image.default">
 				<div class="elementor-widget-container">
-															<img loading="lazy" decoding="async" width="2560" height="2560" class="attachment-full size-full wp-image-24391" alt="" srcset="/wp-content/uploads/2025/11/zaign.webp 2560w, /wp-content/uploads/2025/11/zaign-300x300.webp 300w, /wp-content/uploads/2025/11/zaign-1024x1024.webp 1024w, /wp-content/uploads/2025/11/zaign-150x150.webp 150w, /wp-content/uploads/2025/11/zaign-768x768.webp 768w, /wp-content/uploads/2025/11/zaign-1536x1536.webp 1536w, /wp-content/uploads/2025/11/zaign-2048x2048.webp 2048w, /wp-content/uploads/2025/11/zaign-350x350.webp 350w, /wp-content/uploads/2025/11/zaign-100x100.webp 100w" sizes="(max-width: 2560px) 100vw, 2560px" src="/wp-content/uploads/2025/11/zaign.webp">															</div>
+															<img alt="Zaign" loading="lazy" decoding="async" width="2560" height="2560" class="attachment-full size-full wp-image-24391" srcset="/wp-content/uploads/2025/11/zaign.webp 2560w, /wp-content/uploads/2025/11/zaign-300x300.webp 300w, /wp-content/uploads/2025/11/zaign-1024x1024.webp 1024w, /wp-content/uploads/2025/11/zaign-150x150.webp 150w, /wp-content/uploads/2025/11/zaign-768x768.webp 768w, /wp-content/uploads/2025/11/zaign-1536x1536.webp 1536w, /wp-content/uploads/2025/11/zaign-2048x2048.webp 2048w, /wp-content/uploads/2025/11/zaign-350x350.webp 350w, /wp-content/uploads/2025/11/zaign-100x100.webp 100w" sizes="(max-width: 2560px) 100vw, 2560px" src="/wp-content/uploads/2025/11/zaign.webp">															</div>
 				</div>
 				</div>
 				</div>
@@ -2340,13 +2340,13 @@ Every project at 13UTOPIA is an achievement in design, storytelling, and brand s
 		<div class="elementor-element elementor-element-5e02829 e-con-full my-section e-flex wcf-starter-animations-none e-con e-child" data-id="5e02829" data-element_type="container" data-e-type="container" data-settings="{&quot;wcf_enable_cursor_hover_effect_text&quot;:&quot;View&quot;}">
 				<div class="elementor-element elementor-element-cf1c9d6 my-image wcf-starter-animations-none elementor-widget elementor-widget-image" data-id="cf1c9d6" data-element_type="widget" data-e-type="widget" data-settings="{&quot;wcf_starter_animations&quot;:&quot;none&quot;,&quot;wcf_anim_duration&quot;:1000,&quot;wcf_anim_delay&quot;:0,&quot;wcf_anim_ease&quot;:&quot;ease&quot;}" data-widget_type="image.default">
 				<div class="elementor-widget-container">
-															<img loading="lazy" decoding="async" width="863" height="540" class="attachment-full size-full wp-image-25357" alt="" srcset="/wp-content/uploads/2026/05/ZuuZuu-2.png 863w, /wp-content/uploads/2026/05/ZuuZuu-2-300x188.png 300w, /wp-content/uploads/2026/05/ZuuZuu-2-768x481.png 768w, /wp-content/uploads/2026/05/ZuuZuu-2-350x219.png 350w" sizes="(max-width: 863px) 100vw, 863px" src="/wp-content/uploads/2026/05/ZuuZuu-2.png">															</div>
+															<img alt="Zuuzuu" loading="lazy" decoding="async" width="863" height="540" class="attachment-full size-full wp-image-25357" srcset="/wp-content/uploads/2026/05/ZuuZuu-2.png 863w, /wp-content/uploads/2026/05/ZuuZuu-2-300x188.png 300w, /wp-content/uploads/2026/05/ZuuZuu-2-768x481.webp 768w, /wp-content/uploads/2026/05/ZuuZuu-2-350x219.png 350w" sizes="(max-width: 863px) 100vw, 863px" src="/wp-content/uploads/2026/05/ZuuZuu-2.png">															</div>
 				</div>
 				</div>
 		<div class="elementor-element elementor-element-5afed7e e-con-full my-section e-flex wcf-starter-animations-none e-con e-child" data-id="5afed7e" data-element_type="container" data-e-type="container" data-settings="{&quot;wcf_enable_cursor_hover_effect_text&quot;:&quot;View&quot;}">
 				<div class="elementor-element elementor-element-39ec912 my-image wcf-starter-animations-none elementor-widget elementor-widget-image" data-id="39ec912" data-element_type="widget" data-e-type="widget" data-settings="{&quot;wcf_starter_animations&quot;:&quot;none&quot;,&quot;wcf_anim_duration&quot;:1000,&quot;wcf_anim_delay&quot;:0,&quot;wcf_anim_ease&quot;:&quot;ease&quot;}" data-widget_type="image.default">
 				<div class="elementor-widget-container">
-															<img loading="lazy" decoding="async" width="163" height="125" class="attachment-full size-full wp-image-25361" alt="" src="/wp-content/uploads/2026/05/left-logo.png">															</div>
+															<img alt="Left logo" loading="lazy" decoding="async" width="163" height="125" class="attachment-full size-full wp-image-25361" src="/wp-content/uploads/2026/05/left-logo.png">															</div>
 				</div>
 				</div>
 				</div>
@@ -2367,7 +2367,7 @@ Every project at 13UTOPIA is an achievement in design, storytelling, and brand s
 				<div class="elementor-widget-container">
 										<div class="elementor-image">
 															<a href="/"						aria-label="Site Logo">
-										<img width="768" height="305" class="attachment-full size-full wp-image-8655" alt="13 UTOPiA" srcset="/wp-content/uploads/2024/06/13-utopia-logo-012.png 1691w, /wp-content/uploads/2024/06/13-utopia-logo-012-350x139.png 350w, /wp-content/uploads/2024/06/13-utopia-logo-012-300x119.png 300w, /wp-content/uploads/2024/06/13-utopia-logo-012-768x305.png 768w, /wp-content/uploads/2024/06/13-utopia-logo-012-1024x406.png 1024w, /wp-content/uploads/2024/06/13-utopia-logo-012-1536x609.png 1536w" sizes="(max-width: 768px) 48vw, 220px" src="/wp-content/uploads/2024/06/13-utopia-logo-012-768x305.png">										</a>
+										<img loading="lazy" decoding="async" width="768" height="305" class="attachment-full size-full wp-image-8655" alt="13 UTOPiA" srcset="/wp-content/uploads/2024/06/13-utopia-logo-012.png 1691w, /wp-content/uploads/2024/06/13-utopia-logo-012-350x139.png 350w, /wp-content/uploads/2024/06/13-utopia-logo-012-300x119.png 300w, /wp-content/uploads/2024/06/13-utopia-logo-012-768x305.png 768w, /wp-content/uploads/2024/06/13-utopia-logo-012-1024x406.png 1024w, /wp-content/uploads/2024/06/13-utopia-logo-012-1536x609.png 1536w" sizes="(max-width: 768px) 48vw, 220px" src="/wp-content/uploads/2024/06/13-utopia-logo-012-768x305.png">										</a>
 																		</div>
 						</div>
 				</div>
@@ -2453,7 +2453,7 @@ Every project at 13UTOPIA is an achievement in design, storytelling, and brand s
 			<label class="wpforms-field-label" for="wpforms-23882-field_1" >Email</label>
 			<input type="text" id="wpforms-23882-field_1" class="wpforms-field-medium" name="wpforms[fields][1]" >
 		</div>
-		<div id="wpforms-23882-field_2-container" class="wpforms-field wpforms-field-email" data-field-id="2"><label class="wpforms-field-label" for="wpforms-23882-field_2">Email <span class="wpforms-required-label" aria-hidden="true">*</span></label><input type="email" id="wpforms-23882-field_2" class="wpforms-field-large wpforms-field-required" name="wpforms[fields][2]" placeholder="Email" spellcheck="false" aria-errormessage="wpforms-23882-field_2-error" required></div></div><!-- .wpforms-field-container --><div class="wpforms-recaptcha-container wpforms-is-hcaptcha" ><div class="h-captcha" data-sitekey="f11a35a2-4886-4d72-b832-9ef2634232da"></div><input type="text" name="g-recaptcha-hidden" class="wpforms-recaptcha-hidden" style="position:absolute!important;clip:rect(0,0,0,0)!important;height:1px!important;width:1px!important;border:0!important;overflow:hidden!important;padding:0!important;margin:0!important;" data-rule-hcaptcha="1"></div><div class="wpforms-submit-container" ><input type="hidden" name="wpforms[id]" value="23882"><input type="hidden" name="page_title" value="Portfolio"><input type="hidden" name="page_url" value="/portfolio/"><input type="hidden" name="url_referer" value=""><input type="hidden" name="page_id" value="16904"><input type="hidden" name="wpforms[post_id]" value="16904"><button type="submit" name="wpforms[submit]" id="wpforms-submit-23882" class="wpforms-submit" data-alt-text="Sending..." data-submit-text="Submit" aria-live="assertive" value="wpforms-submit">Submit</button><img class="wpforms-submit-spinner" style="display: none;" width="26" height="26" alt="Loading" src="/img/submit-spin.svg"></div></form></div>  <!-- .wpforms-container -->				</div>
+		<div id="wpforms-23882-field_2-container" class="wpforms-field wpforms-field-email" data-field-id="2"><label class="wpforms-field-label" for="wpforms-23882-field_2">Email <span class="wpforms-required-label" aria-hidden="true">*</span></label><input type="email" id="wpforms-23882-field_2" class="wpforms-field-large wpforms-field-required" name="wpforms[fields][2]" placeholder="Email" spellcheck="false" aria-errormessage="wpforms-23882-field_2-error" required></div></div><!-- .wpforms-field-container --><div class="wpforms-recaptcha-container wpforms-is-hcaptcha" ><div class="h-captcha" data-sitekey="f11a35a2-4886-4d72-b832-9ef2634232da"></div><input type="text" name="g-recaptcha-hidden" class="wpforms-recaptcha-hidden" style="position:absolute!important;clip:rect(0,0,0,0)!important;height:1px!important;width:1px!important;border:0!important;overflow:hidden!important;padding:0!important;margin:0!important;" data-rule-hcaptcha="1"></div><div class="wpforms-submit-container" ><input type="hidden" name="wpforms[id]" value="23882"><input type="hidden" name="page_title" value="Portfolio"><input type="hidden" name="page_url" value="/portfolio/"><input type="hidden" name="url_referer" value=""><input type="hidden" name="page_id" value="16904"><input type="hidden" name="wpforms[post_id]" value="16904"><button type="submit" name="wpforms[submit]" id="wpforms-submit-23882" class="wpforms-submit" data-alt-text="Sending..." data-submit-text="Submit" aria-live="assertive" value="wpforms-submit">Submit</button><img loading="lazy" decoding="async" class="wpforms-submit-spinner" style="display: none;" width="26" height="26" alt="Loading" src="/img/submit-spin.svg"></div></form></div>  <!-- .wpforms-container -->				</div>
 				</div>
 				</div>
 		<div class="elementor-element elementor-element-13ef23df e-con-full e-flex wcf-starter-animations-none e-con e-child" data-id="13ef23df" data-element_type="container" data-e-type="container" data-settings="{&quot;wcf_enable_cursor_hover_effect_text&quot;:&quot;View&quot;}">
@@ -2547,7 +2547,7 @@ Every project at 13UTOPIA is an achievement in design, storytelling, and brand s
 				<div class="elementor-widget-container">
 										<div class="elementor-image">
 															<a href="/"						aria-label="Site Logo">
-										<img width="768" height="305" class="attachment-full size-full wp-image-8655" alt="13 UTOPiA" srcset="/wp-content/uploads/2024/06/13-utopia-logo-012.png 1691w, /wp-content/uploads/2024/06/13-utopia-logo-012-350x139.png 350w, /wp-content/uploads/2024/06/13-utopia-logo-012-300x119.png 300w, /wp-content/uploads/2024/06/13-utopia-logo-012-768x305.png 768w, /wp-content/uploads/2024/06/13-utopia-logo-012-1024x406.png 1024w, /wp-content/uploads/2024/06/13-utopia-logo-012-1536x609.png 1536w" sizes="(max-width: 768px) 48vw, 220px" src="/wp-content/uploads/2024/06/13-utopia-logo-012-768x305.png">										</a>
+										<img loading="lazy" decoding="async" width="768" height="305" class="attachment-full size-full wp-image-8655" alt="13 UTOPiA" srcset="/wp-content/uploads/2024/06/13-utopia-logo-012.png 1691w, /wp-content/uploads/2024/06/13-utopia-logo-012-350x139.png 350w, /wp-content/uploads/2024/06/13-utopia-logo-012-300x119.png 300w, /wp-content/uploads/2024/06/13-utopia-logo-012-768x305.png 768w, /wp-content/uploads/2024/06/13-utopia-logo-012-1024x406.png 1024w, /wp-content/uploads/2024/06/13-utopia-logo-012-1536x609.png 1536w" sizes="(max-width: 768px) 48vw, 220px" src="/wp-content/uploads/2024/06/13-utopia-logo-012-768x305.png">										</a>
 																		</div>
 						</div>
 				</div>
@@ -2745,7 +2745,7 @@ Every project at 13UTOPIA is an achievement in design, storytelling, and brand s
 				style="display: none;  position: fixed; bottom: 50px; right: 20px;"   >
 												<div class="ht_ctc_style ht_ctc_chat_style">
 								
-<img class="own-img ctc-analytics ctc_s_99 ctc_cta" title="WhatsApp us" id="style-99" style="height: 50px; " alt="whatsapp-logo" src="/wp-content/plugins/click-to-chat-for-whatsapp/./new/inc/assets/img/whatsapp-logo.svg">
+<img loading="lazy" decoding="async" class="own-img ctc-analytics ctc_s_99 ctc_cta" title="WhatsApp us" id="style-99" style="height: 50px; " alt="whatsapp-logo" src="/wp-content/plugins/click-to-chat-for-whatsapp/./new/inc/assets/img/whatsapp-logo.svg">
 								</div>
 							</div>
 							<span class="ht_ctc_chat_data" data-settings="{&quot;number&quot;:&quot;919924131397&quot;,&quot;pre_filled&quot;:&quot;&quot;,&quot;dis_m&quot;:&quot;show&quot;,&quot;dis_d&quot;:&quot;show&quot;,&quot;css&quot;:&quot;cursor: pointer; z-index: 99999999;&quot;,&quot;pos_d&quot;:&quot;position: fixed; bottom: 50px; right: 20px;&quot;,&quot;pos_m&quot;:&quot;position: fixed; bottom: 50px; right: 20px;&quot;,&quot;side_d&quot;:&quot;right&quot;,&quot;side_m&quot;:&quot;right&quot;,&quot;schedule&quot;:&quot;no&quot;,&quot;se&quot;:150,&quot;ani&quot;:&quot;ht_ctc_an_bounce&quot;,&quot;page_id&quot;:16904,&quot;url_target_d&quot;:&quot;popup&quot;,&quot;ga&quot;:&quot;yes&quot;,&quot;gtm&quot;:&quot;1&quot;,&quot;fb&quot;:&quot;yes&quot;,&quot;g_init&quot;:&quot;default&quot;,&quot;g_an_event_name&quot;:&quot;click to chat&quot;,&quot;gtm_event_name&quot;:&quot;Click to Chat&quot;,&quot;pixel_event_name&quot;:&quot;Click to Chat by HoliThemes&quot;}" data-rest="93f936c613"></span>

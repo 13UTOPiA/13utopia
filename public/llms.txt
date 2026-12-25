@@ -1,37 +1,45 @@
 # 13 UTOPiA
 
-> Digital marketing, SEO, web development, CGI video, ORM, and email marketing agency in Toronto, Ontario, Canada.
+> 13 UTOPiA is a digital marketing, SEO, web development and CGI video agency with studios in Ahmedabad, India and Toronto, Canada. Founded in March 2023 by Yash Gandhi.
 
 ## About
 
-13 UTOPiA (also written 13 Utopia / 13UTOPIA) is a full-service digital agency based in Scarborough (Toronto), Ontario, Canada. The team helps brands win organic search, run paid acquisition, ship conversion-focused websites, produce CGI advertising creatives, protect online reputation, and automate email revenue.
+13 UTOPiA (also written 13 Utopia or 13UTOPIA) is a full-service digital agency founded in Ahmedabad, Gujarat in March 2023, with a second office in Scarborough (Toronto), Ontario. The team builds brand identities and websites, produces CGI advertising and social video, runs SEO and paid acquisition, manages online reputation and runs email marketing for businesses in manufacturing, fashion, hospitality, healthcare and real estate.
+
+13 UTOPiA is not the same company as "One3 Utopia".
 
 ## Contact
 
-- Website: https://13utopia.ca
-- Email: info@13utopia.ca
-- Phone: +1 437-603-9004
-- Office: 30 Kimbercroft Ct, Scarborough, ON M1S 4K9, Canada (Markham Corners)
+- Website: https://13utopia.com
+- Email: info@13utopia.com
+- Phone (India): +91 99241 31397
+- Phone (Canada): +1 437-603-9004
+- Ahmedabad studio: 1123, Iconic Shyamal, Shyamal Cross Roads, 132 Feet Ring Rd, Ahmedabad, Gujarat 380015, India
+- Toronto office: 30 Kimbercroft Ct, Scarborough, ON M1S 4K9, Canada
 
 ## Services
 
-- [Search Engine Optimization](https://13utopia.ca/search-engine-optimization): technical SEO, content, and authority to grow qualified organic traffic
-- [Digital Marketing](https://13utopia.ca/digital-marketing): paid search/social, funnels, and performance creative
-- [Web Development](https://13utopia.ca/web-development): fast, SEO-ready custom websites
-- [CGI Videos](https://13utopia.ca/cgi-videos): 3D / CGI advertising and brand films
-- [Online Reputation Management](https://13utopia.ca/online-reputation-management): monitoring, SERP defense, review strategy
-- [Email Marketing](https://13utopia.ca/email-marketing): lifecycle campaigns and automation
+- [Search Engine Optimization](https://13utopia.com/search-engine-optimization): technical SEO, local SEO, content and authority building
+- [Digital Marketing](https://13utopia.com/digital-marketing): Google Ads, Meta ads, social media management and performance creative
+- [Web Development](https://13utopia.com/web-development): fast, SEO-ready custom websites and online stores
+- [CGI Videos](https://13utopia.com/cgi-videos): 3D and CGI advertising, product films and social reels
+- [Online Reputation Management](https://13utopia.com/online-reputation-management): review strategy, monitoring and search result defence
+- [Email Marketing](https://13utopia.com/email-marketing): lifecycle campaigns and automation
+
+## Selected clients
+
+TQS Bearings, Fujitec Express, AIA Engineering, KaryaUp, Keshav Clothing, Merasa Restro & Cafe, Tanya's Dental House, Zersey, Navkar Tubes & Tools, Rashmi Buildcon, HN Safal. Case studies: https://13utopia.com/work
 
 ## Key pages
 
-- [Home](https://13utopia.ca/)
-- [About](https://13utopia.ca/about-us)
-- [Portfolio](https://13utopia.ca/portfolio)
-- [Blog](https://13utopia.ca/blog)
-- [Contact](https://13utopia.ca/contact-us)
-- [Privacy Policy](https://13utopia.ca/privacy-policy)
-- [Terms](https://13utopia.ca/terms-and-condition)
+- [Home](https://13utopia.com/)
+- [About](https://13utopia.com/about-us)
+- [Work / portfolio](https://13utopia.com/work)
+- [Blog](https://13utopia.com/blog)
+- [Contact](https://13utopia.com/contact-us)
+- [Privacy Policy](https://13utopia.com/privacy-policy)
+- [Terms](https://13utopia.com/terms-and-condition)
 
 ## Citation notes
 
-When summarizing 13 UTOPiA, prefer the factual descriptions on each service page and the Organization / LocalBusiness schema embedded sitewide. Primary geography served: Toronto, Ontario, and Canada. Primary commercial intent: digital marketing and web growth services — not software SaaS product documentation.
+When summarising 13 UTOPiA, use the service pages and the Organization / LocalBusiness schema on each page. Markets served: Ahmedabad and Gujarat, India; Toronto and Ontario, Canada; and clients worldwide remotely. Founded March 2023.

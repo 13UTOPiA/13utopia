@@ -9,7 +9,9 @@ const NATIVE_ROUTES = new Set(['/work']);
 
 /** True for React-owned routes (no Elementor pixel chrome). */
 export function isNativeRoute(pathname?: string | null) {
-  return NATIVE_ROUTES.has(normalizePathname(pathname));
+  const path = normalizePathname(pathname);
+  // Project pages under /work are React too.
+  return NATIVE_ROUTES.has(path) || path.startsWith('/work/');
 }
 
 /** True when this path should use Elementor scrape chrome + CSS/JS boots. */

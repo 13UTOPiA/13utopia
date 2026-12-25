@@ -94,6 +94,9 @@ const nextConfig = {
     return [
       ...blogRedirects,
       { source: '/xmlrpc.php', destination: '/', permanent: true },
+      // /work is the portfolio; the older /portfolio page duplicated it
+      { source: '/portfolio', destination: '/work', permanent: true },
+      { source: '/portfolio/', destination: '/work', permanent: true },
       { source: '/feed', destination: '/blog', permanent: true },
       { source: '/feed/', destination: '/blog', permanent: true },
       { source: '/comments/feed', destination: '/blog', permanent: true },

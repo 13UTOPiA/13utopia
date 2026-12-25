@@ -884,7 +884,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 		<div class="elementor-element elementor-element-cd8f1e5 e-con-full e-flex wcf-starter-animations-none e-con e-child" data-id="cd8f1e5" data-element_type="container" data-e-type="container" data-settings="{&quot;wcf_enable_cursor_hover_effect_text&quot;:&quot;View&quot;}">
 				<div class="elementor-element elementor-element-fe0dd24 wcf-starter-animations-none elementor-widget elementor-widget-heading" data-id="fe0dd24" data-element_type="widget" data-e-type="widget" data-settings="{&quot;_animation_mobile&quot;:&quot;fadeIn&quot;,&quot;wcf_starter_animations&quot;:&quot;none&quot;,&quot;wcf_anim_duration&quot;:1000,&quot;wcf_anim_delay&quot;:0,&quot;wcf_anim_ease&quot;:&quot;ease&quot;}" data-widget_type="heading.default">
 				<div class="elementor-widget-container">
-					<h1 class="elementor-heading-title elementor-size-default">Digital  Success</h1>				</div>
+					<h1 class="elementor-heading-title elementor-size-default">Digital  Success<span class="screen-reader-text"> with 13 UTOPiA, a digital marketing, SEO, web development and CGI video agency in Ahmedabad and Toronto</span></h1>				</div>
 				</div>
 				</div>
 		<div class="elementor-element elementor-element-1dc3bc5 e-con-full e-flex wcf-starter-animations-none e-con e-child" data-id="1dc3bc5" data-element_type="container" data-e-type="container" data-settings="{&quot;wcf_enable_cursor_hover_effect_text&quot;:&quot;View&quot;}">
@@ -914,6 +914,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 				</div>
 				</div>
 				</div>
+		<section class="pixel-tablet-hero" aria-label="Dynamic solutions for digital success">
+			<p class="pixel-tablet-hero__title"><span>Dynamic</span><span>Solutions</span><small>for</small></p>
+			<img class="pixel-tablet-hero__img" src="/wp-content/uploads/2024/09/Zeus-With-Search-Engine-Optimization-1-768x768.webp" width="768" height="768" alt="Zeus statue wearing a VR headset, the 13 UTOPiA brand mark" fetchpriority="high">
+			<p class="pixel-tablet-hero__title pixel-tablet-hero__title--end">Digital Success</p>
+			<div class="pixel-tablet-hero__ctas">
+				<a href="/search-engine-optimization" class="pixel-tablet-hero__btn pixel-tablet-hero__btn--solid">Explore Our SEO &amp; Marketing Services</a>
+				<a href="/contact-us" class="pixel-tablet-hero__btn">Get a Free Consultation</a>
+			</div>
+		</section>
 		<div class="elementor-element elementor-element-7c0e130 e-con-full elementor-hidden-widescreen elementor-hidden-desktop elementor-hidden-laptop elementor-hidden-tablet_extra elementor-hidden-tablet elementor-hidden-mobile_extra e-flex wcf-starter-animations-none e-con e-parent" data-id="7c0e130" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;,&quot;wcf_enable_cursor_hover_effect_text&quot;:&quot;View&quot;}">
 		<div class="elementor-element elementor-element-fd3b049 e-con-full e-flex wcf-starter-animations-none e-con e-child" data-id="fd3b049" data-element_type="container" data-e-type="container" data-settings="{&quot;wcf_enable_cursor_hover_effect_text&quot;:&quot;View&quot;,&quot;background_background&quot;:&quot;classic&quot;}">
 				<div class="elementor-element elementor-element-b23dc44 elementor-absolute wcf-starter-animations-none elementor-widget elementor-widget-heading" data-id="b23dc44" data-element_type="widget" data-e-type="widget" data-settings="{&quot;_position&quot;:&quot;absolute&quot;,&quot;_animation&quot;:&quot;fadeInRight&quot;,&quot;wcf_starter_animations&quot;:&quot;none&quot;,&quot;wcf_anim_duration&quot;:1000,&quot;wcf_anim_delay&quot;:0,&quot;wcf_anim_ease&quot;:&quot;ease&quot;}" data-widget_type="heading.default">
@@ -930,7 +939,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 				</div>
 				<div class="elementor-element elementor-element-f0574ce elementor-absolute wcf-starter-animations-none elementor-widget elementor-widget-heading" data-id="f0574ce" data-element_type="widget" data-e-type="widget" data-settings="{&quot;_position&quot;:&quot;absolute&quot;,&quot;_animation_mobile&quot;:&quot;fadeIn&quot;,&quot;wcf_starter_animations&quot;:&quot;none&quot;,&quot;wcf_anim_duration&quot;:1000,&quot;wcf_anim_delay&quot;:0,&quot;wcf_anim_ease&quot;:&quot;ease&quot;}" data-widget_type="heading.default">
 				<div class="elementor-widget-container">
-					<h1 class="elementor-heading-title elementor-size-default">Digital  Success</h1>				</div>
+					<p class="elementor-heading-title elementor-size-default">Digital  Success</p>				</div>
 				</div>
 				</div>
 		<div class="elementor-element elementor-element-dddd85c e-con-full e-flex wcf-starter-animations-none e-con e-child" data-id="dddd85c" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;,&quot;wcf_enable_cursor_hover_effect_text&quot;:&quot;View&quot;,&quot;background_motion_fx_motion_fx_scrolling&quot;:&quot;yes&quot;,&quot;background_motion_fx_devices&quot;:[&quot;widescreen&quot;,&quot;desktop&quot;,&quot;laptop&quot;,&quot;tablet_extra&quot;,&quot;tablet&quot;,&quot;mobile_extra&quot;,&quot;mobile&quot;]}">
@@ -987,7 +996,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 				<!-- Additional required wrapper -->
 				<div class="swiper-wrapper">
 					<!-- Slides -->
-					<div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="OOKO LOGO" src="/wp-content/uploads/2024/09/7.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Mayur Dairy Logo" src="/img/logos/mayur-dairy.png"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="chintamani post (17)" src="/wp-content/uploads/2026/05/chintamani-post-17-hq900.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="BAS Logp" src="/wp-content/uploads/2026/05/BAS-Logp-1-hq900.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Tanya&apos;s Dental House LOGO" src="/wp-content/uploads/2024/09/1.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Fujitec Expresss Logo" src="/wp-content/uploads/2026/05/Fujitec-Expresss-Logo-1-hq900.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Odhani Concept LOGO" src="/wp-content/uploads/2024/09/2.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="left-logo" src="/wp-content/uploads/2026/05/left-logo-hq900.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="VHNM LOGO" src="/wp-content/uploads/2024/09/4.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="ZuuZuu (2)" src="/wp-content/uploads/2026/05/ZuuZuu-2-hq900.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Navkar Tubes & Tools Logo" src="/wp-content/uploads/2024/09/6.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Pehnaava" src="/wp-content/uploads/2024/09/5-1.png"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Rayon Lab Tech LOGO" src="/wp-content/uploads/2025/01/Untitled-design-30-2.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Kripal Homes LOGO" src="/wp-content/uploads/2025/01/Untitled-design-30-3.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Gajjar LOGO" src="/wp-content/uploads/2025/01/Untitled-design-30-4.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="ZFL LOGO" src="/wp-content/uploads/2025/02/ZFL.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Shivangi Pancholi Logo" src="/wp-content/uploads/2025/02/Shivangi-.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Arteve" src="/wp-content/uploads/2025/02/Arteve.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Diet Diary LOGO" src="/wp-content/uploads/2025/02/Diet-Diary.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Zaab LOGO" src="/wp-content/uploads/2025/02/Zaab.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="SFW THE GYM" src="/wp-content/uploads/2025/09/2-3.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="RAJBHOG LOGO" src="/wp-content/uploads/2025/09/1-2.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="AXION LOGO" src="/wp-content/uploads/2025/09/4-1.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="TAKSONZ LOGO" src="/wp-content/uploads/2025/09/3-2.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="ZENITHIVE LOGO" src="/wp-content/uploads/2025/09/5-1.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="6 (1)" src="/wp-content/uploads/2025/09/6-1-e1756722299614.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="zaign" src="/wp-content/uploads/2025/11/zaign-hq800.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="swaadus" src="/wp-content/uploads/2025/11/swaadus.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Untitled design (52)" src="/wp-content/uploads/2025/11/Untitled-design-52-hq800.webp"></div><div class="swiper-slide"><img decoding="async" class="swiper-slide-image" alt="Untitled design (51)" src="/wp-content/uploads/2025/11/Untitled-design-51-hq800.webp"></div>				</div>
+					<div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="OOKO LOGO" src="/wp-content/uploads/2024/09/7.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="Mayur Dairy Logo" src="/img/logos/mayur-dairy.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="chintamani post (17)" src="/wp-content/uploads/2026/05/chintamani-post-17-hq900.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="BAS Logp" src="/wp-content/uploads/2026/05/BAS-Logp-1-hq900.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="Tanya&apos;s Dental House LOGO" src="/wp-content/uploads/2024/09/1.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="Fujitec Expresss Logo" src="/wp-content/uploads/2026/05/Fujitec-Expresss-Logo-1-hq900.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="Odhani Concept LOGO" src="/wp-content/uploads/2024/09/2.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="left-logo" src="/wp-content/uploads/2026/05/left-logo-hq900.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="VHNM LOGO" src="/wp-content/uploads/2024/09/4.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="ZuuZuu (2)" src="/wp-content/uploads/2026/05/ZuuZuu-2-hq900.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="Navkar Tubes & Tools Logo" src="/wp-content/uploads/2024/09/6.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="Pehnaava" src="/wp-content/uploads/2024/09/5-1.png"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="Rayon Lab Tech LOGO" src="/wp-content/uploads/2025/01/Untitled-design-30-2.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="Kripal Homes LOGO" src="/wp-content/uploads/2025/01/Untitled-design-30-3.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="Gajjar LOGO" src="/wp-content/uploads/2025/01/Untitled-design-30-4.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="ZFL LOGO" src="/wp-content/uploads/2025/02/ZFL.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="Shivangi Pancholi Logo" src="/wp-content/uploads/2025/02/Shivangi-.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="Arteve" src="/wp-content/uploads/2025/02/Arteve.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="Diet Diary LOGO" src="/wp-content/uploads/2025/02/Diet-Diary.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="Zaab LOGO" src="/wp-content/uploads/2025/02/Zaab.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="SFW THE GYM" src="/wp-content/uploads/2025/09/2-3.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="RAJBHOG LOGO" src="/wp-content/uploads/2025/09/1-2.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="AXION LOGO" src="/wp-content/uploads/2025/09/4-1.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="TAKSONZ LOGO" src="/wp-content/uploads/2025/09/3-2.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="ZENITHIVE LOGO" src="/wp-content/uploads/2025/09/5-1.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="6 (1)" src="/wp-content/uploads/2025/09/6-1-e1756722299614.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="zaign" src="/wp-content/uploads/2025/11/zaign-hq800.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="swaadus" src="/wp-content/uploads/2025/11/swaadus.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="Untitled design (52)" src="/wp-content/uploads/2025/11/Untitled-design-52-hq800.webp"></div><div class="swiper-slide"><img loading="lazy" decoding="async" decoding="async" class="swiper-slide-image" alt="Untitled design (51)" src="/wp-content/uploads/2025/11/Untitled-design-51-hq800.webp"></div>				</div>
 				<!-- navigation and pagination -->
 									
 									
@@ -1032,7 +1041,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 				</div>
 				<div class="elementor-element elementor-element-2b7077e elementor-widget-mobile__width-initial wcf-starter-animations-none elementor-widget elementor-widget-text-editor" data-id="2b7077e" data-element_type="widget" data-e-type="widget" data-settings="{&quot;wcf_starter_animations&quot;:&quot;none&quot;,&quot;wcf_anim_duration&quot;:1000,&quot;wcf_anim_delay&quot;:0,&quot;wcf_anim_ease&quot;:&quot;ease&quot;}" data-widget_type="text-editor.default">
 				<div class="elementor-widget-container">
-									<p>Have a brilliant idea boost the Growth development Agency your branding!</p>								</div>
+									<p>Have a brilliant idea? Boost your brand’s growth with our creative development agency!</p>								</div>
 				</div>
 				</div>
 				</div>
@@ -1047,7 +1056,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 							<div class="wcf--counter">
 			<div class="count">
 				<span class="wcf--counter-number-prefix"></span>
-				<span  class="wcf--counter-number" data-duration="2000" data-to-value="5" data-from-value="0" data-delimiter=",">0</span>
+				<span  class="wcf--counter-number" data-duration="2000" data-to-value="3" data-from-value="0" data-delimiter=",">0</span>
 				<span class="wcf--counter-number-suffix">+</span>
 									<div class="title">
 					Years Of<br> Experience				</div>
@@ -1114,7 +1123,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 		<div class="elementor-element elementor-element-a1f2f8a e-con-full e-flex wcf-starter-animations-none e-con e-child" data-id="a1f2f8a" data-element_type="container" data-e-type="container" data-settings="{&quot;wcf_enable_cursor_hover_effect_text&quot;:&quot;View&quot;}">
 				<div class="elementor-element elementor-element-016b3ca elementor-widget__width-initial wcf-starter-animations-none elementor-widget elementor-widget-text-editor" data-id="016b3ca" data-element_type="widget" data-e-type="widget" data-settings="{&quot;wcf_starter_animations&quot;:&quot;none&quot;,&quot;wcf_anim_duration&quot;:1000,&quot;wcf_anim_delay&quot;:0,&quot;wcf_anim_ease&quot;:&quot;ease&quot;}" data-widget_type="text-editor.default">
 				<div class="elementor-widget-container">
-									<p>Utopia&#8217;s Digital Marketing and 13utopia is a creative advertising agency that develops and executes powerful campaigns from concepts. We amalgamate innovation, strategy and storytelling inspired from Greek mythology to help brands outperform their competitors as we help them tell their brand’s unique story which resonates with the target audience. Our services cover everything from SEO to branding with an aim to leave a deep imprint on the digital space.</p>								</div>
+									<p>13 UTOPiA is a creative advertising and digital marketing agency in Ahmedabad and Toronto that turns ideas into powerful campaigns. We amalgamate innovation, strategy and storytelling inspired from Greek mythology to help brands outperform their competitors as we help them tell their brand’s unique story which resonates with the target audience. Our services cover everything from SEO to branding with an aim to leave a deep imprint on the digital space.</p>								</div>
 				</div>
 				<div class="elementor-element elementor-element-d9f2b27 arolax-btn-width-full elementor-widget__width-initial elementor-widget elementor-widget-wcf--arolax-button" data-id="d9f2b27" data-element_type="widget" data-e-type="widget" data-widget_type="wcf--arolax-button.default">
 				<div class="elementor-widget-container">
@@ -1122,7 +1131,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 			                <a href="/about-us" class="wc-btn-primary btn-text-flip">
                     <span data-text="About Us">
                         About Us                    </span>
-					<i aria-hidden="true" class="arolax-theme arolax-wcf-icon icon-wcf-video"></i>                </a>
+					<i aria-hidden="true" class="pixel-btn-arrow">&rarr;</i>                </a>
 			        </div>
 						</div>
 				</div>
@@ -1130,11 +1139,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 				</div>
 				<div class="elementor-element elementor-element-ed47e85 elementor-absolute elementor-hidden-mobile_extra elementor-hidden-mobile elementor-hidden-widescreen elementor-hidden-desktop elementor-hidden-laptop elementor-hidden-tablet_extra elementor-hidden-tablet wcf-starter-animations-none elementor-widget elementor-widget-image" data-id="ed47e85" data-element_type="widget" data-e-type="widget" data-settings="{&quot;_position&quot;:&quot;absolute&quot;,&quot;wcf_starter_animations&quot;:&quot;none&quot;,&quot;wcf_anim_duration&quot;:1000,&quot;wcf_anim_delay&quot;:0,&quot;wcf_anim_ease&quot;:&quot;ease&quot;}" data-widget_type="image.default">
 				<div class="elementor-widget-container">
-															<img decoding="async" width="600" height="800" class="attachment-large size-large wp-image-12353" alt="Boost Your Online Presence with 13 Utopia" srcset="/wp-content/uploads/2024/09/zEUS-1-1.webp 600w, /wp-content/uploads/2024/09/zEUS-1-1-350x467.webp 350w, /wp-content/uploads/2024/09/zEUS-1-1-225x300.webp 225w" sizes="(max-width: 600px) 100vw, 600px" src="/wp-content/uploads/2024/09/zEUS-1-1.webp">															</div>
+															<img fetchpriority="high" decoding="async" width="600" height="800" class="attachment-large size-large wp-image-12353" alt="Boost Your Online Presence with 13 Utopia" srcset="/wp-content/uploads/2024/09/zEUS-1-1.webp 600w, /wp-content/uploads/2024/09/zEUS-1-1-350x467.webp 350w, /wp-content/uploads/2024/09/zEUS-1-1-225x300.webp 225w" sizes="(max-width: 600px) 100vw, 600px" src="/wp-content/uploads/2024/09/zEUS-1-1.webp">															</div>
 				</div>
 				<div class="elementor-element elementor-element-a042f93 elementor-hidden-widescreen elementor-hidden-desktop elementor-hidden-laptop elementor-hidden-tablet_extra elementor-hidden-tablet elementor-hidden-mobile_extra elementor-hidden-mobile wcf-starter-animations-none elementor-widget elementor-widget-image" data-id="a042f93" data-element_type="widget" data-e-type="widget" data-settings="{&quot;wcf_starter_animations&quot;:&quot;none&quot;,&quot;wcf_anim_duration&quot;:1000,&quot;wcf_anim_delay&quot;:0,&quot;wcf_anim_ease&quot;:&quot;ease&quot;}" data-widget_type="image.default">
 				<div class="elementor-widget-container">
-															<img decoding="async" width="600" height="800" class="attachment-large size-large wp-image-12353" alt="Boost Your Online Presence with 13 Utopia" srcset="/wp-content/uploads/2024/09/zEUS-1-1.webp 600w, /wp-content/uploads/2024/09/zEUS-1-1-350x467.webp 350w, /wp-content/uploads/2024/09/zEUS-1-1-225x300.webp 225w" sizes="(max-width: 600px) 100vw, 600px" src="/wp-content/uploads/2024/09/zEUS-1-1.webp">															</div>
+															<img fetchpriority="high" decoding="async" width="600" height="800" class="attachment-large size-large wp-image-12353" alt="Boost Your Online Presence with 13 Utopia" srcset="/wp-content/uploads/2024/09/zEUS-1-1.webp 600w, /wp-content/uploads/2024/09/zEUS-1-1-350x467.webp 350w, /wp-content/uploads/2024/09/zEUS-1-1-225x300.webp 225w" sizes="(max-width: 600px) 100vw, 600px" src="/wp-content/uploads/2024/09/zEUS-1-1.webp">															</div>
 				</div>
 				</div>
 		<div class="elementor-element elementor-element-44542dc e-con-full elementor-hidden-mobile_extra elementor-hidden-mobile e-flex wcf-starter-animations-none e-con e-parent" data-id="44542dc" data-element_type="container" data-e-type="container" data-settings="{&quot;wcf_enable_cursor_hover_effect_text&quot;:&quot;View&quot;,&quot;background_background&quot;:&quot;classic&quot;}">
@@ -1142,7 +1151,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 		<div class="elementor-element elementor-element-431bac0 e-con-full e-flex wcf-starter-animations-none e-con e-child" data-id="431bac0" data-element_type="container" data-e-type="container" data-settings="{&quot;wcf_enable_cursor_hover_effect_text&quot;:&quot;View&quot;}">
 				<div class="elementor-element elementor-element-da7f073 wcf-starter-animations-none elementor-widget elementor-widget-image" data-id="da7f073" data-element_type="widget" data-e-type="widget" data-settings="{&quot;wcf_starter_animations&quot;:&quot;none&quot;,&quot;wcf_anim_duration&quot;:1000,&quot;wcf_anim_delay&quot;:0,&quot;wcf_anim_ease&quot;:&quot;ease&quot;}" data-widget_type="image.default">
 				<div class="elementor-widget-container">
-															<img decoding="async" width="600" height="800" class="attachment-full size-full wp-image-12353" alt="Boost Your Online Presence with 13 Utopia" src="/wp-content/uploads/2024/09/zEUS-1-1.webp">															</div>
+															<img fetchpriority="high" decoding="async" width="600" height="800" class="attachment-full size-full wp-image-12353" alt="Boost Your Online Presence with 13 Utopia" src="/wp-content/uploads/2024/09/zEUS-1-1.webp">															</div>
 				</div>
 				</div>
 		<div class="elementor-element elementor-element-838c403 e-con-full e-flex wcf-starter-animations-none e-con e-child" data-id="838c403" data-element_type="container" data-e-type="container" data-settings="{&quot;wcf_enable_cursor_hover_effect_text&quot;:&quot;View&quot;}">
@@ -1159,7 +1168,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 		<div class="elementor-element elementor-element-dfff290 e-con-full e-flex wcf-starter-animations-none e-con e-child" data-id="dfff290" data-element_type="container" data-e-type="container" data-settings="{&quot;wcf_enable_cursor_hover_effect_text&quot;:&quot;View&quot;}">
 				<div class="elementor-element elementor-element-08cf0aa elementor-widget__width-initial wcf-starter-animations-none elementor-widget elementor-widget-text-editor" data-id="08cf0aa" data-element_type="widget" data-e-type="widget" data-settings="{&quot;wcf_starter_animations&quot;:&quot;none&quot;,&quot;wcf_anim_duration&quot;:1000,&quot;wcf_anim_delay&quot;:0,&quot;wcf_anim_ease&quot;:&quot;ease&quot;}" data-widget_type="text-editor.default">
 				<div class="elementor-widget-container">
-									<p>Utopia&#8217;s Digital Marketing and 13utopia is a creative advertising agency that develops and executes powerful campaigns from concepts. We amalgamate innovation, strategy and storytelling inspired from Greek mythology to help brands outperform their competitors as we help them tell their brand’s unique story which resonates with the target audience. Our services cover everything from SEO to branding with an aim to leave a deep imprint on the digital space.</p>								</div>
+									<p>13 UTOPiA is a creative advertising and digital marketing agency in Ahmedabad and Toronto that turns ideas into powerful campaigns. We amalgamate innovation, strategy and storytelling inspired from Greek mythology to help brands outperform their competitors as we help them tell their brand’s unique story which resonates with the target audience. Our services cover everything from SEO to branding with an aim to leave a deep imprint on the digital space.</p>								</div>
 				</div>
 				</div>
 		<div class="elementor-element elementor-element-282329f e-con-full e-flex wcf-starter-animations-none e-con e-child" data-id="282329f" data-element_type="container" data-e-type="container" data-settings="{&quot;wcf_enable_cursor_hover_effect_text&quot;:&quot;View&quot;,&quot;background_background&quot;:&quot;classic&quot;}">
@@ -1169,7 +1178,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 							<div class="wcf--counter">
 			<div class="count">
 				<span class="wcf--counter-number-prefix"></span>
-				<span  class="wcf--counter-number" data-duration="2000" data-to-value="5" data-from-value="0" data-delimiter=",">0</span>
+				<span  class="wcf--counter-number" data-duration="2000" data-to-value="3" data-from-value="0" data-delimiter=",">0</span>
 				<span class="wcf--counter-number-suffix">+</span>
 			</div>
 
@@ -1390,13 +1399,13 @@ SEARCH ENGINE OPTIMIZATION</a></h2>				</div>
 	                                <div class="slide elementor-repeater-item-6af42b7">
             <div class="content">
 				                    <div class="logo">
-                        <img decoding="async" alt="Quote" src="/wp-content/uploads/2024/07/rating.png">
+                        <img loading="lazy" decoding="async" decoding="async" alt="Quote" src="/wp-content/uploads/2024/07/rating.png">
                     </div>
 				                <div class="top_text"></div>
                 <div class="feedback">
 					13 Utopia took our business to the next level with a well-designed and fully optimized website. Their understanding of our industry and technical expertise helped us stand out online. We’ve seen a notable increase in both organic traffic and sales since the site went live.                </div>
 				                    <div class="quote">
-                        <img decoding="async" alt="Quote" src="/wp-content/uploads/2024/07/quote-style-1.svg">
+                        <img loading="lazy" decoding="async" decoding="async" alt="Quote" src="/wp-content/uploads/2024/07/quote-style-1.svg">
                     </div>
 				            </div>
             <div class="wrap">
@@ -1411,13 +1420,13 @@ SEARCH ENGINE OPTIMIZATION</a></h2>				</div>
 	                                <div class="slide elementor-repeater-item-f22b06c">
             <div class="content">
 				                    <div class="logo">
-                        <img decoding="async" alt="Quote" src="/wp-content/uploads/2024/07/rating.png">
+                        <img loading="lazy" decoding="async" decoding="async" alt="Quote" src="/wp-content/uploads/2024/07/rating.png">
                     </div>
 				                <div class="top_text"></div>
                 <div class="feedback">
 					Working with 13 Utopia has been an absolute game-changer for our business. The team took the time to understand our vision and developed a website that perfectly matches our brand identity. The functionality and design are both seamless, and we’ve seen a significant increase in user engagement since the launch.                </div>
 				                    <div class="quote">
-                        <img decoding="async" alt="Quote" src="/wp-content/uploads/2024/07/quote-style-1.svg">
+                        <img loading="lazy" decoding="async" decoding="async" alt="Quote" src="/wp-content/uploads/2024/07/quote-style-1.svg">
                     </div>
 				            </div>
             <div class="wrap">
@@ -1432,13 +1441,13 @@ SEARCH ENGINE OPTIMIZATION</a></h2>				</div>
 	                                <div class="slide elementor-repeater-item-2e07cc7">
             <div class="content">
 				                    <div class="logo">
-                        <img decoding="async" alt="Quote" src="/wp-content/uploads/2024/07/rating.png">
+                        <img loading="lazy" decoding="async" decoding="async" alt="Quote" src="/wp-content/uploads/2024/07/rating.png">
                     </div>
 				                <div class="top_text"></div>
                 <div class="feedback">
 					13 Utopia’s web development team exceeded our expectations. They were attentive to every detail, from design aesthetics to user experience. Our new website is not only visually appealing but also runs smoothly on all platforms. It’s been an incredible boost for our online presence.                </div>
 				                    <div class="quote">
-                        <img decoding="async" alt="Quote" src="/wp-content/uploads/2024/07/quote-style-1.svg">
+                        <img loading="lazy" decoding="async" decoding="async" alt="Quote" src="/wp-content/uploads/2024/07/quote-style-1.svg">
                     </div>
 				            </div>
             <div class="wrap">
@@ -1486,7 +1495,7 @@ SEARCH ENGINE OPTIMIZATION</a></h2>				</div>
 				<div class="elementor-widget-container">
 										<div class="elementor-image">
 															<a href="/"						aria-label="Site Logo">
-										<img width="768" height="305" class="attachment-full size-full wp-image-8655" alt="13 UTOPiA" srcset="/wp-content/uploads/2024/06/13-utopia-logo-012.png 1691w, /wp-content/uploads/2024/06/13-utopia-logo-012-350x139.png 350w, /wp-content/uploads/2024/06/13-utopia-logo-012-300x119.png 300w, /wp-content/uploads/2024/06/13-utopia-logo-012-768x305.png 768w, /wp-content/uploads/2024/06/13-utopia-logo-012-1024x406.png 1024w, /wp-content/uploads/2024/06/13-utopia-logo-012-1536x609.png 1536w" sizes="(max-width: 768px) 48vw, 220px" src="/wp-content/uploads/2024/06/13-utopia-logo-012-768x305.png">										</a>
+										<img loading="lazy" decoding="async" width="768" height="305" class="attachment-full size-full wp-image-8655" alt="13 UTOPiA" srcset="/wp-content/uploads/2024/06/13-utopia-logo-012.png 1691w, /wp-content/uploads/2024/06/13-utopia-logo-012-350x139.png 350w, /wp-content/uploads/2024/06/13-utopia-logo-012-300x119.png 300w, /wp-content/uploads/2024/06/13-utopia-logo-012-768x305.png 768w, /wp-content/uploads/2024/06/13-utopia-logo-012-1024x406.png 1024w, /wp-content/uploads/2024/06/13-utopia-logo-012-1536x609.png 1536w" sizes="(max-width: 768px) 48vw, 220px" src="/wp-content/uploads/2024/06/13-utopia-logo-012-768x305.png">										</a>
 																		</div>
 						</div>
 				</div>
@@ -1572,7 +1581,7 @@ SEARCH ENGINE OPTIMIZATION</a></h2>				</div>
 			<label class="wpforms-field-label" for="wpforms-23882-field_1" >Email</label>
 			<input type="text" id="wpforms-23882-field_1" class="wpforms-field-medium" name="wpforms[fields][1]" >
 		</div>
-		<div id="wpforms-23882-field_2-container" class="wpforms-field wpforms-field-email" data-field-id="2"><label class="wpforms-field-label" for="wpforms-23882-field_2">Email <span class="wpforms-required-label" aria-hidden="true">*</span></label><input type="email" id="wpforms-23882-field_2" class="wpforms-field-large wpforms-field-required" name="wpforms[fields][2]" placeholder="Email" spellcheck="false" aria-errormessage="wpforms-23882-field_2-error" required></div></div><!-- .wpforms-field-container --><div class="wpforms-recaptcha-container wpforms-is-hcaptcha" ><div class="h-captcha" data-sitekey="f11a35a2-4886-4d72-b832-9ef2634232da"></div><input type="text" name="g-recaptcha-hidden" class="wpforms-recaptcha-hidden" style="position:absolute!important;clip:rect(0,0,0,0)!important;height:1px!important;width:1px!important;border:0!important;overflow:hidden!important;padding:0!important;margin:0!important;" data-rule-hcaptcha="1"></div><div class="wpforms-submit-container" ><input type="hidden" name="wpforms[id]" value="23882"><input type="hidden" name="page_title" value="Home"><input type="hidden" name="page_url" value="/"><input type="hidden" name="url_referer" value=""><input type="hidden" name="page_id" value="16636"><input type="hidden" name="wpforms[post_id]" value="16636"><button type="submit" name="wpforms[submit]" id="wpforms-submit-23882" class="wpforms-submit" data-alt-text="Sending..." data-submit-text="Submit" aria-live="assertive" value="wpforms-submit">Submit</button><img class="wpforms-submit-spinner" style="display: none;" width="26" height="26" alt="Loading" src="/img/submit-spin.svg"></div></form></div>  <!-- .wpforms-container -->				</div>
+		<div id="wpforms-23882-field_2-container" class="wpforms-field wpforms-field-email" data-field-id="2"><label class="wpforms-field-label" for="wpforms-23882-field_2">Email <span class="wpforms-required-label" aria-hidden="true">*</span></label><input type="email" id="wpforms-23882-field_2" class="wpforms-field-large wpforms-field-required" name="wpforms[fields][2]" placeholder="Email" spellcheck="false" aria-errormessage="wpforms-23882-field_2-error" required></div></div><!-- .wpforms-field-container --><div class="wpforms-recaptcha-container wpforms-is-hcaptcha" ><div class="h-captcha" data-sitekey="f11a35a2-4886-4d72-b832-9ef2634232da"></div><input type="text" name="g-recaptcha-hidden" class="wpforms-recaptcha-hidden" style="position:absolute!important;clip:rect(0,0,0,0)!important;height:1px!important;width:1px!important;border:0!important;overflow:hidden!important;padding:0!important;margin:0!important;" data-rule-hcaptcha="1"></div><div class="wpforms-submit-container" ><input type="hidden" name="wpforms[id]" value="23882"><input type="hidden" name="page_title" value="Home"><input type="hidden" name="page_url" value="/"><input type="hidden" name="url_referer" value=""><input type="hidden" name="page_id" value="16636"><input type="hidden" name="wpforms[post_id]" value="16636"><button type="submit" name="wpforms[submit]" id="wpforms-submit-23882" class="wpforms-submit" data-alt-text="Sending..." data-submit-text="Submit" aria-live="assertive" value="wpforms-submit">Submit</button><img loading="lazy" decoding="async" class="wpforms-submit-spinner" style="display: none;" width="26" height="26" alt="Loading" src="/img/submit-spin.svg"></div></form></div>  <!-- .wpforms-container -->				</div>
 				</div>
 				</div>
 		<div class="elementor-element elementor-element-13ef23df e-con-full e-flex wcf-starter-animations-none e-con e-child" data-id="13ef23df" data-element_type="container" data-e-type="container" data-settings="{&quot;wcf_enable_cursor_hover_effect_text&quot;:&quot;View&quot;}">
@@ -1666,7 +1675,7 @@ SEARCH ENGINE OPTIMIZATION</a></h2>				</div>
 				<div class="elementor-widget-container">
 										<div class="elementor-image">
 															<a href="/"						aria-label="Site Logo">
-										<img width="768" height="305" class="attachment-full size-full wp-image-8655" alt="13 UTOPiA" srcset="/wp-content/uploads/2024/06/13-utopia-logo-012.png 1691w, /wp-content/uploads/2024/06/13-utopia-logo-012-350x139.png 350w, /wp-content/uploads/2024/06/13-utopia-logo-012-300x119.png 300w, /wp-content/uploads/2024/06/13-utopia-logo-012-768x305.png 768w, /wp-content/uploads/2024/06/13-utopia-logo-012-1024x406.png 1024w, /wp-content/uploads/2024/06/13-utopia-logo-012-1536x609.png 1536w" sizes="(max-width: 768px) 48vw, 220px" src="/wp-content/uploads/2024/06/13-utopia-logo-012-768x305.png">										</a>
+										<img loading="lazy" decoding="async" width="768" height="305" class="attachment-full size-full wp-image-8655" alt="13 UTOPiA" srcset="/wp-content/uploads/2024/06/13-utopia-logo-012.png 1691w, /wp-content/uploads/2024/06/13-utopia-logo-012-350x139.png 350w, /wp-content/uploads/2024/06/13-utopia-logo-012-300x119.png 300w, /wp-content/uploads/2024/06/13-utopia-logo-012-768x305.png 768w, /wp-content/uploads/2024/06/13-utopia-logo-012-1024x406.png 1024w, /wp-content/uploads/2024/06/13-utopia-logo-012-1536x609.png 1536w" sizes="(max-width: 768px) 48vw, 220px" src="/wp-content/uploads/2024/06/13-utopia-logo-012-768x305.png">										</a>
 																		</div>
 						</div>
 				</div>
@@ -1864,7 +1873,7 @@ SEARCH ENGINE OPTIMIZATION</a></h2>				</div>
 				style="display: none;  position: fixed; bottom: 50px; right: 20px;"   >
 												<div class="ht_ctc_style ht_ctc_chat_style">
 								
-<img class="own-img ctc-analytics ctc_s_99 ctc_cta" title="WhatsApp us" id="style-99" style="height: 50px; " alt="whatsapp-logo" src="/wp-content/plugins/click-to-chat-for-whatsapp/./new/inc/assets/img/whatsapp-logo.svg">
+<img loading="lazy" decoding="async" class="own-img ctc-analytics ctc_s_99 ctc_cta" title="WhatsApp us" id="style-99" style="height: 50px; " alt="whatsapp-logo" src="/wp-content/plugins/click-to-chat-for-whatsapp/./new/inc/assets/img/whatsapp-logo.svg">
 								</div>
 							</div>
 							<span class="ht_ctc_chat_data" data-settings="{&quot;number&quot;:&quot;919924131397&quot;,&quot;pre_filled&quot;:&quot;&quot;,&quot;dis_m&quot;:&quot;show&quot;,&quot;dis_d&quot;:&quot;show&quot;,&quot;css&quot;:&quot;cursor: pointer; z-index: 99999999;&quot;,&quot;pos_d&quot;:&quot;position: fixed; bottom: 50px; right: 20px;&quot;,&quot;pos_m&quot;:&quot;position: fixed; bottom: 50px; right: 20px;&quot;,&quot;side_d&quot;:&quot;right&quot;,&quot;side_m&quot;:&quot;right&quot;,&quot;schedule&quot;:&quot;no&quot;,&quot;se&quot;:150,&quot;ani&quot;:&quot;ht_ctc_an_bounce&quot;,&quot;page_id&quot;:16636,&quot;url_target_d&quot;:&quot;popup&quot;,&quot;ga&quot;:&quot;yes&quot;,&quot;gtm&quot;:&quot;1&quot;,&quot;fb&quot;:&quot;yes&quot;,&quot;g_init&quot;:&quot;default&quot;,&quot;g_an_event_name&quot;:&quot;click to chat&quot;,&quot;gtm_event_name&quot;:&quot;Click to Chat&quot;,&quot;pixel_event_name&quot;:&quot;Click to Chat by HoliThemes&quot;}" data-rest="93f936c613"></span>
